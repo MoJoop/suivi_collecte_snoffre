@@ -1,0 +1,3981 @@
+{
+  "totals": {
+    "hors_fcfa_tel": 4,
+    "autres": 1188,
+    "qualitatif": 499,
+    "non_disponible": 221,
+    "non_applicable": 7,
+    "taux_pct": 229,
+    "milliards": 95,
+    "valeurs_brutes": 347,
+    "millions": 5,
+    "plages": 15
+  },
+  "top_vars": [
+    {
+      "variable": "s02aq03_9b",
+      "n": 152,
+      "label": "2024"
+    },
+    {
+      "variable": "s02aq03_9a",
+      "n": 143,
+      "label": "2023"
+    },
+    {
+      "variable": "s05bq01_5ba",
+      "n": 109,
+      "label": "Créances saines au 31/12/2024"
+    },
+    {
+      "variable": "s02aq01_2a",
+      "n": 75,
+      "label": "II.A.1.2.A.Pour %rostertitle%, Quelle est la durée de vos produits de dépôts&nbs"
+    },
+    {
+      "variable": "s05bq01_5aa",
+      "n": 73,
+      "label": "PAR &gt;30 Jrs au 31/12/2024"
+    },
+    {
+      "variable": "s05bq01_5ac",
+      "n": 70,
+      "label": "PAR&gt;180 jrs au 31/12/2024"
+    },
+    {
+      "variable": "s09q02a",
+      "n": 68,
+      "label": ""
+    },
+    {
+      "variable": "s05bq01_4aa",
+      "n": 64,
+      "label": ""
+    },
+    {
+      "variable": "s09q02b",
+      "n": 62,
+      "label": ""
+    },
+    {
+      "variable": "s05bq01_4ba",
+      "n": 57,
+      "label": ""
+    },
+    {
+      "variable": "s05bq01_1aa",
+      "n": 56,
+      "label": ""
+    },
+    {
+      "variable": "s05bq01_4ac",
+      "n": 56,
+      "label": ""
+    },
+    {
+      "variable": "s05bq01_1ac",
+      "n": 54,
+      "label": ""
+    },
+    {
+      "variable": "@@Completed",
+      "n": 44,
+      "label": ""
+    },
+    {
+      "variable": "s05bq01_2aa",
+      "n": 41,
+      "label": ""
+    },
+    {
+      "variable": "s05bq01_2ac",
+      "n": 33,
+      "label": ""
+    },
+    {
+      "variable": "s05bq01_1ba",
+      "n": 30,
+      "label": ""
+    },
+    {
+      "variable": "s01bq03aa",
+      "n": 30,
+      "label": "Hommes"
+    },
+    {
+      "variable": "s05bq01_4bb",
+      "n": 28,
+      "label": ""
+    },
+    {
+      "variable": "s03aq02b",
+      "n": 27,
+      "label": ""
+    },
+    {
+      "variable": "s05bq01_5bb",
+      "n": 26,
+      "label": "Créances en souffrance au 31/12/2024"
+    },
+    {
+      "variable": "s02cq03dc",
+      "n": 26,
+      "label": ""
+    },
+    {
+      "variable": "s05bq01_5bc",
+      "n": 25,
+      "label": "Créances irrécouvrables au 31/12/2024"
+    },
+    {
+      "variable": "s02aq01_2b",
+      "n": 24,
+      "label": "II.A.1.2.B.A. Pour %rostertitle%, Quel est le taux moyen de remunération ?"
+    },
+    {
+      "variable": "s01bq04ca",
+      "n": 23,
+      "label": "Clients Particuliers - [15- 17]"
+    },
+    {
+      "variable": "s02aq03_01a",
+      "n": 22,
+      "label": "II.A.3.0.1.A. Taux nominal moyen"
+    },
+    {
+      "variable": "s02aq03_01b",
+      "n": 21,
+      "label": "II.A.3.0.1.B. Taux (TEG moyen)"
+    },
+    {
+      "variable": "s05bq01_3aa",
+      "n": 21,
+      "label": ""
+    },
+    {
+      "variable": "s07bq02ca",
+      "n": 20,
+      "label": ""
+    },
+    {
+      "variable": "s02bq02a",
+      "n": 20,
+      "label": ""
+    }
+  ],
+  "samples_by_category": {
+    "hors_fcfa_tel": [
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s01aq06",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "338496262",
+        "extracted_value": null,
+        "match": "338496262"
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s01aq06",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "338496262",
+        "extracted_value": null,
+        "match": "338496262"
+      },
+      {
+        "interview_id": "a33a0dbbe2d64ed1890bec7f24ce13e6",
+        "interview_key": "45-70-58-93",
+        "variable": "s01aq06",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "778490000",
+        "extracted_value": null,
+        "match": "778490000"
+      },
+      {
+        "interview_id": "01308d0ce8954f1aa4fd88f9489c344f",
+        "interview_key": "41-60-08-74",
+        "variable": "s01aq06",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "338490000",
+        "extracted_value": null,
+        "match": "338490000"
+      }
+    ],
+    "autres": [
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s02dq05b",
+        "roster": "s02dq05",
+        "id1": 1,
+        "id2": null,
+        "comment": "pour les categories",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s02aq03_01b",
+        "roster": "s02aq03_01",
+        "id1": 1,
+        "id2": null,
+        "comment": "\"ça \"",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s02aq01_2a",
+        "roster": "typesProdDepots",
+        "id1": 3,
+        "id2": null,
+        "comment": "\"il n’ ya pas de duree \"",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s02aq01_2a",
+        "roster": "typesProdDepots",
+        "id1": 4,
+        "id2": null,
+        "comment": "il n’ya pas de duree",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s07bq02ca",
+        "roster": "s07bq02c",
+        "id1": 4,
+        "id2": null,
+        "comment": "small world",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s07bq02ba",
+        "roster": "s07bq02b",
+        "id1": 4,
+        "id2": null,
+        "comment": "Small world",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s07bq02cc",
+        "roster": "s07bq02c",
+        "id1": 4,
+        "id2": null,
+        "comment": "donneés disponible",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s07bq02ba",
+        "roster": "s07bq02b",
+        "id1": 4,
+        "id2": null,
+        "comment": "small word",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_4bb",
+        "roster": "s05bq01_4b",
+        "id1": 2,
+        "id2": null,
+        "comment": "3",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5ba",
+        "roster": "s05bq01_5b_R",
+        "id1": 17,
+        "id2": null,
+        "comment": "0,3",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5ba",
+        "roster": "s05bq01_5b_R",
+        "id1": 19,
+        "id2": null,
+        "comment": "2,3",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s05bq01_4bb",
+        "roster": "s05bq01_4b",
+        "id1": 2,
+        "id2": null,
+        "comment": "3,9",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s05bq01_5ba",
+        "roster": "s05bq01_5b_R",
+        "id1": 7,
+        "id2": null,
+        "comment": "11,9",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_2bb",
+        "roster": "s05bq01_2b",
+        "id1": 1,
+        "id2": null,
+        "comment": "0,22",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_4bb",
+        "roster": "s05bq01_4b",
+        "id1": 2,
+        "id2": null,
+        "comment": "0,03",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5bb",
+        "roster": "s05bq01_5b_R",
+        "id1": 2,
+        "id2": null,
+        "comment": "%",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5ba",
+        "roster": "s05bq01_5b_R",
+        "id1": 8,
+        "id2": null,
+        "comment": "9",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s02bq02a",
+        "roster": "s02bq02",
+        "id1": 1,
+        "id2": null,
+        "comment": "Region de Dakar",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s02bq02a",
+        "roster": "s02bq02",
+        "id1": 1,
+        "id2": null,
+        "comment": "region dakar",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s02bq02a",
+        "roster": "s02bq02",
+        "id1": 2,
+        "id2": null,
+        "comment": "region thies",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s02bq02a",
+        "roster": "s02bq02",
+        "id1": 2,
+        "id2": null,
+        "comment": "Region de Thies",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s02bq02a",
+        "roster": "s02bq02",
+        "id1": 3,
+        "id2": null,
+        "comment": "Region de Ziguinchor",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s02bq02a",
+        "roster": "s02bq02",
+        "id1": 3,
+        "id2": null,
+        "comment": "region de ziguinchor",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s02bq02a",
+        "roster": "s02bq02",
+        "id1": 3,
+        "id2": null,
+        "comment": "Region de Diourbel",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s05bq01_4bc",
+        "roster": "s05bq01_4b",
+        "id1": 99,
+        "id2": null,
+        "comment": "98,92",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_3bc",
+        "roster": "s05bq01_3b",
+        "id1": 1,
+        "id2": null,
+        "comment": "11,96",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_3bc",
+        "roster": "s05bq01_3b",
+        "id1": 2,
+        "id2": null,
+        "comment": "45,77",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_4bc",
+        "roster": "s05bq01_4b",
+        "id1": 1,
+        "id2": null,
+        "comment": "85,52",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_4bc",
+        "roster": "s05bq01_4b",
+        "id1": 2,
+        "id2": null,
+        "comment": "1,23",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_4bc",
+        "roster": "s05bq01_4b",
+        "id1": 3,
+        "id2": null,
+        "comment": "1,08",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_4bc",
+        "roster": "s05bq01_4b",
+        "id1": 4,
+        "id2": null,
+        "comment": "1 32",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_4bc",
+        "roster": "s05bq01_4b",
+        "id1": 6,
+        "id2": null,
+        "comment": "5,31",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_4bc",
+        "roster": "s05bq01_4b",
+        "id1": 7,
+        "id2": null,
+        "comment": "5,54",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_4ba",
+        "roster": "s05bq01_4b",
+        "id1": 99,
+        "id2": null,
+        "comment": "73,9",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_4bc",
+        "roster": "s05bq01_4b",
+        "id1": 99,
+        "id2": null,
+        "comment": "98,92",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5bc",
+        "roster": "s05bq01_5b_R",
+        "id1": 3,
+        "id2": null,
+        "comment": "0,27",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5bc",
+        "roster": "s05bq01_5b_R",
+        "id1": 6,
+        "id2": null,
+        "comment": "7,28",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5bc",
+        "roster": "s05bq01_5b_R",
+        "id1": 7,
+        "id2": null,
+        "comment": "32,93",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5bc",
+        "roster": "s05bq01_5b_R",
+        "id1": 8,
+        "id2": null,
+        "comment": "16,85",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5bc",
+        "roster": "s05bq01_5b_R",
+        "id1": 9,
+        "id2": null,
+        "comment": "0,45",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5bc",
+        "roster": "s05bq01_5b_R",
+        "id1": 10,
+        "id2": null,
+        "comment": "4,08",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5bc",
+        "roster": "s05bq01_5b_R",
+        "id1": 11,
+        "id2": null,
+        "comment": "5,4",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5bc",
+        "roster": "s05bq01_5b_R",
+        "id1": 14,
+        "id2": null,
+        "comment": "0,64",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5bc",
+        "roster": "s05bq01_5b_R",
+        "id1": 17,
+        "id2": null,
+        "comment": "0,03",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5bc",
+        "roster": "s05bq01_5b_R",
+        "id1": 19,
+        "id2": null,
+        "comment": "0,29",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5ba",
+        "roster": "s05bq01_5b_R",
+        "id1": 99,
+        "id2": null,
+        "comment": "64,02",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5bc",
+        "roster": "s05bq01_5b_R",
+        "id1": 99,
+        "id2": null,
+        "comment": "67,95",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s02aq03_9a",
+        "roster": "s02aq03_9_R",
+        "id1": 7,
+        "id2": null,
+        "comment": "77,304",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s02aq03_9a",
+        "roster": "s02aq03_9_R",
+        "id1": 7,
+        "id2": null,
+        "comment": "millard",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s02aq03_9a",
+        "roster": "s02aq03_9_R",
+        "id1": 9,
+        "id2": null,
+        "comment": "2,769",
+        "extracted_value": null,
+        "match": null
+      }
+    ],
+    "qualitatif": [
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s02dq05b",
+        "roster": "s02dq05",
+        "id1": 1,
+        "id2": null,
+        "comment": "pour les autres categories il n’ont pas fait la distinction",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s02aq03_01b",
+        "roster": "s02aq03_01",
+        "id1": 1,
+        "id2": null,
+        "comment": "sa varrie avec les frais de dossier",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s02aq03_01b",
+        "roster": "s02aq03_01",
+        "id1": 5,
+        "id2": null,
+        "comment": "le teg n’est pas fixe sa varrie avec les frais de dossiers",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s02aq03_01b",
+        "roster": "s02aq03_01",
+        "id1": 6,
+        "id2": null,
+        "comment": "TGI n'est pas fixe ça varie entre les frais de dossiers",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s02aq03_01b",
+        "roster": "s02aq03_01",
+        "id1": 1,
+        "id2": null,
+        "comment": "TGI n’est pas fixe ça varie entre les frais de dossiers",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s02aq03_01b",
+        "roster": "s02aq03_01",
+        "id1": 2,
+        "id2": null,
+        "comment": "Tgi n’est pas fixe ça varie entre les frais de dossier",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s02aq01_2a",
+        "roster": "typesProdDepots",
+        "id1": 3,
+        "id2": null,
+        "comment": "Il n’y pas de durée pour les produits de depôts",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s07bq02ca",
+        "roster": "s07bq02c",
+        "id1": 2,
+        "id2": null,
+        "comment": "La banque ne travaille pas avec la moneygram",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s02aq01_2a",
+        "roster": "typesProdDepots",
+        "id1": 5,
+        "id2": null,
+        "comment": "tant que le credit est en cours la duree augmente",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s02aq03_0c",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "\"Obtenu un credit il y’a une erreur sur cette question \"",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "a33a0dbbe2d64ed1890bec7f24ce13e6",
+        "interview_key": "45-70-58-93",
+        "variable": "s02aq01_2b",
+        "roster": "typesProdDepots",
+        "id1": 1,
+        "id2": null,
+        "comment": "pour les depots a vue le taux de rènumeration est négociable",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "a33a0dbbe2d64ed1890bec7f24ce13e6",
+        "interview_key": "45-70-58-93",
+        "variable": "s02aq01_2a",
+        "roster": "typesProdDepots",
+        "id1": 3,
+        "id2": null,
+        "comment": "c’est correler uniquement au crédit",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "a33a0dbbe2d64ed1890bec7f24ce13e6",
+        "interview_key": "45-70-58-93",
+        "variable": "s01bq03aa",
+        "roster": "categoriesClients",
+        "id1": 2,
+        "id2": null,
+        "comment": "le syteme ne permet pas de faire une extraction pour faire la distinction entre client pme homme et femme",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "a33a0dbbe2d64ed1890bec7f24ce13e6",
+        "interview_key": "45-70-58-93",
+        "variable": "s01bq03aa",
+        "roster": "categoriesClients",
+        "id1": 4,
+        "id2": null,
+        "comment": "\"Le systeme ne permet pas de faire une extraction \"",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "a33a0dbbe2d64ed1890bec7f24ce13e6",
+        "interview_key": "45-70-58-93",
+        "variable": "s01bq03aa",
+        "roster": "categoriesClients",
+        "id1": 5,
+        "id2": null,
+        "comment": "ces des personnes morales pas physique",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "a33a0dbbe2d64ed1890bec7f24ce13e6",
+        "interview_key": "45-70-58-93",
+        "variable": "s01bq03aa",
+        "roster": "categoriesClients",
+        "id1": 99,
+        "id2": null,
+        "comment": "Le systeme nepermzt pasde faire une extraction",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "a33a0dbbe2d64ed1890bec7f24ce13e6",
+        "interview_key": "45-70-58-93",
+        "variable": "s01bq03ab",
+        "roster": "categoriesComptes",
+        "id1": 4,
+        "id2": null,
+        "comment": "\"le systeme ne permet pas d’estraction \"",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "a33a0dbbe2d64ed1890bec7f24ce13e6",
+        "interview_key": "45-70-58-93",
+        "variable": "s05aq01ba",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "\"la durée c’est plus d’un mois mais ils n’ont pas donner de précision \"",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "ed44fef4ffed405d80c3aa3d3958306f",
+        "interview_key": "66-93-72-85",
+        "variable": "s01aq24",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "Nous avons un president de conseil de surveillance",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "0aaafa7cbab74b2c833ad7c09e3ba13d",
+        "interview_key": "75-76-57-91",
+        "variable": "s04aq02b",
+        "roster": "s04aq02",
+        "id1": 1,
+        "id2": null,
+        "comment": "le systeme d’information ne permet pas à date de sistinguer les PME PMI ET les grandes entreprises.",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "0aaafa7cbab74b2c833ad7c09e3ba13d",
+        "interview_key": "75-76-57-91",
+        "variable": "s01bq04aa",
+        "roster": "s01bq04",
+        "id1": 1,
+        "id2": null,
+        "comment": "\"pour le moment le systeme d’information ne permet pa de faire la distinction  \"",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "d5e955e891cf42f19f6ac0071b70a2d8",
+        "interview_key": "32-98-46-31",
+        "variable": "s05aq01a",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "\"si les documents sont aux complet \"",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "0042999ada5d4078a288d77c67f5f926",
+        "interview_key": "98-93-20-87",
+        "variable": "s01aq26a",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "Au MECAP le capital social c’est des parts qui ont ete achetes par fonctionnaires",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "d687f27ac2624d5f8304f07a241f63f2",
+        "interview_key": "05-92-64-57",
+        "variable": "s02aq01_2a",
+        "roster": "typesProdDepots",
+        "id1": 2,
+        "id2": null,
+        "comment": "sa dependdel’epargneet de l’institution",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "d687f27ac2624d5f8304f07a241f63f2",
+        "interview_key": "05-92-64-57",
+        "variable": "s02aq01_2a",
+        "roster": "typesProdDepots",
+        "id1": 3,
+        "id2": null,
+        "comment": "sa depend de la duree de vie du credit",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "d687f27ac2624d5f8304f07a241f63f2",
+        "interview_key": "05-92-64-57",
+        "variable": "creditSpecifique",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "il n’y as pas de credit specifique",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "d687f27ac2624d5f8304f07a241f63f2",
+        "interview_key": "05-92-64-57",
+        "variable": "@@Completed",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "n’oubliez pas de corriger les erreurs dont j vous ai parlez",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "9f31848845aa421da1a189d140f63fba",
+        "interview_key": "06-60-99-04",
+        "variable": "s08bq03",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "le filtre se fait au niveau car eux qui leur fournis les dossiers",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "7bf5850faca14ddb9600aef0095544a5",
+        "interview_key": "10-67-43-00",
+        "variable": "s02aq01_2a",
+        "roster": "typesProdDepots",
+        "id1": 2,
+        "id2": null,
+        "comment": "\"le delais s’acheve lorsque le client recupere son argent sinon tant l’epagne est la duree s’allonge \"",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "7bf5850faca14ddb9600aef0095544a5",
+        "interview_key": "10-67-43-00",
+        "variable": "s01bq03aa",
+        "roster": "categoriesClients",
+        "id1": 2,
+        "id2": null,
+        "comment": "il ne peuvent pas fairela distinction du genre",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "7bf5850faca14ddb9600aef0095544a5",
+        "interview_key": "10-67-43-00",
+        "variable": "s01bq03ba",
+        "roster": "categoriesClients",
+        "id1": 2,
+        "id2": null,
+        "comment": "il n peuvent pasfaire la distinction du genre",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "7bf5850faca14ddb9600aef0095544a5",
+        "interview_key": "10-67-43-00",
+        "variable": "s01bq03ab",
+        "roster": "categoriesComptes",
+        "id1": 2,
+        "id2": null,
+        "comment": "il n peuvent faire la distinction du genre",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "d7f94e063fdc4be095e990a94dce3c95",
+        "interview_key": "28-57-87-70",
+        "variable": "s01bq03aa",
+        "roster": "categoriesClients",
+        "id1": 2,
+        "id2": null,
+        "comment": "il ne peut pas faire la distinction",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "7bf5850faca14ddb9600aef0095544a5",
+        "interview_key": "10-67-43-00",
+        "variable": "s02aq03_18d",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "il n’y’as pas de credit agricole pour les femmes",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "7bf5850faca14ddb9600aef0095544a5",
+        "interview_key": "10-67-43-00",
+        "variable": "s02aq03_10",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "il y’avait seulmentles credits sociaux d’urgence et il n’en font plus",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "d5e955e891cf42f19f6ac0071b70a2d8",
+        "interview_key": "32-98-46-31",
+        "variable": "s02aq03_13b",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "il n’ya pas de credit de stockage",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "d5e955e891cf42f19f6ac0071b70a2d8",
+        "interview_key": "32-98-46-31",
+        "variable": "s02aq03_13c",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "il n’y’a pas de credit de warrantage",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "d5e955e891cf42f19f6ac0071b70a2d8",
+        "interview_key": "32-98-46-31",
+        "variable": "s07bq02ba",
+        "roster": "s07bq02b",
+        "id1": 2,
+        "id2": null,
+        "comment": "ce n’est pas money gram mais small wold",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "d5c01f0936254b70b498671ca0b65a65",
+        "interview_key": "78-61-29-26",
+        "variable": "s04cq02a",
+        "roster": "s04cq02",
+        "id1": 2,
+        "id2": null,
+        "comment": "\"on ne sais pas si cest exclusif ou non \"",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "130c28d044cd4a6f8064b675d375ded9",
+        "interview_key": "36-02-32-49",
+        "variable": "s01bq03ca",
+        "roster": "categoriesClients",
+        "id1": 2,
+        "id2": null,
+        "comment": "pour les clients on ne peut pas faire une distinction sur le genre",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "130c28d044cd4a6f8064b675d375ded9",
+        "interview_key": "36-02-32-49",
+        "variable": "s01bq03ca",
+        "roster": "categoriesClients",
+        "id1": 3,
+        "id2": null,
+        "comment": "on ne peut pas faire la distinction sur  le genre ils ont donnees que le total",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "130c28d044cd4a6f8064b675d375ded9",
+        "interview_key": "36-02-32-49",
+        "variable": "s01bq03cb",
+        "roster": "categoriesComptes",
+        "id1": 2,
+        "id2": null,
+        "comment": "pour les PME le genre c’est non applicable",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "130c28d044cd4a6f8064b675d375ded9",
+        "interview_key": "36-02-32-49",
+        "variable": "s01bq03cb",
+        "roster": "categoriesComptes",
+        "id1": 4,
+        "id2": null,
+        "comment": "les grandes entreprises aussi le genre c’est non applicble",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "d687f27ac2624d5f8304f07a241f63f2",
+        "interview_key": "05-92-64-57",
+        "variable": "s07bq02cb",
+        "roster": "s07bq02c",
+        "id1": 1,
+        "id2": null,
+        "comment": "il n peuvent pas savoir la repartition",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "13a080cc300d4ef29c992ed1b5f2fdb8",
+        "interview_key": "87-72-23-84",
+        "variable": "s02aq03_5d",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "\"leur taux d’interet c’est par rapport aux types de crédit ,la banque ne fait pas \"",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "d5e955e891cf42f19f6ac0071b70a2d8",
+        "interview_key": "32-98-46-31",
+        "variable": "s01bq03aa",
+        "roster": "categoriesClients",
+        "id1": 2,
+        "id2": null,
+        "comment": "ne peut pas etre didtingue en genre",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "dba55b5c5a0a4c5487fa327dab6037c3",
+        "interview_key": "50-13-41-44",
+        "variable": "s01bq03ca",
+        "roster": "categoriesClients",
+        "id1": 2,
+        "id2": null,
+        "comment": "les PME sont composés de PME, PME agricole et GIE",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "dba55b5c5a0a4c5487fa327dab6037c3",
+        "interview_key": "50-13-41-44",
+        "variable": "s02bq01ab",
+        "roster": "s02bq01a",
+        "id1": 4,
+        "id2": null,
+        "comment": "c'est pour Grandes Entreprises, PME, PMI, GIE...",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "c2cf058e76d647cd84b0eb23fc951244",
+        "interview_key": "40-44-00-99",
+        "variable": "s05aq03",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "Message ou alerte (SMS,email etc.)",
+        "extracted_value": null,
+        "match": null
+      },
+      {
+        "interview_id": "b0e347ebe8df4ab3ac831ae6af6963ba",
+        "interview_key": "62-21-08-39",
+        "variable": "s02aq03_0c",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "même chose que la question précédente",
+        "extracted_value": null,
+        "match": null
+      }
+    ],
+    "non_disponible": [
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05cq02_4c",
+        "roster": "s05cq02_4",
+        "id1": 6,
+        "id2": null,
+        "comment": "Données non disponoble",
+        "extracted_value": null,
+        "match": "donnees non"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05cq02_4a",
+        "roster": "s05cq02_4",
+        "id1": 1,
+        "id2": null,
+        "comment": "Pas disponible",
+        "extracted_value": null,
+        "match": "pas disponible"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05cq02_4b",
+        "roster": "s05cq02_4",
+        "id1": 1,
+        "id2": null,
+        "comment": "pas disponible",
+        "extracted_value": null,
+        "match": "pas disponible"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05cq02_5c",
+        "roster": "s05cq02_5",
+        "id1": 3,
+        "id2": null,
+        "comment": "Pas disponible",
+        "extracted_value": null,
+        "match": "pas disponible"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s01aq26e",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "Il n’existe pas de non montant non nationaux pour la banque BIS",
+        "extracted_value": null,
+        "match": "n'existe pas"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s07bq02cb",
+        "roster": "s07bq02c",
+        "id1": 3,
+        "id2": null,
+        "comment": "Donnees non disponible",
+        "extracted_value": null,
+        "match": "donnees non"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s07bq02cc",
+        "roster": "s07bq02c",
+        "id1": 3,
+        "id2": null,
+        "comment": "Données non disponible",
+        "extracted_value": null,
+        "match": "donnees non"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s07bq02cb",
+        "roster": "s07bq02c",
+        "id1": 4,
+        "id2": null,
+        "comment": "Données non disponible",
+        "extracted_value": null,
+        "match": "donnees non"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s07bq02cb",
+        "roster": "s07bq02c",
+        "id1": 99,
+        "id2": null,
+        "comment": "\"Données non disponible \"",
+        "extracted_value": null,
+        "match": "donnees non"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s07bq02cc",
+        "roster": "s07bq02c",
+        "id1": 99,
+        "id2": null,
+        "comment": "Données non disponible",
+        "extracted_value": null,
+        "match": "donnees non"
+      },
+      {
+        "interview_id": "d687f27ac2624d5f8304f07a241f63f2",
+        "interview_key": "05-92-64-57",
+        "variable": "s02aq02_2d",
+        "roster": "s02aq02_2",
+        "id1": 1,
+        "id2": null,
+        "comment": "non disponible",
+        "extracted_value": null,
+        "match": "non disponible"
+      },
+      {
+        "interview_id": "d687f27ac2624d5f8304f07a241f63f2",
+        "interview_key": "05-92-64-57",
+        "variable": "s02aq02_2e",
+        "roster": "s02aq02_2",
+        "id1": 1,
+        "id2": null,
+        "comment": "non disponible",
+        "extracted_value": null,
+        "match": "non disponible"
+      },
+      {
+        "interview_id": "d5e955e891cf42f19f6ac0071b70a2d8",
+        "interview_key": "32-98-46-31",
+        "variable": "s01bq04aa",
+        "roster": "s01bq04",
+        "id1": 1,
+        "id2": null,
+        "comment": "nondisponible",
+        "extracted_value": null,
+        "match": "nondisponible"
+      },
+      {
+        "interview_id": "d5e955e891cf42f19f6ac0071b70a2d8",
+        "interview_key": "32-98-46-31",
+        "variable": "s02aq02_2a",
+        "roster": "s02aq02_2",
+        "id1": 1,
+        "id2": null,
+        "comment": "\"non disponible \"",
+        "extracted_value": null,
+        "match": "non disponible"
+      },
+      {
+        "interview_id": "68ab512da8fd44fc9e37114a4024c53c",
+        "interview_key": "73-41-54-37",
+        "variable": "s01bq03aa",
+        "roster": "categoriesClients",
+        "id1": 1,
+        "id2": null,
+        "comment": "la repartition n’est pas disponible",
+        "extracted_value": null,
+        "match": "pas disponible"
+      },
+      {
+        "interview_id": "68ab512da8fd44fc9e37114a4024c53c",
+        "interview_key": "73-41-54-37",
+        "variable": "s01bq03ab",
+        "roster": "categoriesComptes",
+        "id1": 1,
+        "id2": null,
+        "comment": "non disponible",
+        "extracted_value": null,
+        "match": "non disponible"
+      },
+      {
+        "interview_id": "68ab512da8fd44fc9e37114a4024c53c",
+        "interview_key": "73-41-54-37",
+        "variable": "s01bq03ab",
+        "roster": "categoriesComptes",
+        "id1": 3,
+        "id2": null,
+        "comment": "non disponible",
+        "extracted_value": null,
+        "match": "non disponible"
+      },
+      {
+        "interview_id": "78c3fdf77b56468aab75e52ac0947c9a",
+        "interview_key": "45-75-75-84",
+        "variable": "s02aq02_2d",
+        "roster": "s02aq02_2",
+        "id1": 1,
+        "id2": null,
+        "comment": "non disponible",
+        "extracted_value": null,
+        "match": "non disponible"
+      },
+      {
+        "interview_id": "78c3fdf77b56468aab75e52ac0947c9a",
+        "interview_key": "45-75-75-84",
+        "variable": "s02aq03_01b",
+        "roster": "s02aq03_01",
+        "id1": 2,
+        "id2": null,
+        "comment": "non disponible",
+        "extracted_value": null,
+        "match": "non disponible"
+      },
+      {
+        "interview_id": "78c3fdf77b56468aab75e52ac0947c9a",
+        "interview_key": "45-75-75-84",
+        "variable": "s02aq03_01b",
+        "roster": "s02aq03_01",
+        "id1": 3,
+        "id2": null,
+        "comment": "non disponible",
+        "extracted_value": null,
+        "match": "non disponible"
+      },
+      {
+        "interview_id": "78c3fdf77b56468aab75e52ac0947c9a",
+        "interview_key": "45-75-75-84",
+        "variable": "s02aq03_01b",
+        "roster": "s02aq03_01",
+        "id1": 4,
+        "id2": null,
+        "comment": "non disponible",
+        "extracted_value": null,
+        "match": "non disponible"
+      },
+      {
+        "interview_id": "78c3fdf77b56468aab75e52ac0947c9a",
+        "interview_key": "45-75-75-84",
+        "variable": "s02aq03_01a",
+        "roster": "s02aq03_01",
+        "id1": 5,
+        "id2": null,
+        "comment": "non disponible",
+        "extracted_value": null,
+        "match": "non disponible"
+      },
+      {
+        "interview_id": "d7f94e063fdc4be095e990a94dce3c95",
+        "interview_key": "28-57-87-70",
+        "variable": "s02bq01ca",
+        "roster": "s02bq01c",
+        "id1": 1,
+        "id2": null,
+        "comment": "\"données non disponible \"",
+        "extracted_value": null,
+        "match": "donnees non"
+      },
+      {
+        "interview_id": "d7f94e063fdc4be095e990a94dce3c95",
+        "interview_key": "28-57-87-70",
+        "variable": "s05bq01_2aa",
+        "roster": "s05bq01_2a",
+        "id1": 1,
+        "id2": null,
+        "comment": "\"données pas disponible \"",
+        "extracted_value": null,
+        "match": "pas disponible"
+      },
+      {
+        "interview_id": "6328446f308e46a09dede380220b4ba5",
+        "interview_key": "33-54-58-37",
+        "variable": "s01aq18",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "Elle ne connait pas le jour et le mois juste la date",
+        "extracted_value": null,
+        "match": "ne connait pas"
+      },
+      {
+        "interview_id": "e9776f2d8cec4dccb0838f217534497e",
+        "interview_key": "68-67-62-51",
+        "variable": "s02bq04ac",
+        "roster": "s02bq04a",
+        "id1": 1,
+        "id2": null,
+        "comment": "\"Pas de données disponibles sur les crédits rejetés \"",
+        "extracted_value": null,
+        "match": "pas de donnees"
+      },
+      {
+        "interview_id": "e9776f2d8cec4dccb0838f217534497e",
+        "interview_key": "68-67-62-51",
+        "variable": "s02bq04ac",
+        "roster": "s02bq04a",
+        "id1": 2,
+        "id2": null,
+        "comment": "\"Pas de données disponibles sur les crédits rejetés \"",
+        "extracted_value": null,
+        "match": "pas de donnees"
+      },
+      {
+        "interview_id": "e9776f2d8cec4dccb0838f217534497e",
+        "interview_key": "68-67-62-51",
+        "variable": "s02bq04ac",
+        "roster": "s02bq04a",
+        "id1": 3,
+        "id2": null,
+        "comment": "\"Pas de données disponibles sur les crédits rejetés \"",
+        "extracted_value": null,
+        "match": "pas de donnees"
+      },
+      {
+        "interview_id": "e9776f2d8cec4dccb0838f217534497e",
+        "interview_key": "68-67-62-51",
+        "variable": "s02bq04ac",
+        "roster": "s02bq04a",
+        "id1": 4,
+        "id2": null,
+        "comment": "\"Pas de données disponibles sur les crédits rejetés \"",
+        "extracted_value": null,
+        "match": "pas de donnees"
+      },
+      {
+        "interview_id": "e9776f2d8cec4dccb0838f217534497e",
+        "interview_key": "68-67-62-51",
+        "variable": "s02bq04ad",
+        "roster": "s02bq04a",
+        "id1": 4,
+        "id2": null,
+        "comment": "\"Pas de données disponibles sur les crédits rejetés \"",
+        "extracted_value": null,
+        "match": "pas de donnees"
+      },
+      {
+        "interview_id": "e9776f2d8cec4dccb0838f217534497e",
+        "interview_key": "68-67-62-51",
+        "variable": "s02bq04ac",
+        "roster": "s02bq04a",
+        "id1": 99,
+        "id2": null,
+        "comment": "\"Pas de données disponibles sur les crédits rejetés \"",
+        "extracted_value": null,
+        "match": "pas de donnees"
+      },
+      {
+        "interview_id": "e9776f2d8cec4dccb0838f217534497e",
+        "interview_key": "68-67-62-51",
+        "variable": "s02bq04ad",
+        "roster": "s02bq04a",
+        "id1": 99,
+        "id2": null,
+        "comment": "\"Pas de données disponibles sur les crédits rejetés \"",
+        "extracted_value": null,
+        "match": "pas de donnees"
+      },
+      {
+        "interview_id": "e9776f2d8cec4dccb0838f217534497e",
+        "interview_key": "68-67-62-51",
+        "variable": "s02bq04bc",
+        "roster": "s02bq04b",
+        "id1": 1,
+        "id2": null,
+        "comment": "\"Pas de données disponibles sur les crédits rejetés \"",
+        "extracted_value": null,
+        "match": "pas de donnees"
+      },
+      {
+        "interview_id": "e9776f2d8cec4dccb0838f217534497e",
+        "interview_key": "68-67-62-51",
+        "variable": "s02bq04bd",
+        "roster": "s02bq04b",
+        "id1": 1,
+        "id2": null,
+        "comment": "\"Pas de données disponibles sur les crédits rejetés \"",
+        "extracted_value": null,
+        "match": "pas de donnees"
+      },
+      {
+        "interview_id": "e9776f2d8cec4dccb0838f217534497e",
+        "interview_key": "68-67-62-51",
+        "variable": "s02bq04bc",
+        "roster": "s02bq04b",
+        "id1": 2,
+        "id2": null,
+        "comment": "\"Pas de données disponibles sur les crédits rejetés \"",
+        "extracted_value": null,
+        "match": "pas de donnees"
+      },
+      {
+        "interview_id": "e9776f2d8cec4dccb0838f217534497e",
+        "interview_key": "68-67-62-51",
+        "variable": "s02bq04bd",
+        "roster": "s02bq04b",
+        "id1": 2,
+        "id2": null,
+        "comment": "\"Pas de données disponibles sur les crédits rejetés \"",
+        "extracted_value": null,
+        "match": "pas de donnees"
+      },
+      {
+        "interview_id": "e9776f2d8cec4dccb0838f217534497e",
+        "interview_key": "68-67-62-51",
+        "variable": "s02bq04bc",
+        "roster": "s02bq04b",
+        "id1": 99,
+        "id2": null,
+        "comment": "\"Pas de données disponibles sur les crédits rejetés \"",
+        "extracted_value": null,
+        "match": "pas de donnees"
+      },
+      {
+        "interview_id": "e9776f2d8cec4dccb0838f217534497e",
+        "interview_key": "68-67-62-51",
+        "variable": "s02bq04bd",
+        "roster": "s02bq04b",
+        "id1": 99,
+        "id2": null,
+        "comment": "\"Pas de données disponibles sur les crédits rejetés \"",
+        "extracted_value": null,
+        "match": "pas de donnees"
+      },
+      {
+        "interview_id": "e9776f2d8cec4dccb0838f217534497e",
+        "interview_key": "68-67-62-51",
+        "variable": "s02bq04cc",
+        "roster": "s02bq04c",
+        "id1": 1,
+        "id2": null,
+        "comment": "\"Pas de données disponibles sur les crédits rejetés \"",
+        "extracted_value": null,
+        "match": "pas de donnees"
+      },
+      {
+        "interview_id": "e9776f2d8cec4dccb0838f217534497e",
+        "interview_key": "68-67-62-51",
+        "variable": "s02bq04cd",
+        "roster": "s02bq04c",
+        "id1": 1,
+        "id2": null,
+        "comment": "\"Pas de données disponibles sur les crédits rejetés \"",
+        "extracted_value": null,
+        "match": "pas de donnees"
+      },
+      {
+        "interview_id": "e9776f2d8cec4dccb0838f217534497e",
+        "interview_key": "68-67-62-51",
+        "variable": "s02bq04cc",
+        "roster": "s02bq04c",
+        "id1": 2,
+        "id2": null,
+        "comment": "\"Pas de données disponibles sur les crédits rejetés \"",
+        "extracted_value": null,
+        "match": "pas de donnees"
+      },
+      {
+        "interview_id": "e9776f2d8cec4dccb0838f217534497e",
+        "interview_key": "68-67-62-51",
+        "variable": "s02bq04cd",
+        "roster": "s02bq04c",
+        "id1": 2,
+        "id2": null,
+        "comment": "\"Pas de données disponibles sur les crédits rejetés \"",
+        "extracted_value": null,
+        "match": "pas de donnees"
+      },
+      {
+        "interview_id": "e9776f2d8cec4dccb0838f217534497e",
+        "interview_key": "68-67-62-51",
+        "variable": "s02bq04cc",
+        "roster": "s02bq04c",
+        "id1": 99,
+        "id2": null,
+        "comment": "\"Pas de données disponibles sur les crédits rejetés \"",
+        "extracted_value": null,
+        "match": "pas de donnees"
+      },
+      {
+        "interview_id": "e9776f2d8cec4dccb0838f217534497e",
+        "interview_key": "68-67-62-51",
+        "variable": "s02bq04cd",
+        "roster": "s02bq04c",
+        "id1": 99,
+        "id2": null,
+        "comment": "\"Pas de données disponibles sur les crédits rejetés \"",
+        "extracted_value": null,
+        "match": "pas de donnees"
+      },
+      {
+        "interview_id": "e9776f2d8cec4dccb0838f217534497e",
+        "interview_key": "68-67-62-51",
+        "variable": "s02bq04dc",
+        "roster": "s02bq04d",
+        "id1": 1,
+        "id2": null,
+        "comment": "\"Pas de données disponibles sur les crédits rejetés \"",
+        "extracted_value": null,
+        "match": "pas de donnees"
+      },
+      {
+        "interview_id": "e9776f2d8cec4dccb0838f217534497e",
+        "interview_key": "68-67-62-51",
+        "variable": "s02bq04dd",
+        "roster": "s02bq04d",
+        "id1": 1,
+        "id2": null,
+        "comment": "\"Pas de données disponibles sur les crédits rejetés \"",
+        "extracted_value": null,
+        "match": "pas de donnees"
+      },
+      {
+        "interview_id": "e9776f2d8cec4dccb0838f217534497e",
+        "interview_key": "68-67-62-51",
+        "variable": "s02bq04dc",
+        "roster": "s02bq04d",
+        "id1": 2,
+        "id2": null,
+        "comment": "\"Pas de données disponibles sur les crédits rejetés \"",
+        "extracted_value": null,
+        "match": "pas de donnees"
+      },
+      {
+        "interview_id": "e9776f2d8cec4dccb0838f217534497e",
+        "interview_key": "68-67-62-51",
+        "variable": "s02bq04dd",
+        "roster": "s02bq04d",
+        "id1": 2,
+        "id2": null,
+        "comment": "\"Pas de données disponibles sur les crédits rejetés \"",
+        "extracted_value": null,
+        "match": "pas de donnees"
+      },
+      {
+        "interview_id": "e9776f2d8cec4dccb0838f217534497e",
+        "interview_key": "68-67-62-51",
+        "variable": "s02bq04dd",
+        "roster": "s02bq04d",
+        "id1": 3,
+        "id2": null,
+        "comment": "\"Pas de données disponibles sur les crédits rejetés \"",
+        "extracted_value": null,
+        "match": "pas de donnees"
+      },
+      {
+        "interview_id": "e9776f2d8cec4dccb0838f217534497e",
+        "interview_key": "68-67-62-51",
+        "variable": "s02bq04dc",
+        "roster": "s02bq04d",
+        "id1": 5,
+        "id2": null,
+        "comment": "\" Pas de données disponibles sur les crédits rejetés \"",
+        "extracted_value": null,
+        "match": "pas de donnees"
+      }
+    ],
+    "non_applicable": [
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s02aq01_2a",
+        "roster": "typesProdDepots",
+        "id1": 5,
+        "id2": null,
+        "comment": "il n’y a pas de duree",
+        "extracted_value": null,
+        "match": "il n'y a pas de"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s02aq01_2a",
+        "roster": "typesProdDepots",
+        "id1": 5,
+        "id2": null,
+        "comment": "Il n’a pas de durée spécifique",
+        "extracted_value": null,
+        "match": "il n'a pas de"
+      },
+      {
+        "interview_id": "a33a0dbbe2d64ed1890bec7f24ce13e6",
+        "interview_key": "45-70-58-93",
+        "variable": "s02aq01_2a",
+        "roster": "typesProdDepots",
+        "id1": 1,
+        "id2": null,
+        "comment": "Pour les depots à vue il n’y a pas de durée",
+        "extracted_value": null,
+        "match": "il n'y a pas de"
+      },
+      {
+        "interview_id": "47bd7c9257dd46c19a98d4756b34e559",
+        "interview_key": "93-34-88-78",
+        "variable": "s02aq01_2a",
+        "roster": "typesProdDepots",
+        "id1": 1,
+        "id2": null,
+        "comment": "\"il n’y a pas de durée \"",
+        "extracted_value": null,
+        "match": "il n'y a pas de"
+      },
+      {
+        "interview_id": "c22d2ce4578847e39e0b311b6dd5fe2b",
+        "interview_key": "55-67-05-68",
+        "variable": "s02aq01_2a",
+        "roster": "typesProdDepots",
+        "id1": 1,
+        "id2": null,
+        "comment": "Il n’y a pas de limite",
+        "extracted_value": null,
+        "match": "il n'y a pas de"
+      },
+      {
+        "interview_id": "8ce8af1d7afc4f98a000efd6a7863799",
+        "interview_key": "62-66-81-01",
+        "variable": "s02aq01_2b",
+        "roster": "typesProdDepots",
+        "id1": 2,
+        "id2": null,
+        "comment": "on a pas de dépôt à  terme",
+        "extracted_value": null,
+        "match": "n a pas de"
+      },
+      {
+        "interview_id": "8ce8af1d7afc4f98a000efd6a7863799",
+        "interview_key": "62-66-81-01",
+        "variable": "s02dq05a",
+        "roster": "s02dq05",
+        "id1": 5,
+        "id2": null,
+        "comment": "on a pas de GAB et DAB",
+        "extracted_value": null,
+        "match": "n a pas de"
+      }
+    ],
+    "taux_pct": [
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_4ba",
+        "roster": "s05bq01_4b",
+        "id1": 2,
+        "id2": null,
+        "comment": "0,6%",
+        "extracted_value": 0.6,
+        "match": "0,6%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_4bb",
+        "roster": "s05bq01_4b",
+        "id1": 2,
+        "id2": null,
+        "comment": "7,7%",
+        "extracted_value": 7.7,
+        "match": "7,7%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_4ba",
+        "roster": "s05bq01_4b",
+        "id1": 3,
+        "id2": null,
+        "comment": "0,5%",
+        "extracted_value": 0.5,
+        "match": "0,5%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_4bb",
+        "roster": "s05bq01_4b",
+        "id1": 1,
+        "id2": null,
+        "comment": "26,4336%",
+        "extracted_value": 26.4336,
+        "match": "26,4336%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_4bb",
+        "roster": "s05bq01_4b",
+        "id1": 2,
+        "id2": null,
+        "comment": "3,9%",
+        "extracted_value": 3.9,
+        "match": "3,9%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_4bb",
+        "roster": "s05bq01_4b",
+        "id1": 3,
+        "id2": null,
+        "comment": "7,7%",
+        "extracted_value": 7.7,
+        "match": "7,7%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_4ba",
+        "roster": "s05bq01_4b",
+        "id1": 4,
+        "id2": null,
+        "comment": "0,6%",
+        "extracted_value": 0.6,
+        "match": "0,6%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_4ba",
+        "roster": "s05bq01_4b",
+        "id1": 6,
+        "id2": null,
+        "comment": "0,6%",
+        "extracted_value": 0.6,
+        "match": "0,6%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_4bb",
+        "roster": "s05bq01_4b",
+        "id1": 6,
+        "id2": null,
+        "comment": "2,7%",
+        "extracted_value": 2.7,
+        "match": "2,7%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_4ba",
+        "roster": "s05bq01_4b",
+        "id1": 7,
+        "id2": null,
+        "comment": "0,7%",
+        "extracted_value": 0.7,
+        "match": "0,7%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_4bb",
+        "roster": "s05bq01_4b",
+        "id1": 7,
+        "id2": null,
+        "comment": "2,4%",
+        "extracted_value": 2.4,
+        "match": "2,4%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_4ba",
+        "roster": "s05bq01_4b",
+        "id1": 9,
+        "id2": null,
+        "comment": "0,4%",
+        "extracted_value": 0.4,
+        "match": "0,4%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_4bb",
+        "roster": "s05bq01_4b",
+        "id1": 9,
+        "id2": null,
+        "comment": "1,9%",
+        "extracted_value": 1.9,
+        "match": "1,9%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5ba",
+        "roster": "s05bq01_5b_R",
+        "id1": 1,
+        "id2": null,
+        "comment": "3,6%",
+        "extracted_value": 3.6,
+        "match": "3,6%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5bb",
+        "roster": "s05bq01_5b_R",
+        "id1": 1,
+        "id2": null,
+        "comment": "1%",
+        "extracted_value": 1.0,
+        "match": "1%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5ba",
+        "roster": "s05bq01_5b_R",
+        "id1": 2,
+        "id2": null,
+        "comment": "0,3%",
+        "extracted_value": 0.3,
+        "match": "0,3%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5ba",
+        "roster": "s05bq01_5b_R",
+        "id1": 4,
+        "id2": null,
+        "comment": "2,4%",
+        "extracted_value": 2.4,
+        "match": "2,4%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5ba",
+        "roster": "s05bq01_5b_R",
+        "id1": 6,
+        "id2": null,
+        "comment": "6,6%",
+        "extracted_value": 6.6,
+        "match": "6,6%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5ba",
+        "roster": "s05bq01_5b_R",
+        "id1": 7,
+        "id2": null,
+        "comment": "11,9%",
+        "extracted_value": 11.9,
+        "match": "11,9%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5bb",
+        "roster": "s05bq01_5b_R",
+        "id1": 7,
+        "id2": null,
+        "comment": "24%",
+        "extracted_value": 24.0,
+        "match": "24%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5ba",
+        "roster": "s05bq01_5b_R",
+        "id1": 8,
+        "id2": null,
+        "comment": "9,5%",
+        "extracted_value": 9.5,
+        "match": "9,5%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5bb",
+        "roster": "s05bq01_5b_R",
+        "id1": 8,
+        "id2": null,
+        "comment": "6%",
+        "extracted_value": 6.0,
+        "match": "6%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5ba",
+        "roster": "s05bq01_5b_R",
+        "id1": 9,
+        "id2": null,
+        "comment": "0,5%",
+        "extracted_value": 0.5,
+        "match": "0,5%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5ba",
+        "roster": "s05bq01_5b_R",
+        "id1": 11,
+        "id2": null,
+        "comment": "2’6%",
+        "extracted_value": 6.0,
+        "match": "6%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5bb",
+        "roster": "s05bq01_5b_R",
+        "id1": 11,
+        "id2": null,
+        "comment": "3%",
+        "extracted_value": 3.0,
+        "match": "3%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5ba",
+        "roster": "s05bq01_5b_R",
+        "id1": 11,
+        "id2": null,
+        "comment": "2,6%",
+        "extracted_value": 2.6,
+        "match": "2,6%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5ba",
+        "roster": "s05bq01_5b_R",
+        "id1": 12,
+        "id2": null,
+        "comment": "7%",
+        "extracted_value": 7.0,
+        "match": "7%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5bb",
+        "roster": "s05bq01_5b_R",
+        "id1": 12,
+        "id2": null,
+        "comment": "31%",
+        "extracted_value": 31.0,
+        "match": "31%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5ba",
+        "roster": "s05bq01_5b_R",
+        "id1": 13,
+        "id2": null,
+        "comment": "0,5%",
+        "extracted_value": 0.5,
+        "match": "0,5%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5bb",
+        "roster": "s05bq01_5b_R",
+        "id1": 13,
+        "id2": null,
+        "comment": "3%",
+        "extracted_value": 3.0,
+        "match": "3%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5ba",
+        "roster": "s05bq01_5b_R",
+        "id1": 14,
+        "id2": null,
+        "comment": "0,6%",
+        "extracted_value": 0.6,
+        "match": "0,6%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5bb",
+        "roster": "s05bq01_5b_R",
+        "id1": 14,
+        "id2": null,
+        "comment": "4%",
+        "extracted_value": 4.0,
+        "match": "4%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5ba",
+        "roster": "s05bq01_5b_R",
+        "id1": 15,
+        "id2": null,
+        "comment": "29,7%",
+        "extracted_value": 29.7,
+        "match": "29,7%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5bb",
+        "roster": "s05bq01_5b_R",
+        "id1": 15,
+        "id2": null,
+        "comment": "67%",
+        "extracted_value": 67.0,
+        "match": "67%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5ba",
+        "roster": "s05bq01_5b_R",
+        "id1": 17,
+        "id2": null,
+        "comment": "0,3%",
+        "extracted_value": 0.3,
+        "match": "0,3%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5bb",
+        "roster": "s05bq01_5b_R",
+        "id1": 17,
+        "id2": null,
+        "comment": "14%",
+        "extracted_value": 14.0,
+        "match": "14%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5ba",
+        "roster": "s05bq01_5b_R",
+        "id1": 19,
+        "id2": null,
+        "comment": "2,3%",
+        "extracted_value": 2.3,
+        "match": "2,3%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5bb",
+        "roster": "s05bq01_5b_R",
+        "id1": 19,
+        "id2": null,
+        "comment": "11%",
+        "extracted_value": 11.0,
+        "match": "11%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5ba",
+        "roster": "s05bq01_5b_R",
+        "id1": 20,
+        "id2": null,
+        "comment": "0%",
+        "extracted_value": 0.0,
+        "match": "0%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5bb",
+        "roster": "s05bq01_5b_R",
+        "id1": 20,
+        "id2": null,
+        "comment": "0%",
+        "extracted_value": 0.0,
+        "match": "0%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5ba",
+        "roster": "s05bq01_5b_R",
+        "id1": 21,
+        "id2": null,
+        "comment": "0%",
+        "extracted_value": 0.0,
+        "match": "0%"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s05bq01_5bb",
+        "roster": "s05bq01_5b_R",
+        "id1": 21,
+        "id2": null,
+        "comment": "0%",
+        "extracted_value": 0.0,
+        "match": "0%"
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s05bq01_4bb",
+        "roster": "s05bq01_4b",
+        "id1": 1,
+        "id2": null,
+        "comment": "26,4336%",
+        "extracted_value": 26.4336,
+        "match": "26,4336%"
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s05bq01_4ba",
+        "roster": "s05bq01_4b",
+        "id1": 2,
+        "id2": null,
+        "comment": "0,6%",
+        "extracted_value": 0.6,
+        "match": "0,6%"
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s05bq01_4ba",
+        "roster": "s05bq01_4b",
+        "id1": 3,
+        "id2": null,
+        "comment": "0,5%",
+        "extracted_value": 0.5,
+        "match": "0,5%"
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s05bq01_4bb",
+        "roster": "s05bq01_4b",
+        "id1": 3,
+        "id2": null,
+        "comment": "7,7%",
+        "extracted_value": 7.7,
+        "match": "7,7%"
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s05bq01_4ba",
+        "roster": "s05bq01_4b",
+        "id1": 4,
+        "id2": null,
+        "comment": "0,6%",
+        "extracted_value": 0.6,
+        "match": "0,6%"
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s05bq01_4bb",
+        "roster": "s05bq01_4b",
+        "id1": 6,
+        "id2": null,
+        "comment": "2,7%",
+        "extracted_value": 2.7,
+        "match": "2,7%"
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s05bq01_4ba",
+        "roster": "s05bq01_4b",
+        "id1": 7,
+        "id2": null,
+        "comment": "0,7%",
+        "extracted_value": 0.7,
+        "match": "0,7%"
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s05bq01_4bb",
+        "roster": "s05bq01_4b",
+        "id1": 7,
+        "id2": null,
+        "comment": "2,4%",
+        "extracted_value": 2.4,
+        "match": "2,4%"
+      }
+    ],
+    "milliards": [
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s02aq03_9a",
+        "roster": "s02aq03_9_R",
+        "id1": 1,
+        "id2": null,
+        "comment": "26,836 millard",
+        "extracted_value": 26836000000.0,
+        "match": "26,836 millard"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s02aq03_9a",
+        "roster": "s02aq03_9_R",
+        "id1": 1,
+        "id2": null,
+        "comment": "26,836milliars",
+        "extracted_value": 26836000000.0,
+        "match": "26,836milliars"
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s02aq03_9b",
+        "roster": "s02aq03_9_R",
+        "id1": 1,
+        "id2": null,
+        "comment": "25,954 millard",
+        "extracted_value": 25954000000.0,
+        "match": "25,954 millard"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s02aq03_9b",
+        "roster": "s02aq03_9_R",
+        "id1": 1,
+        "id2": null,
+        "comment": "25,954milliards",
+        "extracted_value": 25954000000.0,
+        "match": "25,954milliards"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s02aq03_9a",
+        "roster": "s02aq03_9_R",
+        "id1": 3,
+        "id2": null,
+        "comment": "73,804milliards",
+        "extracted_value": 73804000000.0,
+        "match": "73,804milliards"
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s02aq03_9a",
+        "roster": "s02aq03_9_R",
+        "id1": 3,
+        "id2": null,
+        "comment": "73,804 millard",
+        "extracted_value": 73804000000.0,
+        "match": "73,804 millard"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s02aq03_9b",
+        "roster": "s02aq03_9_R",
+        "id1": 3,
+        "id2": null,
+        "comment": "57,26milliards",
+        "extracted_value": 57260000000.0,
+        "match": "57,26milliards"
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s02aq03_9b",
+        "roster": "s02aq03_9_R",
+        "id1": 3,
+        "id2": null,
+        "comment": "57,26 millard",
+        "extracted_value": 57260000000.0,
+        "match": "57,26 millard"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s02aq03_9a",
+        "roster": "s02aq03_9_R",
+        "id1": 4,
+        "id2": null,
+        "comment": "16,503milliards",
+        "extracted_value": 16503000000.0,
+        "match": "16,503milliards"
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s02aq03_9a",
+        "roster": "s02aq03_9_R",
+        "id1": 4,
+        "id2": null,
+        "comment": "16,503 millard",
+        "extracted_value": 16503000000.0,
+        "match": "16,503 millard"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s02aq03_9b",
+        "roster": "s02aq03_9_R",
+        "id1": 4,
+        "id2": null,
+        "comment": "17,15milliards",
+        "extracted_value": 17149999999.999998,
+        "match": "17,15milliards"
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s02aq03_9b",
+        "roster": "s02aq03_9_R",
+        "id1": 4,
+        "id2": null,
+        "comment": "17,15 millard",
+        "extracted_value": 17149999999.999998,
+        "match": "17,15 millard"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s02aq03_9a",
+        "roster": "s02aq03_9_R",
+        "id1": 6,
+        "id2": null,
+        "comment": "57,868milliards",
+        "extracted_value": 57868000000.0,
+        "match": "57,868milliards"
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s02aq03_9a",
+        "roster": "s02aq03_9_R",
+        "id1": 6,
+        "id2": null,
+        "comment": "57,868 millard",
+        "extracted_value": 57868000000.0,
+        "match": "57,868 millard"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s02aq03_9b",
+        "roster": "s02aq03_9_R",
+        "id1": 6,
+        "id2": null,
+        "comment": "56,699milliards",
+        "extracted_value": 56699000000.0,
+        "match": "56,699milliards"
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s02aq03_9b",
+        "roster": "s02aq03_9_R",
+        "id1": 6,
+        "id2": null,
+        "comment": "56,699 millard",
+        "extracted_value": 56699000000.0,
+        "match": "56,699 millard"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s02aq03_9a",
+        "roster": "s02aq03_9_R",
+        "id1": 7,
+        "id2": null,
+        "comment": "77,304milliards",
+        "extracted_value": 77304000000.0,
+        "match": "77,304milliards"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s02aq03_9b",
+        "roster": "s02aq03_9_R",
+        "id1": 7,
+        "id2": null,
+        "comment": "86,492milliards",
+        "extracted_value": 86492000000.0,
+        "match": "86,492milliards"
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s02aq03_9b",
+        "roster": "s02aq03_9_R",
+        "id1": 7,
+        "id2": null,
+        "comment": "86,492 millard",
+        "extracted_value": 86492000000.0,
+        "match": "86,492 millard"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s02aq03_9a",
+        "roster": "s02aq03_9_R",
+        "id1": 8,
+        "id2": null,
+        "comment": "138,198milliards",
+        "extracted_value": 138198000000.0,
+        "match": "138,198milliards"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s02aq03_9b",
+        "roster": "s02aq03_9_R",
+        "id1": 8,
+        "id2": null,
+        "comment": "67,525milliards",
+        "extracted_value": 67525000000.00001,
+        "match": "67,525milliards"
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s02aq03_9a",
+        "roster": "s02aq03_9_R",
+        "id1": 8,
+        "id2": null,
+        "comment": "138,198 millard",
+        "extracted_value": 138198000000.0,
+        "match": "138,198 millard"
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s02aq03_9b",
+        "roster": "s02aq03_9_R",
+        "id1": 8,
+        "id2": null,
+        "comment": "67,525 millard",
+        "extracted_value": 67525000000.00001,
+        "match": "67,525 millard"
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s02aq03_9a",
+        "roster": "s02aq03_9_R",
+        "id1": 9,
+        "id2": null,
+        "comment": "2,769 millard",
+        "extracted_value": 2769000000.0,
+        "match": "2,769 millard"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s02aq03_9b",
+        "roster": "s02aq03_9_R",
+        "id1": 9,
+        "id2": null,
+        "comment": "3,649millards",
+        "extracted_value": 3649000000.0,
+        "match": "3,649millards"
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s02aq03_9b",
+        "roster": "s02aq03_9_R",
+        "id1": 9,
+        "id2": null,
+        "comment": "3,649 millard",
+        "extracted_value": 3649000000.0,
+        "match": "3,649 millard"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s02aq03_9a",
+        "roster": "s02aq03_9_R",
+        "id1": 10,
+        "id2": null,
+        "comment": "5,712milliards",
+        "extracted_value": 5712000000.0,
+        "match": "5,712milliards"
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s02aq03_9a",
+        "roster": "s02aq03_9_R",
+        "id1": 10,
+        "id2": null,
+        "comment": "5,712 millard",
+        "extracted_value": 5712000000.0,
+        "match": "5,712 millard"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s02aq03_9b",
+        "roster": "s02aq03_9_R",
+        "id1": 10,
+        "id2": null,
+        "comment": "4,819milliards",
+        "extracted_value": 4819000000.0,
+        "match": "4,819milliards"
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s02aq03_9b",
+        "roster": "s02aq03_9_R",
+        "id1": 10,
+        "id2": null,
+        "comment": "4,819 millard",
+        "extracted_value": 4819000000.0,
+        "match": "4,819 millard"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s02aq03_9a",
+        "roster": "s02aq03_9_R",
+        "id1": 11,
+        "id2": null,
+        "comment": "14,555milliards",
+        "extracted_value": 14555000000.0,
+        "match": "14,555milliards"
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s02aq03_9a",
+        "roster": "s02aq03_9_R",
+        "id1": 11,
+        "id2": null,
+        "comment": "14,555 millard",
+        "extracted_value": 14555000000.0,
+        "match": "14,555 millard"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s02aq03_9b",
+        "roster": "s02aq03_9_R",
+        "id1": 11,
+        "id2": null,
+        "comment": "18,258milliards",
+        "extracted_value": 18258000000.0,
+        "match": "18,258milliards"
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s02aq03_9b",
+        "roster": "s02aq03_9_R",
+        "id1": 11,
+        "id2": null,
+        "comment": "18,258 millards",
+        "extracted_value": 18258000000.0,
+        "match": "18,258 millards"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s02aq03_9a",
+        "roster": "s02aq03_9_R",
+        "id1": 12,
+        "id2": null,
+        "comment": "32,007milliards",
+        "extracted_value": 32006999999.999996,
+        "match": "32,007milliards"
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s02aq03_9a",
+        "roster": "s02aq03_9_R",
+        "id1": 12,
+        "id2": null,
+        "comment": "32,007 millard",
+        "extracted_value": 32006999999.999996,
+        "match": "32,007 millard"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s02aq03_9b",
+        "roster": "s02aq03_9_R",
+        "id1": 12,
+        "id2": null,
+        "comment": "42,65milliards",
+        "extracted_value": 42650000000.0,
+        "match": "42,65milliards"
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s02aq03_9b",
+        "roster": "s02aq03_9_R",
+        "id1": 12,
+        "id2": null,
+        "comment": "42,65 millard",
+        "extracted_value": 42650000000.0,
+        "match": "42,65 millard"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s02aq03_9a",
+        "roster": "s02aq03_9_R",
+        "id1": 13,
+        "id2": null,
+        "comment": "4,239milliards",
+        "extracted_value": 4239000000.0,
+        "match": "4,239milliards"
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s02aq03_9a",
+        "roster": "s02aq03_9_R",
+        "id1": 13,
+        "id2": null,
+        "comment": "4,239 millard",
+        "extracted_value": 4239000000.0,
+        "match": "4,239 millard"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s02aq03_9b",
+        "roster": "s02aq03_9_R",
+        "id1": 13,
+        "id2": null,
+        "comment": "3,663milliards",
+        "extracted_value": 3663000000.0,
+        "match": "3,663milliards"
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s02aq03_9b",
+        "roster": "s02aq03_9_R",
+        "id1": 13,
+        "id2": null,
+        "comment": "3,663 millard",
+        "extracted_value": 3663000000.0,
+        "match": "3,663 millard"
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s02aq03_9a",
+        "roster": "s02aq03_9_R",
+        "id1": 14,
+        "id2": null,
+        "comment": "2,64 millard",
+        "extracted_value": 2640000000.0,
+        "match": "2,64 millard"
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s02aq03_9b",
+        "roster": "s02aq03_9_R",
+        "id1": 14,
+        "id2": null,
+        "comment": "2,575 millard",
+        "extracted_value": 2575000000.0,
+        "match": "2,575 millard"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s02aq03_9b",
+        "roster": "s02aq03_9_R",
+        "id1": 14,
+        "id2": null,
+        "comment": "2,575millards",
+        "extracted_value": 2575000000.0,
+        "match": "2,575millards"
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s02aq03_9a",
+        "roster": "s02aq03_9_R",
+        "id1": 15,
+        "id2": null,
+        "comment": "153,565 millard",
+        "extracted_value": 153565000000.0,
+        "match": "153,565 millard"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s02aq03_9a",
+        "roster": "s02aq03_9_R",
+        "id1": 15,
+        "id2": null,
+        "comment": "153,565milliards",
+        "extracted_value": 153565000000.0,
+        "match": "153,565milliards"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s02aq03_9b",
+        "roster": "s02aq03_9_R",
+        "id1": 15,
+        "id2": null,
+        "comment": "211,252milliards",
+        "extracted_value": 211252000000.0,
+        "match": "211,252milliards"
+      },
+      {
+        "interview_id": "678a0bd89c404435919bfade3cc313e5",
+        "interview_key": "11-44-01-82",
+        "variable": "s02aq03_9b",
+        "roster": "s02aq03_9_R",
+        "id1": 15,
+        "id2": null,
+        "comment": "211,252 millard",
+        "extracted_value": 211252000000.0,
+        "match": "211,252 millard"
+      },
+      {
+        "interview_id": "eb9d19444311487c809c5276dba0a382",
+        "interview_key": "08-84-79-60",
+        "variable": "s02aq03_9a",
+        "roster": "s02aq03_9_R",
+        "id1": 17,
+        "id2": null,
+        "comment": "3,076milliards",
+        "extracted_value": 3076000000.0,
+        "match": "3,076milliards"
+      }
+    ],
+    "valeurs_brutes": [
+      {
+        "interview_id": "a33a0dbbe2d64ed1890bec7f24ce13e6",
+        "interview_key": "45-70-58-93",
+        "variable": "s09q02a",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "777371785",
+        "extracted_value": 777371785.0,
+        "match": "777371785"
+      },
+      {
+        "interview_id": "a33a0dbbe2d64ed1890bec7f24ce13e6",
+        "interview_key": "45-70-58-93",
+        "variable": "s09q02b",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "338490000",
+        "extracted_value": 338490000.0,
+        "match": "338490000"
+      },
+      {
+        "interview_id": "a33a0dbbe2d64ed1890bec7f24ce13e6",
+        "interview_key": "45-70-58-93",
+        "variable": "s05bq01_1ba",
+        "roster": "s05bq01_1b",
+        "id1": 1,
+        "id2": null,
+        "comment": "4319308632",
+        "extracted_value": 4319308632.0,
+        "match": "4319308632"
+      },
+      {
+        "interview_id": "a33a0dbbe2d64ed1890bec7f24ce13e6",
+        "interview_key": "45-70-58-93",
+        "variable": "s05bq01_1ba",
+        "roster": "s05bq01_1b",
+        "id1": 3,
+        "id2": null,
+        "comment": "129952580",
+        "extracted_value": 129952580.0,
+        "match": "129952580"
+      },
+      {
+        "interview_id": "a33a0dbbe2d64ed1890bec7f24ce13e6",
+        "interview_key": "45-70-58-93",
+        "variable": "s05bq01_1ba",
+        "roster": "s05bq01_1b",
+        "id1": 3,
+        "id2": null,
+        "comment": "129952580517",
+        "extracted_value": 129952580517.0,
+        "match": "129952580517"
+      },
+      {
+        "interview_id": "a33a0dbbe2d64ed1890bec7f24ce13e6",
+        "interview_key": "45-70-58-93",
+        "variable": "s05bq01_1ba",
+        "roster": "s05bq01_1b",
+        "id1": 4,
+        "id2": null,
+        "comment": "7 735 749 818",
+        "extracted_value": 7735749818.0,
+        "match": "7 735 749 818"
+      },
+      {
+        "interview_id": "a33a0dbbe2d64ed1890bec7f24ce13e6",
+        "interview_key": "45-70-58-93",
+        "variable": "s05bq01_2ba",
+        "roster": "s05bq01_2b",
+        "id1": 1,
+        "id2": null,
+        "comment": "18453471275",
+        "extracted_value": 18453471275.0,
+        "match": "18453471275"
+      },
+      {
+        "interview_id": "a33a0dbbe2d64ed1890bec7f24ce13e6",
+        "interview_key": "45-70-58-93",
+        "variable": "s05bq01_2ba",
+        "roster": "s05bq01_2b",
+        "id1": 2,
+        "id2": null,
+        "comment": "7 128 904 447",
+        "extracted_value": 7128904447.0,
+        "match": "7 128 904 447"
+      },
+      {
+        "interview_id": "a33a0dbbe2d64ed1890bec7f24ce13e6",
+        "interview_key": "45-70-58-93",
+        "variable": "s05bq01_3ba",
+        "roster": "s05bq01_3b",
+        "id1": 2,
+        "id2": null,
+        "comment": "23 723260 077",
+        "extracted_value": 23723260077.0,
+        "match": "23 723260 077"
+      },
+      {
+        "interview_id": "a33a0dbbe2d64ed1890bec7f24ce13e6",
+        "interview_key": "45-70-58-93",
+        "variable": "s05bq01_2ba",
+        "roster": "s05bq01_2b",
+        "id1": 99,
+        "id2": null,
+        "comment": "25 582 376 010",
+        "extracted_value": 25582376010.0,
+        "match": "25 582 376 010"
+      },
+      {
+        "interview_id": "0aaafa7cbab74b2c833ad7c09e3ba13d",
+        "interview_key": "75-76-57-91",
+        "variable": "s04aq02a",
+        "roster": "s04aq02",
+        "id1": 5,
+        "id2": null,
+        "comment": "9531554729915",
+        "extracted_value": 9531554729915.0,
+        "match": "9531554729915"
+      },
+      {
+        "interview_id": "dba55b5c5a0a4c5487fa327dab6037c3",
+        "interview_key": "50-13-41-44",
+        "variable": "s09q02a",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "781524952",
+        "extracted_value": 781524952.0,
+        "match": "781524952"
+      },
+      {
+        "interview_id": "6841faa99d2c4ecc9ce4f264fff687d5",
+        "interview_key": "36-85-54-63",
+        "variable": "s09q02a",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "770977073",
+        "extracted_value": 770977073.0,
+        "match": "770977073"
+      },
+      {
+        "interview_id": "7000620ac80640d8a90bc8c12829d9a5",
+        "interview_key": "28-58-76-93",
+        "variable": "s09q02a",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "773322008",
+        "extracted_value": 773322008.0,
+        "match": "773322008"
+      },
+      {
+        "interview_id": "7000620ac80640d8a90bc8c12829d9a5",
+        "interview_key": "28-58-76-93",
+        "variable": "s09q02b",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "338498600",
+        "extracted_value": 338498600.0,
+        "match": "338498600"
+      },
+      {
+        "interview_id": "7f5fcd074fd24d50a7692e26234ce39c",
+        "interview_key": "20-23-52-05",
+        "variable": "s09q02b",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "778854412",
+        "extracted_value": 778854412.0,
+        "match": "778854412"
+      },
+      {
+        "interview_id": "d7f94e063fdc4be095e990a94dce3c95",
+        "interview_key": "28-57-87-70",
+        "variable": "s09q02b",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "765296703",
+        "extracted_value": 765296703.0,
+        "match": "765296703"
+      },
+      {
+        "interview_id": "0ef3c26535b9480d9fdd15d575bab128",
+        "interview_key": "35-97-80-18",
+        "variable": "s09q02a",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "776574390",
+        "extracted_value": 776574390.0,
+        "match": "776574390"
+      },
+      {
+        "interview_id": "7a7f48cf49fb46b185f4faac2a4ed608",
+        "interview_key": "00-86-34-91",
+        "variable": "s09q02a",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "777661385",
+        "extracted_value": 777661385.0,
+        "match": "777661385"
+      },
+      {
+        "interview_id": "7a7f48cf49fb46b185f4faac2a4ed608",
+        "interview_key": "00-86-34-91",
+        "variable": "s09q02b",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "786313089",
+        "extracted_value": 786313089.0,
+        "match": "786313089"
+      },
+      {
+        "interview_id": "d5e955e891cf42f19f6ac0071b70a2d8",
+        "interview_key": "32-98-46-31",
+        "variable": "s02aq03_9b",
+        "roster": "s02aq03_9_R",
+        "id1": 3,
+        "id2": null,
+        "comment": "15230387959",
+        "extracted_value": 15230387959.0,
+        "match": "15230387959"
+      },
+      {
+        "interview_id": "d5e955e891cf42f19f6ac0071b70a2d8",
+        "interview_key": "32-98-46-31",
+        "variable": "s02aq03_9a",
+        "roster": "s02aq03_9_R",
+        "id1": 3,
+        "id2": null,
+        "comment": "14755686859",
+        "extracted_value": 14755686859.0,
+        "match": "14755686859"
+      },
+      {
+        "interview_id": "d5e955e891cf42f19f6ac0071b70a2d8",
+        "interview_key": "32-98-46-31",
+        "variable": "s02aq03_9a",
+        "roster": "s02aq03_9_R",
+        "id1": 4,
+        "id2": null,
+        "comment": "61668382547",
+        "extracted_value": 61668382547.0,
+        "match": "61668382547"
+      },
+      {
+        "interview_id": "d5e955e891cf42f19f6ac0071b70a2d8",
+        "interview_key": "32-98-46-31",
+        "variable": "s02aq03_9b",
+        "roster": "s02aq03_9_R",
+        "id1": 4,
+        "id2": null,
+        "comment": "26825784571",
+        "extracted_value": 26825784571.0,
+        "match": "26825784571"
+      },
+      {
+        "interview_id": "dd01cbd6f1e241deae143121ab10cb0c",
+        "interview_key": "94-98-19-35",
+        "variable": "s09q02a",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "776686685",
+        "extracted_value": 776686685.0,
+        "match": "776686685"
+      },
+      {
+        "interview_id": "dd01cbd6f1e241deae143121ab10cb0c",
+        "interview_key": "94-98-19-35",
+        "variable": "s09q02b",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "775261447",
+        "extracted_value": 775261447.0,
+        "match": "775261447"
+      },
+      {
+        "interview_id": "896707e399e04b4eafe874d62eeea502",
+        "interview_key": "12-76-84-68",
+        "variable": "s09q02b",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "775291663",
+        "extracted_value": 775291663.0,
+        "match": "775291663"
+      },
+      {
+        "interview_id": "896707e399e04b4eafe874d62eeea502",
+        "interview_key": "12-76-84-68",
+        "variable": "s09q02a",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "771347171",
+        "extracted_value": 771347171.0,
+        "match": "771347171"
+      },
+      {
+        "interview_id": "d5c01f0936254b70b498671ca0b65a65",
+        "interview_key": "78-61-29-26",
+        "variable": "s04aq02a",
+        "roster": "s04aq02",
+        "id1": 3,
+        "id2": null,
+        "comment": "23362909454",
+        "extracted_value": 23362909454.0,
+        "match": "23362909454"
+      },
+      {
+        "interview_id": "d5c01f0936254b70b498671ca0b65a65",
+        "interview_key": "78-61-29-26",
+        "variable": "s04aq02a",
+        "roster": "s04aq02",
+        "id1": 5,
+        "id2": null,
+        "comment": "52638729043",
+        "extracted_value": 52638729043.0,
+        "match": "52638729043"
+      },
+      {
+        "interview_id": "fce7b801254a43c08e27ad6b2d199e94",
+        "interview_key": "29-78-44-94",
+        "variable": "s09q02b",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "771323294",
+        "extracted_value": 771323294.0,
+        "match": "771323294"
+      },
+      {
+        "interview_id": "abf217cf2a9c4ef09d66a995adf316a8",
+        "interview_key": "49-53-60-81",
+        "variable": "s09q02a",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "770917268",
+        "extracted_value": 770917268.0,
+        "match": "770917268"
+      },
+      {
+        "interview_id": "abf217cf2a9c4ef09d66a995adf316a8",
+        "interview_key": "49-53-60-81",
+        "variable": "s09q02b",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "775406493",
+        "extracted_value": 775406493.0,
+        "match": "775406493"
+      },
+      {
+        "interview_id": "06b2569a3c234f18b182866619db78c4",
+        "interview_key": "54-87-19-89",
+        "variable": "s09q02b",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "781501514",
+        "extracted_value": 781501514.0,
+        "match": "781501514"
+      },
+      {
+        "interview_id": "dd722e99ca674075afd5665edfdb3321",
+        "interview_key": "40-40-63-48",
+        "variable": "s02aq03_9a",
+        "roster": "s02aq03_9_R",
+        "id1": 1,
+        "id2": null,
+        "comment": "7321802797",
+        "extracted_value": 7321802797.0,
+        "match": "7321802797"
+      },
+      {
+        "interview_id": "dd722e99ca674075afd5665edfdb3321",
+        "interview_key": "40-40-63-48",
+        "variable": "s02aq03_9a",
+        "roster": "s02aq03_9_R",
+        "id1": 8,
+        "id2": null,
+        "comment": "2689494642",
+        "extracted_value": 2689494642.0,
+        "match": "2689494642"
+      },
+      {
+        "interview_id": "dd722e99ca674075afd5665edfdb3321",
+        "interview_key": "40-40-63-48",
+        "variable": "s02aq03_9a",
+        "roster": "s02aq03_9_R",
+        "id1": 12,
+        "id2": null,
+        "comment": "5763588956",
+        "extracted_value": 5763588956.0,
+        "match": "5763588956"
+      },
+      {
+        "interview_id": "fdb251ca222c4de9b29925f7d6dd2543",
+        "interview_key": "75-76-03-10",
+        "variable": "s09q02a",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "774297046",
+        "extracted_value": 774297046.0,
+        "match": "774297046"
+      },
+      {
+        "interview_id": "fdb251ca222c4de9b29925f7d6dd2543",
+        "interview_key": "75-76-03-10",
+        "variable": "s09q02b",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "78564048",
+        "extracted_value": 78564048.0,
+        "match": "78564048"
+      },
+      {
+        "interview_id": "d39a071c29834a96984b1ba15e8ff816",
+        "interview_key": "88-58-72-82",
+        "variable": "s09q02a",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "771994650",
+        "extracted_value": 771994650.0,
+        "match": "771994650"
+      },
+      {
+        "interview_id": "d39a071c29834a96984b1ba15e8ff816",
+        "interview_key": "88-58-72-82",
+        "variable": "s09q02b",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "774457027",
+        "extracted_value": 774457027.0,
+        "match": "774457027"
+      },
+      {
+        "interview_id": "a7d32521bfe942a6b401705adbfaa688",
+        "interview_key": "13-46-69-80",
+        "variable": "s09q02a",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "773928988",
+        "extracted_value": 773928988.0,
+        "match": "773928988"
+      },
+      {
+        "interview_id": "a7d32521bfe942a6b401705adbfaa688",
+        "interview_key": "13-46-69-80",
+        "variable": "s09q02b",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "338650515",
+        "extracted_value": 338650515.0,
+        "match": "338650515"
+      },
+      {
+        "interview_id": "c2cf058e76d647cd84b0eb23fc951244",
+        "interview_key": "40-44-00-99",
+        "variable": "s02aq03_9b",
+        "roster": "s02aq03_9_R",
+        "id1": 1,
+        "id2": null,
+        "comment": "2536294558",
+        "extracted_value": 2536294558.0,
+        "match": "2536294558"
+      },
+      {
+        "interview_id": "c2cf058e76d647cd84b0eb23fc951244",
+        "interview_key": "40-44-00-99",
+        "variable": "s02aq03_9a",
+        "roster": "s02aq03_9_R",
+        "id1": 6,
+        "id2": null,
+        "comment": "3728674837",
+        "extracted_value": 3728674837.0,
+        "match": "3728674837"
+      },
+      {
+        "interview_id": "c2cf058e76d647cd84b0eb23fc951244",
+        "interview_key": "40-44-00-99",
+        "variable": "s02aq03_9b",
+        "roster": "s02aq03_9_R",
+        "id1": 6,
+        "id2": null,
+        "comment": "3586522743",
+        "extracted_value": 3586522743.0,
+        "match": "3586522743"
+      },
+      {
+        "interview_id": "fde21dd2a1a0459281059be7d15f679d",
+        "interview_key": "03-75-62-92",
+        "variable": "s09q02a",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "338393600",
+        "extracted_value": 338393600.0,
+        "match": "338393600"
+      },
+      {
+        "interview_id": "fde21dd2a1a0459281059be7d15f679d",
+        "interview_key": "03-75-62-92",
+        "variable": "s09q02b",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "775343816",
+        "extracted_value": 775343816.0,
+        "match": "775343816"
+      },
+      {
+        "interview_id": "c2cf058e76d647cd84b0eb23fc951244",
+        "interview_key": "40-44-00-99",
+        "variable": "s02aq03_9b",
+        "roster": "s02aq03_9_R",
+        "id1": 8,
+        "id2": null,
+        "comment": "5713812414",
+        "extracted_value": 5713812414.0,
+        "match": "5713812414"
+      },
+      {
+        "interview_id": "c2cf058e76d647cd84b0eb23fc951244",
+        "interview_key": "40-44-00-99",
+        "variable": "s02aq03_9b",
+        "roster": "s02aq03_9_R",
+        "id1": 11,
+        "id2": null,
+        "comment": "2379645430",
+        "extracted_value": 2379645430.0,
+        "match": "2379645430"
+      }
+    ],
+    "millions": [
+      {
+        "interview_id": "7bf5850faca14ddb9600aef0095544a5",
+        "interview_key": "10-67-43-00",
+        "variable": "s02aq03_9a",
+        "roster": "s02aq03_9_R",
+        "id1": 1,
+        "id2": null,
+        "comment": "2966533115 millions",
+        "extracted_value": 2966533115000000.0,
+        "match": "2966533115 millions"
+      },
+      {
+        "interview_id": "7bf5850faca14ddb9600aef0095544a5",
+        "interview_key": "10-67-43-00",
+        "variable": "s02aq03_9b",
+        "roster": "s02aq03_9_R",
+        "id1": 1,
+        "id2": null,
+        "comment": "2123117956 millions",
+        "extracted_value": 2123117956000000.0,
+        "match": "2123117956 millions"
+      },
+      {
+        "interview_id": "7bf5850faca14ddb9600aef0095544a5",
+        "interview_key": "10-67-43-00",
+        "variable": "s02aq03_9b",
+        "roster": "s02aq03_9_R",
+        "id1": 7,
+        "id2": null,
+        "comment": "11601574308 millions",
+        "extracted_value": 1.1601574308e+16,
+        "match": "11601574308 millions"
+      },
+      {
+        "interview_id": "7bf5850faca14ddb9600aef0095544a5",
+        "interview_key": "10-67-43-00",
+        "variable": "s02aq03_9a",
+        "roster": "s02aq03_9_R",
+        "id1": 7,
+        "id2": null,
+        "comment": "10842315827 millions",
+        "extracted_value": 1.0842315827e+16,
+        "match": "10842315827 millions"
+      },
+      {
+        "interview_id": "a5370cc0263849da896f5539d2dcf916",
+        "interview_key": "95-00-35-47",
+        "variable": "s02aq03_13a",
+        "roster": "",
+        "id1": null,
+        "id2": null,
+        "comment": "\"au delà de 10 millions la demande est soumise au siège \"",
+        "extracted_value": 10000000.0,
+        "match": "10 millions"
+      }
+    ],
+    "plages": [
+      {
+        "interview_id": "113989b30e2c465f95ac5ee8282f61d6",
+        "interview_key": "44-14-24-79",
+        "variable": "s02aq01_2b",
+        "roster": "typesProdDepots",
+        "id1": 1,
+        "id2": null,
+        "comment": "entre 1,5% et 2,75%",
+        "extracted_value": 2.125,
+        "match": "entre 1,5% et 2,75%"
+      },
+      {
+        "interview_id": "113989b30e2c465f95ac5ee8282f61d6",
+        "interview_key": "44-14-24-79",
+        "variable": "s02aq01_3a",
+        "roster": "typesProdDepots",
+        "id1": 1,
+        "id2": null,
+        "comment": "entre 1,5% et 2,75%",
+        "extracted_value": 2.125,
+        "match": "entre 1,5% et 2,75%"
+      },
+      {
+        "interview_id": "113989b30e2c465f95ac5ee8282f61d6",
+        "interview_key": "44-14-24-79",
+        "variable": "s02aq01_3b",
+        "roster": "typesProdDepots",
+        "id1": 1,
+        "id2": null,
+        "comment": "entre 1,5% et 2,5%",
+        "extracted_value": 2.0,
+        "match": "entre 1,5% et 2,5%"
+      },
+      {
+        "interview_id": "113989b30e2c465f95ac5ee8282f61d6",
+        "interview_key": "44-14-24-79",
+        "variable": "s02aq01_3c",
+        "roster": "typesProdDepots",
+        "id1": 1,
+        "id2": null,
+        "comment": "entre 1,5% et 2,75%",
+        "extracted_value": 2.125,
+        "match": "entre 1,5% et 2,75%"
+      },
+      {
+        "interview_id": "113989b30e2c465f95ac5ee8282f61d6",
+        "interview_key": "44-14-24-79",
+        "variable": "s02aq01_2b",
+        "roster": "typesProdDepots",
+        "id1": 2,
+        "id2": null,
+        "comment": "entre 4% et 7,375",
+        "extracted_value": 5.6875,
+        "match": "entre 4% et 7,375"
+      },
+      {
+        "interview_id": "113989b30e2c465f95ac5ee8282f61d6",
+        "interview_key": "44-14-24-79",
+        "variable": "s02aq01_3a",
+        "roster": "typesProdDepots",
+        "id1": 2,
+        "id2": null,
+        "comment": "entre 1,5% et 2,75%",
+        "extracted_value": 2.125,
+        "match": "entre 1,5% et 2,75%"
+      },
+      {
+        "interview_id": "113989b30e2c465f95ac5ee8282f61d6",
+        "interview_key": "44-14-24-79",
+        "variable": "s02aq01_3b",
+        "roster": "typesProdDepots",
+        "id1": 2,
+        "id2": null,
+        "comment": "entre 1,5% et 2,5%",
+        "extracted_value": 2.0,
+        "match": "entre 1,5% et 2,5%"
+      },
+      {
+        "interview_id": "113989b30e2c465f95ac5ee8282f61d6",
+        "interview_key": "44-14-24-79",
+        "variable": "s02aq01_3c",
+        "roster": "typesProdDepots",
+        "id1": 2,
+        "id2": null,
+        "comment": "entre 1,5% et 2,75%",
+        "extracted_value": 2.125,
+        "match": "entre 1,5% et 2,75%"
+      },
+      {
+        "interview_id": "113989b30e2c465f95ac5ee8282f61d6",
+        "interview_key": "44-14-24-79",
+        "variable": "s02aq01_3a",
+        "roster": "typesProdDepots",
+        "id1": 3,
+        "id2": null,
+        "comment": "entre 1,5% et 2,75%",
+        "extracted_value": 2.125,
+        "match": "entre 1,5% et 2,75%"
+      },
+      {
+        "interview_id": "113989b30e2c465f95ac5ee8282f61d6",
+        "interview_key": "44-14-24-79",
+        "variable": "s02aq01_3b",
+        "roster": "typesProdDepots",
+        "id1": 3,
+        "id2": null,
+        "comment": "entre 1,5% et 2,5%",
+        "extracted_value": 2.0,
+        "match": "entre 1,5% et 2,5%"
+      },
+      {
+        "interview_id": "113989b30e2c465f95ac5ee8282f61d6",
+        "interview_key": "44-14-24-79",
+        "variable": "s02aq01_3c",
+        "roster": "typesProdDepots",
+        "id1": 3,
+        "id2": null,
+        "comment": "entre 1,5% et 2,75%",
+        "extracted_value": 2.125,
+        "match": "entre 1,5% et 2,75%"
+      },
+      {
+        "interview_id": "113989b30e2c465f95ac5ee8282f61d6",
+        "interview_key": "44-14-24-79",
+        "variable": "s02aq01_2b",
+        "roster": "typesProdDepots",
+        "id1": 5,
+        "id2": null,
+        "comment": "entre 3,5 et 4,90%",
+        "extracted_value": 4.2,
+        "match": "entre 3,5 et 4,90%"
+      },
+      {
+        "interview_id": "113989b30e2c465f95ac5ee8282f61d6",
+        "interview_key": "44-14-24-79",
+        "variable": "s02aq01_3a",
+        "roster": "typesProdDepots",
+        "id1": 5,
+        "id2": null,
+        "comment": "entre 1,5% et 2,75%",
+        "extracted_value": 2.125,
+        "match": "entre 1,5% et 2,75%"
+      },
+      {
+        "interview_id": "113989b30e2c465f95ac5ee8282f61d6",
+        "interview_key": "44-14-24-79",
+        "variable": "s02aq01_3b",
+        "roster": "typesProdDepots",
+        "id1": 5,
+        "id2": null,
+        "comment": "entre 1,5 et 2,5%",
+        "extracted_value": 2.0,
+        "match": "entre 1,5 et 2,5%"
+      },
+      {
+        "interview_id": "113989b30e2c465f95ac5ee8282f61d6",
+        "interview_key": "44-14-24-79",
+        "variable": "s02aq01_3c",
+        "roster": "typesProdDepots",
+        "id1": 5,
+        "id2": null,
+        "comment": "entre 1,5% et 2,75",
+        "extracted_value": 2.125,
+        "match": "entre 1,5% et 2,75"
+      }
+    ]
+  },
+  "edge_cases": [
+    {
+      "type": "ortho_milliard_approx",
+      "var": "s02aq03_9a",
+      "comment": "26,836 millard"
+    },
+    {
+      "type": "ortho_milliard_approx",
+      "var": "s02aq03_9b",
+      "comment": "25,954 millard"
+    },
+    {
+      "type": "ortho_milliard_approx",
+      "var": "s02aq03_9a",
+      "comment": "73,804 millard"
+    },
+    {
+      "type": "ortho_milliard_approx",
+      "var": "s02aq03_9b",
+      "comment": "57,26 millard"
+    },
+    {
+      "type": "ortho_milliard_approx",
+      "var": "s02aq03_9a",
+      "comment": "16,503 millard"
+    },
+    {
+      "type": "ortho_milliard_approx",
+      "var": "s02aq03_9b",
+      "comment": "17,15 millard"
+    },
+    {
+      "type": "ortho_milliard_approx",
+      "var": "s02aq03_9a",
+      "comment": "57,868 millard"
+    },
+    {
+      "type": "ortho_milliard_approx",
+      "var": "s02aq03_9b",
+      "comment": "56,699 millard"
+    },
+    {
+      "type": "ortho_milliard_approx",
+      "var": "s02aq03_9a",
+      "comment": "millard"
+    },
+    {
+      "type": "ortho_milliard_approx",
+      "var": "s02aq03_9b",
+      "comment": "86,492 millard"
+    },
+    {
+      "type": "ortho_milliard_approx",
+      "var": "s02aq03_9a",
+      "comment": "138,198 millard"
+    },
+    {
+      "type": "ortho_milliard_approx",
+      "var": "s02aq03_9b",
+      "comment": "67,525 millard"
+    },
+    {
+      "type": "ortho_milliard_approx",
+      "var": "s02aq03_9a",
+      "comment": "2,769 millard"
+    },
+    {
+      "type": "ortho_milliard_approx",
+      "var": "s02aq03_9b",
+      "comment": "3,649 millard"
+    },
+    {
+      "type": "ortho_milliard_approx",
+      "var": "s02aq03_9a",
+      "comment": "5,712 millard"
+    },
+    {
+      "type": "ortho_milliard_approx",
+      "var": "s02aq03_9b",
+      "comment": "4,819 millard"
+    },
+    {
+      "type": "ortho_milliard_approx",
+      "var": "s02aq03_9a",
+      "comment": "14,555 millard"
+    },
+    {
+      "type": "ortho_milliard_approx",
+      "var": "s02aq03_9b",
+      "comment": "18,258 millards"
+    },
+    {
+      "type": "ortho_milliard_approx",
+      "var": "s02aq03_9a",
+      "comment": "32,007 millard"
+    },
+    {
+      "type": "ortho_milliard_approx",
+      "var": "s02aq03_9b",
+      "comment": "42,65 millard"
+    },
+    {
+      "type": "ortho_milliard_approx",
+      "var": "s02aq03_9a",
+      "comment": "4,239 millard"
+    },
+    {
+      "type": "ortho_milliard_approx",
+      "var": "s02aq03_9b",
+      "comment": "3,663 millard"
+    },
+    {
+      "type": "ortho_milliard_approx",
+      "var": "s02aq03_9a",
+      "comment": "2,64 millard"
+    },
+    {
+      "type": "ortho_milliard_approx",
+      "var": "s02aq03_9b",
+      "comment": "2,575 millard"
+    },
+    {
+      "type": "ortho_milliard_approx",
+      "var": "s02aq03_9a",
+      "comment": "153,565 millard"
+    },
+    {
+      "type": "ortho_milliard_approx",
+      "var": "s02aq03_9b",
+      "comment": "211,252 millard"
+    },
+    {
+      "type": "ortho_milliard_approx",
+      "var": "s02aq03_9a",
+      "comment": "3,076 millard"
+    },
+    {
+      "type": "ortho_milliard_approx",
+      "var": "s02aq03_9b",
+      "comment": "1,890 millard"
+    },
+    {
+      "type": "ortho_milliard_approx",
+      "var": "s02aq03_9a",
+      "comment": "15,205 millard"
+    },
+    {
+      "type": "ortho_milliard_approx",
+      "var": "s02aq03_9b",
+      "comment": "17,296 millard"
+    }
+  ]
+}

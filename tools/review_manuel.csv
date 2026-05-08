@@ -1,0 +1,600 @@
+interview__id,interview__key,roster,id1,id2,variable,current_value,new_value,action,category,confidence,source_comment,reason,var_type_expected,expected_median
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,2,,s05bq01_4ba,0,0.6,replace,taux_pct,0.5,"0,6%",taux % mais var non %,count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,2,,s05bq01_4bb,0.0,7.7,replace,taux_pct,0.5,"7,7%",taux % mais var non %,count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,3,,s05bq01_4ba,0,0.5,replace,taux_pct,0.5,"0,5%",taux % mais var non %,count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,1,,s05bq01_4bb,0.0,26.4336,replace,taux_pct,0.5,"26,4336%",taux % mais var non %,count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,2,,s05bq01_4bb,0.0,3.9,replace,taux_pct,0.5,"3,9%",taux % mais var non %,count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,3,,s05bq01_4bb,0.0,7.7,replace,taux_pct,0.5,"7,7%",taux % mais var non %,count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,4,,s05bq01_4ba,0,0.6,replace,taux_pct,0.5,"0,6%",taux % mais var non %,count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,6,,s05bq01_4ba,0,0.6,replace,taux_pct,0.5,"0,6%",taux % mais var non %,count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,6,,s05bq01_4bb,0.0,2.7,replace,taux_pct,0.5,"2,7%",taux % mais var non %,count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,7,,s05bq01_4ba,0,0.7,replace,taux_pct,0.5,"0,7%",taux % mais var non %,count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,7,,s05bq01_4bb,0.0,2.4,replace,taux_pct,0.5,"2,4%",taux % mais var non %,count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,9,,s05bq01_4ba,0,0.4,replace,taux_pct,0.5,"0,4%",taux % mais var non %,count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,9,,s05bq01_4bb,0.0,1.9,replace,taux_pct,0.5,"1,9%",taux % mais var non %,count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,1,,s05bq01_5ba,1,3.6,replace,taux_pct,0.5,"3,6%",taux % mais var non %,count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,1,,s05bq01_5bb,0.023,1.0,replace,taux_pct,0.5,1%,taux % mais var non %,count_or_unknown,11.5
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,2,,s05bq01_5ba,1,0.3,replace,taux_pct,0.5,"0,3%",taux % mais var non %,count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,4,,s05bq01_5ba,1,2.4,replace,taux_pct,0.5,"2,4%",taux % mais var non %,count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,6,,s05bq01_5ba,1,6.6,replace,taux_pct,0.5,"6,6%",taux % mais var non %,count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,7,,s05bq01_5ba,1,11.9,replace,taux_pct,0.5,"11,9%",taux % mais var non %,count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,7,,s05bq01_5bb,0.023,24.0,replace,taux_pct,0.5,24%,taux % mais var non %,count_or_unknown,11.5
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,8,,s05bq01_5ba,1,9.5,replace,taux_pct,0.5,"9,5%",taux % mais var non %,count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,8,,s05bq01_5bb,0.023,6.0,replace,taux_pct,0.5,6%,taux % mais var non %,count_or_unknown,11.5
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,9,,s05bq01_5ba,1,0.5,replace,taux_pct,0.5,"0,5%",taux % mais var non %,count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,11,,s05bq01_5ba,1,6.0,replace,taux_pct,0.5,2’6%,taux % mais var non %,count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,11,,s05bq01_5bb,0.023,3.0,replace,taux_pct,0.5,3%,taux % mais var non %,count_or_unknown,11.5
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,11,,s05bq01_5ba,1,2.6,replace,taux_pct,0.5,"2,6%",taux % mais var non %,count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,12,,s05bq01_5ba,1,7.0,replace,taux_pct,0.5,7%,taux % mais var non %,count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,12,,s05bq01_5bb,0.023,31.0,replace,taux_pct,0.5,31%,taux % mais var non %,count_or_unknown,11.5
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,13,,s05bq01_5ba,1,0.5,replace,taux_pct,0.5,"0,5%",taux % mais var non %,count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,13,,s05bq01_5bb,0.023,3.0,replace,taux_pct,0.5,3%,taux % mais var non %,count_or_unknown,11.5
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,14,,s05bq01_5ba,1,0.6,replace,taux_pct,0.5,"0,6%",taux % mais var non %,count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,14,,s05bq01_5bb,0.023,4.0,replace,taux_pct,0.5,4%,taux % mais var non %,count_or_unknown,11.5
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,15,,s05bq01_5ba,1,29.7,replace,taux_pct,0.5,"29,7%",taux % mais var non %,count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,15,,s05bq01_5bb,0.023,67.0,replace,taux_pct,0.5,67%,taux % mais var non %,count_or_unknown,11.5
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,17,,s05bq01_5ba,1,0.3,replace,taux_pct,0.5,"0,3%",taux % mais var non %,count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,17,,s05bq01_5bb,0.023,14.0,replace,taux_pct,0.5,14%,taux % mais var non %,count_or_unknown,11.5
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,19,,s05bq01_5ba,1,2.3,replace,taux_pct,0.5,"2,3%",taux % mais var non %,count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,19,,s05bq01_5bb,0.023,11.0,replace,taux_pct,0.5,11%,taux % mais var non %,count_or_unknown,11.5
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,20,,s05bq01_5ba,1,0.0,replace,taux_pct,0.5,0%,taux % mais var non %,count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,20,,s05bq01_5bb,0.023,0.0,replace,taux_pct,0.5,0%,taux % mais var non %,count_or_unknown,11.5
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,21,,s05bq01_5ba,1,0.0,replace,taux_pct,0.5,0%,taux % mais var non %,count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,21,,s05bq01_5bb,0.023,0.0,replace,taux_pct,0.5,0%,taux % mais var non %,count_or_unknown,11.5
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_4b,1,,s05bq01_4bb,0.0,26.4336,replace,taux_pct,0.5,"26,4336%",taux % mais var non %,count_or_unknown,0.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_4b,2,,s05bq01_4ba,1,0.6,replace,taux_pct,0.5,"0,6%",taux % mais var non %,count_or_unknown,0.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_4b,3,,s05bq01_4ba,1,0.5,replace,taux_pct,0.5,"0,5%",taux % mais var non %,count_or_unknown,0.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_4b,3,,s05bq01_4bb,0.0,7.7,replace,taux_pct,0.5,"7,7%",taux % mais var non %,count_or_unknown,0.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_4b,4,,s05bq01_4ba,1,0.6,replace,taux_pct,0.5,"0,6%",taux % mais var non %,count_or_unknown,0.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_4b,6,,s05bq01_4bb,0.0,2.7,replace,taux_pct,0.5,"2,7%",taux % mais var non %,count_or_unknown,0.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_4b,7,,s05bq01_4ba,1,0.7,replace,taux_pct,0.5,"0,7%",taux % mais var non %,count_or_unknown,0.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_4b,7,,s05bq01_4bb,0.0,2.4,replace,taux_pct,0.5,"2,4%",taux % mais var non %,count_or_unknown,0.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_4b,9,,s05bq01_4bb,0.0,1.9,replace,taux_pct,0.5,"1,9%",taux % mais var non %,count_or_unknown,0.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_4b,99,,s05bq01_4ba,1,96.4,replace,taux_pct,0.5,"96,4%",taux % mais var non %,count_or_unknown,0.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_4b,99,,s05bq01_4bb,0.0,50.13,replace,taux_pct,0.5,"50,13%",taux % mais var non %,count_or_unknown,0.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_5b_R,1,,s05bq01_5ba,0,3.6,replace,taux_pct,0.5,"3,6%",taux % mais var non %,count_or_unknown,1387.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_5b_R,2,,s05bq01_5ba,0,0.3,replace,taux_pct,0.5,"0,3%",taux % mais var non %,count_or_unknown,1387.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_5b_R,4,,s05bq01_5ba,0,2.4,replace,taux_pct,0.5,"2,4%",taux % mais var non %,count_or_unknown,1387.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_5b_R,6,,s05bq01_5ba,0,6.6,replace,taux_pct,0.5,"6,6%",taux % mais var non %,count_or_unknown,1387.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_5b_R,8,,s05bq01_5ba,0,9.5,replace,taux_pct,0.5,"9,5%",taux % mais var non %,count_or_unknown,1387.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_5b_R,9,,s05bq01_5ba,0,0.5,replace,taux_pct,0.5,"0,5%",taux % mais var non %,count_or_unknown,1387.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_5b_R,11,,s05bq01_5ba,0,2.6,replace,taux_pct,0.5,"2,6%",taux % mais var non %,count_or_unknown,1387.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_5b_R,13,,s05bq01_5ba,0,0.5,replace,taux_pct,0.5,"0,5%",taux % mais var non %,count_or_unknown,1387.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_5b_R,14,,s05bq01_5ba,0,0.6,replace,taux_pct,0.5,"0,6%",taux % mais var non %,count_or_unknown,1387.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_5b_R,15,,s05bq01_5ba,0,29.7,replace,taux_pct,0.5,"29,7%",taux % mais var non %,count_or_unknown,1387.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_5b_R,17,,s05bq01_5ba,0,0.3,replace,taux_pct,0.5,"0,3%",taux % mais var non %,count_or_unknown,1387.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_5b_R,19,,s05bq01_5ba,0,2.3,replace,taux_pct,0.5,"2,3%",taux % mais var non %,count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_2b,2,,s05bq01_2bb,26.0,0.22,replace,taux_pct,0.5,"0,22%",taux % mais var non %,count_or_unknown,26.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,3,,s05bq01_4bb,0.0,0.04,replace,taux_pct,0.5,"0,04%",taux % mais var non %,count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,4,,s05bq01_4ba,0,1.0,replace,taux_pct,0.5,1%,taux % mais var non %,count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,4,,s05bq01_4bb,0.0,0.03,replace,taux_pct,0.5,"0,03%",taux % mais var non %,count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,6,,s05bq01_4ba,0,1.0,replace,taux_pct,0.5,1%,taux % mais var non %,count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,6,,s05bq01_4bb,0.0,0.02,replace,taux_pct,0.5,"0,02%",taux % mais var non %,count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,7,,s05bq01_4ba,0,5.0,replace,taux_pct,0.5,5%,taux % mais var non %,count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,7,,s05bq01_4bb,0.0,0.09,replace,taux_pct,0.5,"0,09%",taux % mais var non %,count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,9,,s05bq01_4bb,0.0,0.01,replace,taux_pct,0.5,"0,01%",taux % mais var non %,count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,1,,s05bq01_5ba,1,4.0,replace,taux_pct,0.5,4%,taux % mais var non %,count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,2,,s05bq01_5ba,1,0.26,replace,taux_pct,0.5,"0,26%",taux % mais var non %,count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,4,,s05bq01_5ba,1,2.0,replace,taux_pct,0.5,2%,taux % mais var non %,count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,4,,s05bq01_5bb,0.023,0.0,replace,taux_pct,0.5,0%,taux % mais var non %,count_or_unknown,11.5
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,6,,s05bq01_5ba,1,6.0,replace,taux_pct,0.5,6%,taux % mais var non %,count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,7,,s05bq01_5ba,1,9.0,replace,taux_pct,0.5,9%,taux % mais var non %,count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,7,,s05bq01_5bb,0.023,3.0,replace,taux_pct,0.5,3%,taux % mais var non %,count_or_unknown,11.5
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,8,,s05bq01_5bb,0.023,6.56,replace,taux_pct,0.5,"6,56%",taux % mais var non %,count_or_unknown,11.5
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,9,,s05bq01_5bb,0.023,0.0,replace,taux_pct,0.5,0%,taux % mais var non %,count_or_unknown,11.5
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,11,,s05bq01_5ba,1,3.0,replace,taux_pct,0.5,3%,taux % mais var non %,count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,12,,s05bq01_5ba,1,5.0,replace,taux_pct,0.5,5%,taux % mais var non %,count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,14,,s05bq01_5ba,1,1.0,replace,taux_pct,0.5,1%,taux % mais var non %,count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,15,,s05bq01_5ba,1,10.0,replace,taux_pct,0.5,10%,taux % mais var non %,count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,17,,s05bq01_5ba,1,0.23,replace,taux_pct,0.5,"0,23%",taux % mais var non %,count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,20,,s05bq01_5ba,1,0.02,replace,taux_pct,0.5,"0,02%",taux % mais var non %,count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,21,,s05bq01_5ba,1,0.01,replace,taux_pct,0.5,"0,01%",taux % mais var non %,count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,10,,s05bq01_5ba,1,1.0,replace,taux_pct,0.5,1%,taux % mais var non %,count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,16,,s05bq01_5ba,1,1.0,replace,taux_pct,0.5,1%,taux % mais var non %,count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_2b,1,,s05bq01_2bb,26.0,26.0,replace,taux_pct,0.5,26%,taux % mais var non %,count_or_unknown,26.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,2,,s05bq01_4ba,0,1.0,replace,taux_pct,0.5,1%,taux % mais var non %,count_or_unknown,0.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_4b,6,,s05bq01_4bc,1,5.31,replace,taux_pct,0.5,"5,31%",taux % mais var non %,count_or_unknown,0.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_4b,7,,s05bq01_4bc,1,5.54,replace,taux_pct,0.5,"5,54%",taux % mais var non %,count_or_unknown,0.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_4b,99,,s05bq01_4ba,1,73.9,replace,taux_pct,0.5,"73,9%",taux % mais var non %,count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s02aq03_9_R,14,,s02aq03_9a,138,2000000000.0,replace,milliards_marker,0.75,2’milliadrs,marker '2' x 1e9 (current=138 -> apurement vraisemblable),year_or_value,2670240.0
+a33a0dbbe2d64ed1890bec7f24ce13e6,45-70-58-93,,,,s09q02a,,777371785.0,replace,valeurs_brutes,0.8,777371785,brut 777371785,,
+a33a0dbbe2d64ed1890bec7f24ce13e6,45-70-58-93,,,,s09q02b,,338490000.0,replace,valeurs_brutes,0.8,338490000,brut 338490000,,
+a33a0dbbe2d64ed1890bec7f24ce13e6,45-70-58-93,s05bq01_1b,1,,s05bq01_1ba,259463227,4319308632.0,replace,valeurs_brutes,0.65,4319308632,brut 4319308632 (ecart 10^8.0 vs median attendue),count_or_unknown,42.0
+a33a0dbbe2d64ed1890bec7f24ce13e6,45-70-58-93,s05bq01_1b,3,,s05bq01_1ba,259463227,129952580.0,replace,valeurs_brutes,0.65,129952580,brut 129952580 (ecart 10^6.5 vs median attendue),count_or_unknown,42.0
+a33a0dbbe2d64ed1890bec7f24ce13e6,45-70-58-93,s05bq01_1b,3,,s05bq01_1ba,259463227,129952580517.0,replace,valeurs_brutes,0.65,129952580517,brut 129952580517 (ecart 10^9.5 vs median attendue),count_or_unknown,42.0
+a33a0dbbe2d64ed1890bec7f24ce13e6,45-70-58-93,s05bq01_1b,4,,s05bq01_1ba,259463227,7735749818.0,replace,valeurs_brutes,0.65,7 735 749 818,brut 7735749818 (ecart 10^8.3 vs median attendue),count_or_unknown,42.0
+a33a0dbbe2d64ed1890bec7f24ce13e6,45-70-58-93,s05bq01_2b,1,,s05bq01_2ba,7128904,18453471275.0,replace,valeurs_brutes,0.65,18453471275,brut 18453471275 (ecart 10^8.4 vs median attendue),count_or_unknown,78.0
+a33a0dbbe2d64ed1890bec7f24ce13e6,45-70-58-93,s05bq01_2b,2,,s05bq01_2ba,7128904,7128904447.0,replace,valeurs_brutes,0.65,7 128 904 447,brut 7128904447 (ecart 10^8.0 vs median attendue),count_or_unknown,78.0
+a33a0dbbe2d64ed1890bec7f24ce13e6,45-70-58-93,s05bq01_3b,2,,s05bq01_3ba,1859115645,23723260077.0,replace,valeurs_brutes,0.65,23 723260 077,brut 23723260077 (ecart 10^9.4 vs median attendue),count_or_unknown,10.0
+a33a0dbbe2d64ed1890bec7f24ce13e6,45-70-58-93,s05bq01_2b,99,,s05bq01_2ba,7128904,25582376010.0,replace,valeurs_brutes,0.65,25 582 376 010,brut 25582376010 (ecart 10^8.5 vs median attendue),count_or_unknown,78.0
+0aaafa7cbab74b2c833ad7c09e3ba13d,75-76-57-91,s04aq02,5,,s04aq02a,498882367,9531554729915.0,replace,valeurs_brutes,0.8,9531554729915,brut 9531554729915,,
+0aaafa7cbab74b2c833ad7c09e3ba13d,75-76-57-91,s04cq01,1,,s04cq01b,,0.8,replace,taux_pct,0.5,"0,8%",taux % mais var non %,,
+0aaafa7cbab74b2c833ad7c09e3ba13d,75-76-57-91,s04cq01,3,,s04cq01b,,0.8,replace,taux_pct,0.5,"0,8%",taux % mais var non %,,
+0aaafa7cbab74b2c833ad7c09e3ba13d,75-76-57-91,s04cq01,3,,s04cq01b,,1.5,replace,taux_pct,0.5,"c’est 1,5%",taux % mais var non %,,
+d687f27ac2624d5f8304f07a241f63f2,05-92-64-57,,,,s02aq03_01f,,10.0,replace,taux_pct,0.5,10%a 13%,taux % mais var non %,,
+9f31848845aa421da1a189d140f63fba,06-60-99-04,s08bq07,2,,s08bq07a,2,2.0,replace,taux_pct,0.5,2%,taux % mais var non %,,
+9f31848845aa421da1a189d140f63fba,06-60-99-04,s08bq07,2,,s08bq07b,2,2.0,replace,taux_pct,0.5,2%,taux % mais var non %,,
+9f31848845aa421da1a189d140f63fba,06-60-99-04,s08bq07,2,,s08bq07d,2,2.0,replace,taux_pct,0.5,2%,taux % mais var non %,,
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,,,,s09q02a,,781524952.0,replace,valeurs_brutes,0.8,781524952,brut 781524952,,
+6841faa99d2c4ecc9ce4f264fff687d5,36-85-54-63,,,,s09q02a,,770977073.0,replace,valeurs_brutes,0.8,770977073,brut 770977073,,
+7000620ac80640d8a90bc8c12829d9a5,28-58-76-93,,,,s09q02a,,773322008.0,replace,valeurs_brutes,0.8,773322008,brut 773322008,,
+7000620ac80640d8a90bc8c12829d9a5,28-58-76-93,,,,s09q02b,,338498600.0,replace,valeurs_brutes,0.8,338498600,brut 338498600,,
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,,,,s09q02b,,778854412.0,replace,valeurs_brutes,0.8,778854412,brut 778854412,,
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_1a,4,,s05bq01_1aa,67,46.48,replace,taux_pct,0.5,"46,48%",taux % mais var non %,count_or_unknown,7.0
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_1a,4,,s05bq01_1ac,57,38.91,replace,taux_pct,0.5,"38,91%",taux % mais var non %,pct_or_count_small,5.0
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_1a,1,,s05bq01_1aa,67,3.57,replace,taux_pct,0.5,"3,57%",taux % mais var non %,count_or_unknown,7.0
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_1a,1,,s05bq01_1ac,57,2.82,replace,taux_pct,0.5,"2,82%",taux % mais var non %,pct_or_count_small,5.0
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_1a,2,,s05bq01_1ac,57,15.29,replace,taux_pct,0.5,"15,29%",taux % mais var non %,pct_or_count_small,5.0
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_1a,99,,s05bq01_1aa,67,67.35,replace,taux_pct,0.5,"67,35 %",taux % mais var non %,count_or_unknown,7.0
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_2a,1,,s05bq01_2aa,34,28.23,replace,taux_pct,0.5,"28,23%",taux % mais var non %,count_or_unknown,11.5
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_2a,1,,s05bq01_2ac,28,25.31,replace,taux_pct,0.5,"25,31%",taux % mais var non %,pct_or_count_small,6.5
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_2a,2,,s05bq01_2aa,34,5.8,replace,taux_pct,0.5,"5,8%",taux % mais var non %,count_or_unknown,11.5
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_2a,2,,s05bq01_2ac,28,3.55,replace,taux_pct,0.5,"3,55%",taux % mais var non %,pct_or_count_small,6.5
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_2a,99,,s05bq01_2aa,34,34.03,replace,taux_pct,0.5,"34,03%",taux % mais var non %,count_or_unknown,11.5
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_3a,2,,s05bq01_3aa,0,14.9,replace,taux_pct,0.5,"14,90%",taux % mais var non %,pct_or_count_small,9.0
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_3a,2,,s05bq01_3ab,0.0,14.3,replace,taux_pct,0.5,"14,30%",taux % mais var non %,pct_or_count_small,8.0
+d7f94e063fdc4be095e990a94dce3c95,28-57-87-70,,,,s09q02b,,765296703.0,replace,valeurs_brutes,0.8,765296703,brut 765296703,,
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_4a,3,,s05bq01_4aa,40,14.59,replace,taux_pct,0.5,"14,59%",taux % mais var non %,count_or_unknown,7.0
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_5a_R,12,,s05bq01_5aa,100,5.95,replace,taux_pct,0.5,"5,95%",taux % mais var non %,count_or_unknown,8.0
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_5a_R,7,,s05bq01_5aa,100,4.95,replace,taux_pct,0.5,"4,95%",taux % mais var non %,count_or_unknown,8.0
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s02aq03_9_R,1,,s02aq03_9a,10842315,2966533115000000.0,replace,millions,0.75,2966533115 millions,2966533115.0 x 1e+06 (ecart 10^9.0 vs median attendue),year_or_value,2670240.0
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s02aq03_9_R,1,,s02aq03_9b,11601574,2123117956000000.0,replace,millions,0.75,2123117956 millions,2123117956.0 x 1e+06 (ecart 10^8.4 vs median attendue),year_or_value,7688065.0
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s02aq03_9_R,7,,s02aq03_9b,11601574,1.1601574308e+16,replace,millions,0.75,11601574308 millions,11601574308.0 x 1e+06 (ecart 10^9.2 vs median attendue),year_or_value,7688065.0
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s02aq03_9_R,7,,s02aq03_9a,10842315,1.0842315827e+16,replace,millions,0.75,10842315827 millions,10842315827.0 x 1e+06 (ecart 10^9.6 vs median attendue),year_or_value,2670240.0
+0ef3c26535b9480d9fdd15d575bab128,35-97-80-18,,,,s09q02a,,776574390.0,replace,valeurs_brutes,0.8,776574390,brut 776574390,,
+7a7f48cf49fb46b185f4faac2a4ed608,00-86-34-91,,,,s09q02a,,777661385.0,replace,valeurs_brutes,0.8,777661385,brut 777661385,,
+7a7f48cf49fb46b185f4faac2a4ed608,00-86-34-91,,,,s09q02b,,786313089.0,replace,valeurs_brutes,0.8,786313089,brut 786313089,,
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s02aq03_9_R,2,,s02aq03_9b,26825784,1.3502078575e+19,replace,milliards,0.75,13502078575 milliards,13502078575.0 x 1e+09 (ecart 10^12.2 vs median attendue),year_or_value,7688065.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s02aq03_9_R,2,,s02aq03_9a,61668382,7.283296666e+18,replace,milliards,0.75,7283296666 milliards,7283296666.0 x 1e+09 (ecart 10^12.4 vs median attendue),year_or_value,2670240.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s02aq03_9_R,3,,s02aq03_9b,26825784,15230387959.0,replace,valeurs_brutes,0.8,15230387959,brut 15230387959,year_or_value,7688065.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s02aq03_9_R,3,,s02aq03_9a,61668382,14755686859.0,replace,valeurs_brutes,0.8,14755686859,brut 14755686859,year_or_value,2670240.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s02aq03_9_R,4,,s02aq03_9a,61668382,61668382547.0,replace,valeurs_brutes,0.65,61668382547,brut 61668382547 (ecart 10^4.4 vs median attendue),year_or_value,2670240.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s02aq03_9_R,4,,s02aq03_9b,26825784,26825784571.0,replace,valeurs_brutes,0.8,26825784571,brut 26825784571,year_or_value,7688065.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s02aq03_9_R,6,,s02aq03_9a,61668382,2.9157722053e+19,replace,milliards,0.75,29157722053 milliards,29157722053.0 x 1e+09 (ecart 10^13.0 vs median attendue),year_or_value,2670240.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s02aq03_9_R,6,,s02aq03_9b,26825784,2.8171926157e+19,replace,milliards,0.75,28171926157 milliards,28171926157.0 x 1e+09 (ecart 10^12.6 vs median attendue),year_or_value,7688065.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s02aq03_9_R,7,,s02aq03_9a,61668382,2.1021282303e+19,replace,milliards,0.75,21021282303 milliards,21021282303.0 x 1e+09 (ecart 10^12.9 vs median attendue),year_or_value,2670240.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s02aq03_9_R,7,,s02aq03_9b,26825784,3.1234428977e+19,replace,milliards,0.75,31234428977 milliards,31234428977.0 x 1e+09 (ecart 10^12.6 vs median attendue),year_or_value,7688065.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s02aq03_9_R,20,,s02aq03_9a,61668382,2.670240381e+18,replace,milliards,0.75,2670240381 milliards,2670240381.0 x 1e+09 (ecart 10^12.0 vs median attendue),year_or_value,2670240.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s02aq03_9_R,20,,s02aq03_9b,26825784,2.693890756e+18,replace,milliards_approx,0.75,2693890756 lilliards,2693890756.0 x 1e+09 (ecart 10^11.5 vs median attendue),year_or_value,7688065.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s02aq03_9_R,17,,s02aq03_9a,61668382,1.7918823149e+19,replace,milliards,0.75,17918823149 milliards,17918823149.0 x 1e+09 (ecart 10^12.8 vs median attendue),year_or_value,2670240.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s02aq03_9_R,17,,s02aq03_9b,26825784,1.9459046275e+19,replace,milliards,0.75,19459046275 milliards,19459046275.0 x 1e+09 (ecart 10^12.4 vs median attendue),year_or_value,7688065.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s02aq03_9_R,15,,s02aq03_9a,61668382,8.720813361e+19,replace,milliards,0.75,87208133610 milliards,87208133610.0 x 1e+09 (ecart 10^13.5 vs median attendue),year_or_value,2670240.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s02aq03_9_R,15,,s02aq03_9b,26825784,5.1899724638e+19,replace,milliards,0.75,51899724638 milliards,51899724638.0 x 1e+09 (ecart 10^12.8 vs median attendue),year_or_value,7688065.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s02aq03_9_R,14,,s02aq03_9a,61668382,6.364195759e+18,replace,milliards,0.75,6364195759 milliards,6364195759.0 x 1e+09 (ecart 10^12.4 vs median attendue),year_or_value,2670240.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s02aq03_9_R,13,,s02aq03_9a,61668382,1.6335657658e+19,replace,milliards,0.75,16335657658 milliards,16335657658.0 x 1e+09 (ecart 10^12.8 vs median attendue),year_or_value,2670240.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s02aq03_9_R,13,,s02aq03_9b,26825784,2.75642666422e+20,replace,milliards,0.75,275642666422 milliards,275642666422.0 x 1e+09 (ecart 10^13.6 vs median attendue),year_or_value,7688065.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s02aq03_9_R,12,,s02aq03_9a,61668382,4.3502495023e+19,replace,milliards,0.75,43502495023 milliards,43502495023.0 x 1e+09 (ecart 10^13.2 vs median attendue),year_or_value,2670240.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s02aq03_9_R,12,,s02aq03_9b,26825784,4.4078456597e+19,replace,milliards,0.75,44078456597 milliards,44078456597.0 x 1e+09 (ecart 10^12.8 vs median attendue),year_or_value,7688065.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s02aq03_9_R,11,,s02aq03_9b,26825784,1.6329824799e+19,replace,milliards,0.75,16329824799 milliards,16329824799.0 x 1e+09 (ecart 10^12.3 vs median attendue),year_or_value,7688065.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s02aq03_9_R,10,,s02aq03_9a,61668382,3.807442615e+18,replace,milliards,0.75,3807442615 milliards,3807442615.0 x 1e+09 (ecart 10^12.2 vs median attendue),year_or_value,2670240.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s02aq03_9_R,10,,s02aq03_9b,26825784,3.287369883e+18,replace,milliards,0.75,3287369883 milliards,3287369883.0 x 1e+09 (ecart 10^11.6 vs median attendue),year_or_value,7688065.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s02aq03_9_R,9,,s02aq03_9a,61668382,2.952512588e+18,replace,milliards,0.75,2952512588 milliards,2952512588.0 x 1e+09 (ecart 10^12.0 vs median attendue),year_or_value,2670240.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s02aq03_9_R,8,,s02aq03_9b,26825784,1.9098071015e+19,replace,milliards_approx,0.75,19098071015 milliatds,19098071015.0 x 1e+09 (ecart 10^12.4 vs median attendue),year_or_value,7688065.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s02aq03_9_R,8,,s02aq03_9a,61668382,2.2366607704e+19,replace,milliards,0.75,22366607704 milliards,22366607704.0 x 1e+09 (ecart 10^12.9 vs median attendue),year_or_value,2670240.0
+dd01cbd6f1e241deae143121ab10cb0c,94-98-19-35,,,,s09q02a,,776686685.0,replace,valeurs_brutes,0.8,776686685,brut 776686685,,
+dd01cbd6f1e241deae143121ab10cb0c,94-98-19-35,,,,s09q02b,,775261447.0,replace,valeurs_brutes,0.8,775261447,brut 775261447,,
+896707e399e04b4eafe874d62eeea502,12-76-84-68,,,,s09q02b,,775291663.0,replace,valeurs_brutes,0.8,775291663,brut 775291663,,
+896707e399e04b4eafe874d62eeea502,12-76-84-68,,,,s09q02a,,771347171.0,replace,valeurs_brutes,0.8,771347171,brut 771347171,,
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_1b,2,,s05bq01_1ba,36,0.65,replace,taux_pct,0.5,"0,65%",taux % mais var non %,count_or_unknown,42.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_1b,4,,s05bq01_1ba,36,36.87,replace,taux_pct,0.5,"36,87%",taux % mais var non %,count_or_unknown,42.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_2b,2,,s05bq01_2ba,21,21.5,replace,taux_pct,0.5,"21,5%",taux % mais var non %,count_or_unknown,78.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_3b,1,,s05bq01_3ba,81,18.75,replace,taux_pct,0.5,"18,75%",taux % mais var non %,count_or_unknown,10.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_3b,2,,s05bq01_3ba,81,81.25,replace,taux_pct,0.5,"81,25%",taux % mais var non %,count_or_unknown,10.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_1b,3,,s05bq01_1ba,36,42.07,replace,taux_pct,0.5,"42,07%",taux % mais var non %,count_or_unknown,42.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_1b,99,,s05bq01_1bb,2.07,100.55,replace,taux_pct,0.5,"100,55%",taux % mais var non %,count_or_unknown,9.5
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_4b,2,,s05bq01_4ba,0,0.28,replace,taux_pct,0.5,"0,28%",taux % mais var non %,count_or_unknown,0.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_4b,4,,s05bq01_4ba,0,0.22,replace,taux_pct,0.5,"0,22%",taux % mais var non %,count_or_unknown,0.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_4b,10,,s05bq01_4ba,0,0.17,replace,taux_pct,0.5,"0,17%",taux % mais var non %,count_or_unknown,0.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_5b_R,1,,s05bq01_5ba,16,0.66,replace,taux_pct,0.5,"0,66%",taux % mais var non %,count_or_unknown,1387.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_5b_R,2,,s05bq01_5ba,16,5.25,replace,taux_pct,0.5,"5,25%",taux % mais var non %,count_or_unknown,1387.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_5b_R,4,,s05bq01_5ba,16,5.85,replace,taux_pct,0.5,"5,85%",taux % mais var non %,count_or_unknown,1387.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_5b_R,6,,s05bq01_5ba,16,9.69,replace,taux_pct,0.5,"9,69%",taux % mais var non %,count_or_unknown,1387.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_5b_R,7,,s05bq01_5ba,16,11.2,replace,taux_pct,0.5,"11,20%",taux % mais var non %,count_or_unknown,1387.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_5b_R,8,,s05bq01_5ba,16,3.38,replace,taux_pct,0.5,"3,38%",taux % mais var non %,count_or_unknown,1387.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_5b_R,9,,s05bq01_5ba,16,0.76,replace,taux_pct,0.5,"0,76%",taux % mais var non %,count_or_unknown,1387.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_5b_R,10,,s05bq01_5ba,16,1.18,replace,taux_pct,0.5,"1,18%",taux % mais var non %,count_or_unknown,1387.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_5b_R,11,,s05bq01_5ba,16,6.25,replace,taux_pct,0.5,"6,25%",taux % mais var non %,count_or_unknown,1387.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_5b_R,12,,s05bq01_5ba,16,16.76,replace,taux_pct,0.5,"16,76%",taux % mais var non %,count_or_unknown,1387.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_5b_R,15,,s05bq01_5ba,16,20.23,replace,taux_pct,0.5,"20,23%",taux % mais var non %,count_or_unknown,1387.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_5b_R,16,,s05bq01_5ba,16,0.65,replace,taux_pct,0.5,"0,65%",taux % mais var non %,count_or_unknown,1387.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_5b_R,17,,s05bq01_5ba,16,0.51,replace,taux_pct,0.5,"0,51%",taux % mais var non %,count_or_unknown,1387.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_5b_R,18,,s05bq01_5ba,16,0.36,replace,taux_pct,0.5,"0,36%",taux % mais var non %,count_or_unknown,1387.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_5b_R,19,,s05bq01_5ba,16,0.02,replace,taux_pct,0.5,"0,02%",taux % mais var non %,count_or_unknown,1387.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_5b_R,20,,s05bq01_5ba,16,1.02,replace,taux_pct,0.5,"1,02%",taux % mais var non %,count_or_unknown,1387.0
+d5c01f0936254b70b498671ca0b65a65,78-61-29-26,s04aq02,3,,s04aq02a,185526,23362909454.0,replace,valeurs_brutes,0.8,23362909454,brut 23362909454,,
+d5c01f0936254b70b498671ca0b65a65,78-61-29-26,s04aq02,5,,s04aq02a,185526,52638729043.0,replace,valeurs_brutes,0.8,52638729043,brut 52638729043,,
+d5c01f0936254b70b498671ca0b65a65,78-61-29-26,s04cq01,1,,s04cq01b,0,0.5,replace,taux_pct,0.5,"0,5%",taux % mais var non %,,
+d5c01f0936254b70b498671ca0b65a65,78-61-29-26,s04cq01,3,,s04cq01c,0,0.8,replace,taux_pct,0.5,"0,8%",taux % mais var non %,,
+fce7b801254a43c08e27ad6b2d199e94,29-78-44-94,,,,s09q02b,,771323294.0,replace,valeurs_brutes,0.8,771323294,brut 771323294,,
+abf217cf2a9c4ef09d66a995adf316a8,49-53-60-81,,,,s09q02a,,770917268.0,replace,valeurs_brutes,0.8,770917268,brut 770917268,,
+abf217cf2a9c4ef09d66a995adf316a8,49-53-60-81,,,,s09q02b,,775406493.0,replace,valeurs_brutes,0.8,775406493,brut 775406493,,
+1bd7a80a86f54f4483957d40dd86e98a,88-41-07-59,s07bq02b,5,,s07bq02bb,1587594631.0,23171920540.0,replace,phrase_montant,0.8,Wave Montant=23171920540,phrase->23171920540,,
+1bd7a80a86f54f4483957d40dd86e98a,88-41-07-59,s07bq02b,5,,s07bq02bd,7219016038.0,1218792830.0,replace,phrase_montant,0.8,Wave Montant Envoyées - 1218792830,phrase->1218792830,,
+06b2569a3c234f18b182866619db78c4,54-87-19-89,,,,s09q02b,,781501514.0,replace,valeurs_brutes,0.8,781501514,brut 781501514,,
+dd722e99ca674075afd5665edfdb3321,40-40-63-48,s02aq03_9_R,1,,s02aq03_9b,1718751659,5.060198203e+18,replace,milliards_approx,0.75,5060198203 millards,5060198203.0 x 1e+09 (ecart 10^11.8 vs median attendue),year_or_value,7688065.0
+fdb251ca222c4de9b29925f7d6dd2543,75-76-03-10,,,,s09q02a,,774297046.0,replace,valeurs_brutes,0.8,774297046,brut 774297046,,
+fdb251ca222c4de9b29925f7d6dd2543,75-76-03-10,,,,s09q02b,,78564048.0,replace,valeurs_brutes,0.8,78564048,brut 78564048,,
+d39a071c29834a96984b1ba15e8ff816,88-58-72-82,,,,s09q02a,,771994650.0,replace,valeurs_brutes,0.8,771994650,brut 771994650,,
+d39a071c29834a96984b1ba15e8ff816,88-58-72-82,,,,s09q02b,,774457027.0,replace,valeurs_brutes,0.8,774457027,brut 774457027,,
+a7d32521bfe942a6b401705adbfaa688,13-46-69-80,,,,s09q02a,,773928988.0,replace,valeurs_brutes,0.8,773928988,brut 773928988,,
+a7d32521bfe942a6b401705adbfaa688,13-46-69-80,,,,s09q02b,,338650515.0,replace,valeurs_brutes,0.8,338650515,brut 338650515,,
+fde21dd2a1a0459281059be7d15f679d,03-75-62-92,,,,s09q02a,,338393600.0,replace,valeurs_brutes,0.8,338393600,brut 338393600,,
+fde21dd2a1a0459281059be7d15f679d,03-75-62-92,,,,s09q02b,,775343816.0,replace,valeurs_brutes,0.8,775343816,brut 775343816,,
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,,,,s02aq03_9,,2576000000.0,replace,phrase_montant,0.8,il on pas les détails Encours de crédits pour chaqu'un. Mais il l'on en global Particulier: 2576000000; Grandes Entreprises: 124214000000,phrase->2576000000,,
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,,,,s01aq26d,,14.62,replace,taux_pct,0.5,"14,62%",taux % mais var non %,,
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,,,,s01aq26e,,4.77,replace,taux_pct,0.5,"4,77%",taux % mais var non %,,
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,,,,s01aq26b,,63.27,replace,taux_pct,0.5,"63,27%",taux % mais var non %,,
+b0e347ebe8df4ab3ac831ae6af6963ba,62-21-08-39,s02aq03_9_R,7,,s02aq03_9a,250224079,3369797152.0,replace,valeurs_brutes,0.8,3369797152,brut 3369797152,year_or_value,2670240.0
+b0e347ebe8df4ab3ac831ae6af6963ba,62-21-08-39,s02aq03_9_R,7,,s02aq03_9b,120515860,4266318167.0,replace,valeurs_brutes,0.8,4266318167,brut 4266318167,year_or_value,7688065.0
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,typesProdDepots,1,,s02aq01_2b,4.9,2.125,replace,plages,0.55,"entre 1,5% et 2,75%",plage 1.5-2.75 -> milieu,pct,3.5
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,typesProdDepots,1,,s02aq01_3a,2.75,2.125,replace,plages,0.55,"entre 1,5% et 2,75%",plage 1.5-2.75 -> milieu,pct,3.0
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,typesProdDepots,1,,s02aq01_3b,2.5,2.0,replace,plages,0.55,"entre 1,5% et 2,5%",plage 1.5-2.5 -> milieu,pct,3.5
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,typesProdDepots,1,,s02aq01_3c,2.75,2.125,replace,plages,0.55,"entre 1,5% et 2,75%",plage 1.5-2.75 -> milieu,pct,2.75
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,typesProdDepots,2,,s02aq01_2b,4.9,5.6875,replace,plages,0.55,"entre 4% et 7,375",plage 4.0-7.375 -> milieu,pct,3.5
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,typesProdDepots,2,,s02aq01_3a,2.75,2.125,replace,plages,0.55,"entre 1,5% et 2,75%",plage 1.5-2.75 -> milieu,pct,3.0
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,typesProdDepots,2,,s02aq01_3b,2.5,2.0,replace,plages,0.55,"entre 1,5% et 2,5%",plage 1.5-2.5 -> milieu,pct,3.5
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,typesProdDepots,2,,s02aq01_3c,2.75,2.125,replace,plages,0.55,"entre 1,5% et 2,75%",plage 1.5-2.75 -> milieu,pct,2.75
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,typesProdDepots,3,,s02aq01_3a,2.75,2.125,replace,plages,0.55,"entre 1,5% et 2,75%",plage 1.5-2.75 -> milieu,pct,3.0
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,typesProdDepots,3,,s02aq01_3b,2.5,2.0,replace,plages,0.55,"entre 1,5% et 2,5%",plage 1.5-2.5 -> milieu,pct,3.5
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,typesProdDepots,3,,s02aq01_3c,2.75,2.125,replace,plages,0.55,"entre 1,5% et 2,75%",plage 1.5-2.75 -> milieu,pct,2.75
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,typesProdDepots,5,,s02aq01_2b,4.9,4.2,replace,plages,0.55,"entre 3,5 et 4,90%",plage 3.5-4.9 -> milieu,pct,3.5
+b0e347ebe8df4ab3ac831ae6af6963ba,62-21-08-39,s02bq04d,99,,s02bq04dc,,8383041789.0,replace,valeurs_brutes,0.8,8383041789,brut 8383041789,count,0.0
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,typesProdDepots,5,,s02aq01_3a,2.75,2.125,replace,plages,0.55,"entre 1,5% et 2,75%",plage 1.5-2.75 -> milieu,pct,3.0
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,typesProdDepots,5,,s02aq01_3b,2.5,2.0,replace,plages,0.55,"entre 1,5 et 2,5%",plage 1.5-2.5 -> milieu,pct,3.5
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,typesProdDepots,5,,s02aq01_3c,2.75,2.125,replace,plages,0.55,"entre 1,5% et 2,75",plage 1.5-2.75 -> milieu,pct,2.75
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,s02aq03_9_R,1,,s02aq03_9b,2826,2826250000.0,replace,valeurs_brutes,0.8,2 826 250 000,brut 2826250000,year_or_value,7688065.0
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,s02aq03_9_R,15,,s02aq03_9a,0,46028827610.0,replace,valeurs_brutes,0.75,46 028 827 610,brut 46028827610 (ecart 10^4.2 vs median attendue) (current=0 -> apurement vraisemblable),year_or_value,2670240.0
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,s02aq03_9_R,15,,s02aq03_9b,2826,36028827610.0,replace,valeurs_brutes,0.8,36028827610,brut 36028827610,year_or_value,7688065.0
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,s05bq01_1b,1,,s05bq01_1bc,,0.06,replace,taux_pct,0.5,"0,06%",taux % mais var non %,count_or_unknown,0.0
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,s05bq01_5b_R,3,,s05bq01_5bc,11511,11511758785.0,replace,valeurs_brutes,0.8,11 511 758 785,brut 11511758785,count_or_unknown,0.0
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,s05bq01_5b_R,5,,s05bq01_5bc,11511,2605100462.0,replace,valeurs_brutes,0.8,2 605 100 462,brut 2605100462,count_or_unknown,0.0
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,s05bq01_5b_R,7,,s05bq01_5bc,11511,12012324655.0,replace,valeurs_brutes,0.8,12 012 324 655,brut 12012324655,count_or_unknown,0.0
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,s05bq01_5b_R,8,,s05bq01_5bc,11511,2740457401.0,replace,valeurs_brutes,0.8,2 740 457 401,brut 2740457401,count_or_unknown,0.0
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,s05bq01_5b_R,11,,s05bq01_5bc,11511,6425094153.0,replace,valeurs_brutes,0.8,6 425 094 153,brut 6425094153,count_or_unknown,0.0
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,,,,s09q02a,,338896187.0,replace,valeurs_brutes,0.8,33 889 61 87,brut 338896187,,
+b0e347ebe8df4ab3ac831ae6af6963ba,62-21-08-39,,,,s09q02a,,338244227.0,replace,valeurs_brutes,0.8,33 824 42 27,brut 338244227,,
+b0e347ebe8df4ab3ac831ae6af6963ba,62-21-08-39,,,,s09q02b,,777071058.0,replace,valeurs_brutes,0.8,77 707 10 58,brut 777071058,,
+a6c05febbefd4553be7e2ca9d9f9ed62,10-84-41-71,s03aq01_1,7,,s03aq01_1h,,6171455752.0,replace,phrase_montant,0.8,"""ils n’ont  pas categoriser  les types de contrats donc il ne dispose pas des donnees statistiques par categorie il a donne que le montant global qui est de 6171455752 """,phrase->6171455752,,
+a6c05febbefd4553be7e2ca9d9f9ed62,10-84-41-71,s03aq01_1,1,,s03aq01_1h,,8622679771.0,replace,phrase_montant,0.8,il n’ont les statistiques par categorie juste le montant total 8622679771,phrase->8622679771,,
+a6c05febbefd4553be7e2ca9d9f9ed62,10-84-41-71,s03aq02a,99,7,s03aq02b,,6171455752.0,replace,phrase_montant,0.8,""" il dispose que les montants globaux 6171455752""",phrase->6171455752,count,0.0
+1bd7a80a86f54f4483957d40dd86e98a,88-41-07-59,,,,s09q02b,,774115873.0,replace,valeurs_brutes,0.8,774115873,brut 774115873,,
+1bd7a80a86f54f4483957d40dd86e98a,88-41-07-59,,,,s09q02a,,771915517.0,replace,valeurs_brutes,0.8,771915517,brut 771915517,,
+78c3fdf77b56468aab75e52ac0947c9a,45-75-75-84,s02aq03_9_R,2,,s02aq03_9a,3323504,6.928825207e+18,replace,milliards,0.75,6928825207 milliard,6928825207.0 x 1e+09 (ecart 10^12.4 vs median attendue),year_or_value,2670240.0
+78c3fdf77b56468aab75e52ac0947c9a,45-75-75-84,s02aq03_9_R,2,,s02aq03_9b,2228612,15583138949.0,replace,valeurs_brutes,0.8,15583138949,brut 15583138949,year_or_value,7688065.0
+78c3fdf77b56468aab75e52ac0947c9a,45-75-75-84,s02aq03_9_R,3,,s02aq03_9a,3323504,4310093580.0,replace,valeurs_brutes,0.8,4310093580,brut 4310093580,year_or_value,2670240.0
+78c3fdf77b56468aab75e52ac0947c9a,45-75-75-84,s02aq03_9_R,3,,s02aq03_9b,2228612,2.2339492216e+19,replace,milliards,0.75,22339492216 milliard,22339492216.0 x 1e+09 (ecart 10^12.5 vs median attendue),year_or_value,7688065.0
+78c3fdf77b56468aab75e52ac0947c9a,45-75-75-84,s02aq03_9_R,4,,s02aq03_9a,3323504,3.323504542e+18,replace,milliards,0.75,3323504542 milliard,3323504542.0 x 1e+09 (ecart 10^12.1 vs median attendue),year_or_value,2670240.0
+78c3fdf77b56468aab75e52ac0947c9a,45-75-75-84,s02aq03_9_R,4,,s02aq03_9b,2228612,2.228612908e+18,replace,milliards,0.75,2228612908 milliard,2228612908.0 x 1e+09 (ecart 10^11.5 vs median attendue),year_or_value,7688065.0
+78c3fdf77b56468aab75e52ac0947c9a,45-75-75-84,s02aq03_9_R,5,,s02aq03_9a,3323504,3.323504542e+18,replace,milliards,0.75,3323504542 milliard,3323504542.0 x 1e+09 (ecart 10^12.1 vs median attendue),year_or_value,2670240.0
+78c3fdf77b56468aab75e52ac0947c9a,45-75-75-84,s02aq03_9_R,5,,s02aq03_9a,3323504,11100000000.0,replace,valeurs_brutes,0.8,11100000000,brut 11100000000,year_or_value,2670240.0
+78c3fdf77b56468aab75e52ac0947c9a,45-75-75-84,s02aq03_9_R,5,,s02aq03_9b,2228612,6000000000.0,replace,valeurs_brutes,0.8,6000000000,brut 6000000000,year_or_value,7688065.0
+78c3fdf77b56468aab75e52ac0947c9a,45-75-75-84,s02aq03_9_R,6,,s02aq03_9a,3323504,22951824710.0,replace,valeurs_brutes,0.8,22951824710,brut 22951824710,year_or_value,2670240.0
+78c3fdf77b56468aab75e52ac0947c9a,45-75-75-84,s02aq03_9_R,6,,s02aq03_9b,2228612,17562719359.0,replace,valeurs_brutes,0.8,17562719359,brut 17562719359,year_or_value,7688065.0
+78c3fdf77b56468aab75e52ac0947c9a,45-75-75-84,s02aq03_9_R,7,,s02aq03_9a,3323504,6.7565525232e+19,replace,milliards,0.75,67565525232 milliard,67565525232.0 x 1e+09 (ecart 10^13.4 vs median attendue),year_or_value,2670240.0
+78c3fdf77b56468aab75e52ac0947c9a,45-75-75-84,s02aq03_9_R,7,,s02aq03_9b,2228612,8.0953714011e+19,replace,milliards,0.75,80953714011 milliard,80953714011.0 x 1e+09 (ecart 10^13.0 vs median attendue),year_or_value,7688065.0
+d7f94e063fdc4be095e990a94dce3c95,28-57-87-70,s02aq03_9_R,8,,s02aq03_9a,397065,3970654433.0,replace,valeurs_brutes,0.8,3970654433,brut 3970654433,year_or_value,2670240.0
+d7f94e063fdc4be095e990a94dce3c95,28-57-87-70,s02aq03_9_R,8,,s02aq03_9b,320967,3209679025.0,replace,valeurs_brutes,0.8,3209679025,brut 3209679025,year_or_value,7688065.0
+43ed7145cec842f1a7c361e0c3835687,67-17-08-49,,,,s09q02b,,775316421.0,replace,valeurs_brutes,0.8,775316421,brut 775316421,,
+43ed7145cec842f1a7c361e0c3835687,67-17-08-49,,,,s09q02a,,776714020.0,replace,valeurs_brutes,0.8,776714020,brut 776714020,,
+dd722e99ca674075afd5665edfdb3321,40-40-63-48,s05bq01_1b,1,,s05bq01_1ba,,6457093921.0,replace,valeurs_brutes,0.65,6457093921,brut 6457093921 (ecart 10^8.2 vs median attendue),count_or_unknown,42.0
+dd722e99ca674075afd5665edfdb3321,40-40-63-48,s05bq01_1b,1,,s05bq01_1bb,,5542889778.0,replace,valeurs_brutes,0.65,5 542 889 778,brut 5542889778 (ecart 10^8.8 vs median attendue),count_or_unknown,9.5
+dd722e99ca674075afd5665edfdb3321,40-40-63-48,s05bq01_1b,3,,s05bq01_1ba,,2976850173.0,replace,valeurs_brutes,0.65,2976850173,brut 2976850173 (ecart 10^7.9 vs median attendue),count_or_unknown,42.0
+dd722e99ca674075afd5665edfdb3321,40-40-63-48,,,,s09q02a,,773321999.0,replace,valeurs_brutes,0.8,773321999,brut 773321999,,
+dd722e99ca674075afd5665edfdb3321,40-40-63-48,s05bq01_1b,99,,s05bq01_1ba,,9433944094.0,replace,valeurs_brutes,0.65,9433944094,brut 9433944094 (ecart 10^8.4 vs median attendue),count_or_unknown,42.0
+d687f27ac2624d5f8304f07a241f63f2,05-92-64-57,s02aq03_9_R,7,,s02aq03_9b,12008984,17366107015.0,replace,valeurs_brutes,0.8,17366107015,brut 17366107015,year_or_value,7688065.0
+78c3fdf77b56468aab75e52ac0947c9a,45-75-75-84,s02aq03_9_R,10,,s02aq03_9a,3323504,1.3135789919e+19,replace,milliards,0.75,13135789919 milliards,13135789919.0 x 1e+09 (ecart 10^12.7 vs median attendue),year_or_value,2670240.0
+78c3fdf77b56468aab75e52ac0947c9a,45-75-75-84,s02aq03_9_R,10,,s02aq03_9b,2228612,3287500000.0,replace,valeurs_brutes,0.8,3287500000,brut 3287500000,year_or_value,7688065.0
+78c3fdf77b56468aab75e52ac0947c9a,45-75-75-84,s02aq03_9_R,11,,s02aq03_9a,3323504,4.86090407e+18,replace,milliards,0.75,4860904070 milliards,4860904070.0 x 1e+09 (ecart 10^12.3 vs median attendue),year_or_value,2670240.0
+78c3fdf77b56468aab75e52ac0947c9a,45-75-75-84,s02aq03_9_R,11,,s02aq03_9b,2228612,6.268359388e+18,replace,milliards,0.75,6268359388 milliards,6268359388.0 x 1e+09 (ecart 10^11.9 vs median attendue),year_or_value,7688065.0
+78c3fdf77b56468aab75e52ac0947c9a,45-75-75-84,s02aq03_9_R,15,,s02aq03_9a,3323504,1.6692835864e+19,replace,milliards,0.75,16692835864 milliards,16692835864.0 x 1e+09 (ecart 10^12.8 vs median attendue),year_or_value,2670240.0
+78c3fdf77b56468aab75e52ac0947c9a,45-75-75-84,s02aq03_9_R,15,,s02aq03_9b,2228612,2.2050799164e+19,replace,milliards,0.75,22050799164 milliards,22050799164.0 x 1e+09 (ecart 10^12.5 vs median attendue),year_or_value,7688065.0
+78c3fdf77b56468aab75e52ac0947c9a,45-75-75-84,s02aq03_9_R,16,,s02aq03_9a,3323504,2.46888889e+18,replace,milliards,0.75,2468888890 milliards,2468888890.0 x 1e+09 (ecart 10^12.0 vs median attendue),year_or_value,2670240.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_1a,4,,s05bq01_1aa,21,21.25,replace,taux_pct,0.5,"21,25%",taux % mais var non %,count_or_unknown,7.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_1a,4,,s05bq01_1ac,13,13.43,replace,taux_pct,0.5,"13,43%",taux % mais var non %,pct_or_count_small,5.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_1a,99,,s05bq01_1aa,21,21.25,replace,taux_pct,0.5,"21,25%",taux % mais var non %,count_or_unknown,7.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_1a,99,,s05bq01_1ac,13,13.43,replace,taux_pct,0.5,"13,43%",taux % mais var non %,pct_or_count_small,5.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_2a,1,,s05bq01_2aa,17,17.64,replace,taux_pct,0.5,"17,64%",taux % mais var non %,count_or_unknown,11.5
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_2a,1,,s05bq01_2ac,11,11.68,replace,taux_pct,0.5,"11,68%",taux % mais var non %,pct_or_count_small,6.5
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_2a,2,,s05bq01_2aa,17,3.61,replace,taux_pct,0.5,"3,61%",taux % mais var non %,count_or_unknown,11.5
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_2a,99,,s05bq01_2aa,17,21.25,replace,taux_pct,0.5,"21,25%",taux % mais var non %,count_or_unknown,11.5
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_2a,99,,s05bq01_2ac,11,13.43,replace,taux_pct,0.5,"13,43%",taux % mais var non %,pct_or_count_small,6.5
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_3a,1,,s05bq01_3aa,3,3.2,replace,taux_pct,0.5,"3,20%",taux % mais var non %,pct_or_count_small,9.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_3a,1,,s05bq01_3ac,2,2.19,replace,taux_pct,0.5,"2,19%",taux % mais var non %,pct_or_count_small,7.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_3a,2,,s05bq01_3aa,3,18.05,replace,taux_pct,0.5,"18,05%",taux % mais var non %,pct_or_count_small,9.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_3a,2,,s05bq01_3ac,2,11.23,replace,taux_pct,0.5,"11,23%",taux % mais var non %,pct_or_count_small,7.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_3a,99,,s05bq01_3aa,3,21.25,replace,taux_pct,0.5,"21,25%",taux % mais var non %,pct_or_count_small,9.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_3a,99,,s05bq01_3ac,2,13.43,replace,taux_pct,0.5,"13,43%",taux % mais var non %,pct_or_count_small,7.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_4a,1,,s05bq01_4aa,21,7.44,replace,taux_pct,0.5,"7,44%",taux % mais var non %,count_or_unknown,7.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_4a,1,,s05bq01_4ac,13,4.16,replace,taux_pct,0.5,"4,16%",taux % mais var non %,pct_or_count_small,6.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_4a,2,,s05bq01_4aa,21,10.03,replace,taux_pct,0.5,"10,03%",taux % mais var non %,count_or_unknown,7.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_4a,2,,s05bq01_4ac,13,7.03,replace,taux_pct,0.5,"7,03%",taux % mais var non %,pct_or_count_small,6.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_4a,3,,s05bq01_4aa,21,3.78,replace,taux_pct,0.5,"3,78%",taux % mais var non %,count_or_unknown,7.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_4a,3,,s05bq01_4ac,13,2.24,replace,taux_pct,0.5,"2,24%",taux % mais var non %,pct_or_count_small,6.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_4a,99,,s05bq01_4ac,13,13.43,replace,taux_pct,0.5,"13,43%",taux % mais var non %,pct_or_count_small,6.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,1,,s05bq01_5aa,12,31.64,replace,taux_pct,0.5,"31,64%",taux % mais var non %,count_or_unknown,8.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,1,,s05bq01_5ac,7,21.9,replace,taux_pct,0.5,"21,90%",taux % mais var non %,count_or_unknown,4.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,3,,s05bq01_5aa,12,9.54,replace,taux_pct,0.5,"9,54%",taux % mais var non %,count_or_unknown,8.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,3,,s05bq01_5ac,7,5.99,replace,taux_pct,0.5,"5,99%",taux % mais var non %,count_or_unknown,4.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,6,,s05bq01_5aa,12,9.77,replace,taux_pct,0.5,"9,77%",taux % mais var non %,count_or_unknown,8.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,6,,s05bq01_5ac,7,6.14,replace,taux_pct,0.5,"6,14%",taux % mais var non %,count_or_unknown,4.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,7,,s05bq01_5aa,12,19.53,replace,taux_pct,0.5,"19,53%",taux % mais var non %,count_or_unknown,8.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,7,,s05bq01_5ac,7,9.15,replace,taux_pct,0.5,"9,15%",taux % mais var non %,count_or_unknown,4.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,8,,s05bq01_5aa,12,12.9,replace,taux_pct,0.5,"12,90%",taux % mais var non %,count_or_unknown,8.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,8,,s05bq01_5ac,7,7.54,replace,taux_pct,0.5,"7,54%",taux % mais var non %,count_or_unknown,4.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,9,,s05bq01_5aa,12,10.57,replace,taux_pct,0.5,"10,57%",taux % mais var non %,count_or_unknown,8.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,9,,s05bq01_5ac,7,9.46,replace,taux_pct,0.5,"9,46%",taux % mais var non %,count_or_unknown,4.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,10,,s05bq01_5aa,12,16.18,replace,taux_pct,0.5,"16,18%",taux % mais var non %,count_or_unknown,8.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,10,,s05bq01_5ac,7,9.53,replace,taux_pct,0.5,"9,53%",taux % mais var non %,count_or_unknown,4.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,12,,s05bq01_5aa,12,6.23,replace,taux_pct,0.5,"6,23%",taux % mais var non %,count_or_unknown,8.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,12,,s05bq01_5ac,7,3.95,replace,taux_pct,0.5,"3,95%",taux % mais var non %,count_or_unknown,4.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,16,,s05bq01_5aa,12,3.2,replace,taux_pct,0.5,"3,20%",taux % mais var non %,count_or_unknown,8.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,16,,s05bq01_5ac,7,2.99,replace,taux_pct,0.5,"2,99%",taux % mais var non %,count_or_unknown,4.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,19,,s05bq01_5aa,12,11.4,replace,taux_pct,0.5,"11,40%",taux % mais var non %,count_or_unknown,8.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,19,,s05bq01_5ac,7,6.93,replace,taux_pct,0.5,"6,93%",taux % mais var non %,count_or_unknown,4.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,,,,s09q02a,,775411871.0,replace,valeurs_brutes,0.8,775411871,brut 775411871,,
+7a7f48cf49fb46b185f4faac2a4ed608,00-86-34-91,s05bq01_2a,1,,s05bq01_2aa,9,9.93,replace,taux_pct,0.5,"9,93%",taux % mais var non %,count_or_unknown,11.5
+7a7f48cf49fb46b185f4faac2a4ed608,00-86-34-91,s05bq01_2a,2,,s05bq01_2aa,9,10.47,replace,taux_pct,0.5,"10,47%",taux % mais var non %,count_or_unknown,11.5
+7a7f48cf49fb46b185f4faac2a4ed608,00-86-34-91,s05bq01_2a,99,,s05bq01_2aa,9,20.4,replace,taux_pct,0.5,"20,40%",taux % mais var non %,count_or_unknown,11.5
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s05bq01_1b,1,,s05bq01_1ba,0,4.7,replace,taux_pct,0.5,"créances saines 4,7%",taux % mais var non %,count_or_unknown,42.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s05bq01_4b,99,,s05bq01_4bc,1,100.0,replace,taux_pct,0.5,100%,taux % mais var non %,count_or_unknown,0.0
+dd01cbd6f1e241deae143121ab10cb0c,94-98-19-35,s04aq01,5,,s04aq01a,431926474,21975092768.0,replace,valeurs_brutes,0.8,21975092768,brut 21975092768,,
+dd01cbd6f1e241deae143121ab10cb0c,94-98-19-35,s04aq01,5,,s04aq01c,,2525717666.0,replace,valeurs_brutes,0.8,2525717666,brut 2525717666,,
+dd01cbd6f1e241deae143121ab10cb0c,94-98-19-35,s04aq01,5,,s04aq01d,,15463055862.0,replace,valeurs_brutes,0.8,15463055862,brut 15463055862,,
+dd01cbd6f1e241deae143121ab10cb0c,94-98-19-35,s04aq02,5,,s04aq02a,227219,21975092768.0,replace,valeurs_brutes,0.8,21975092768,brut 21975092768,,
+dd01cbd6f1e241deae143121ab10cb0c,94-98-19-35,s04aq02,5,,s04aq02d,9423.0,15463055862.0,replace,valeurs_brutes,0.8,15463055862,brut 15463055862,,
+6328446f308e46a09dede380220b4ba5,33-54-58-37,s02aq03_9_R,19,,s02aq03_9a,141,141442942898.0,replace,valeurs_brutes,0.75,141442942898,brut 141442942898 (ecart 10^4.7 vs median attendue) (current=141 -> apurement vraisemblable),year_or_value,2670240.0
+6328446f308e46a09dede380220b4ba5,33-54-58-37,s02aq03_9_R,19,,s02aq03_9b,146,146826035117.0,replace,valeurs_brutes,0.75,146826035117,brut 146826035117 (ecart 10^4.3 vs median attendue) (current=146 -> apurement vraisemblable),year_or_value,7688065.0
+66c5f57050f1497e8398be30870fcd6d,85-96-23-19,,,,s09q02a,,775652163.0,replace,valeurs_brutes,0.8,775652163,brut 775652163,,
+66c5f57050f1497e8398be30870fcd6d,85-96-23-19,,,,s09q02b,,774205325.0,replace,valeurs_brutes,0.8,774205325,brut 774205325,,
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s02aq03_9_R,6,,s02aq03_9b,287655572,3032521124.0,replace,valeurs_brutes,0.8,3032521124,brut 3032521124,year_or_value,7688065.0
+ba586f2646924b1197c8e1024649aaec,80-73-29-65,,,,s09q02a,,338226800.0,replace,valeurs_brutes,0.8,338226800,brut 338226800,,
+ba586f2646924b1197c8e1024649aaec,80-73-29-65,,,,s09q02b,,774560094.0,replace,valeurs_brutes,0.8,774560094,brut 774560094,,
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s02aq03_9_R,7,,s02aq03_9a,34,34183508218.0,replace,valeurs_brutes,0.75,34183508218,brut 34183508218 (ecart 10^4.1 vs median attendue) (current=34 -> apurement vraisemblable),year_or_value,2670240.0
+47bd7c9257dd46c19a98d4756b34e559,93-34-88-78,,,,s09q02a,,776240659.0,replace,valeurs_brutes,0.8,776240659,brut 776240659,,
+47bd7c9257dd46c19a98d4756b34e559,93-34-88-78,,,,s09q02b,,338491115.0,replace,valeurs_brutes,0.8,338491115,brut 338491115,,
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s02aq03_9_R,7,,s02aq03_9b,287655572,43106266621.0,replace,valeurs_brutes,0.8,43106266621,brut 43106266621,year_or_value,7688065.0
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s02aq03_9_R,8,,s02aq03_9b,287655572,5615810943.0,replace,valeurs_brutes,0.8,5615810943,brut 5615810943,year_or_value,7688065.0
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s02aq03_9_R,10,,s02aq03_9b,287655572,3092706655.0,replace,valeurs_brutes,0.8,3092706655,brut 3092706655,year_or_value,7688065.0
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s02aq03_9_R,11,,s02aq03_9b,287655572,1642960191.0,replace,valeurs_brutes,0.8,1642960191,brut 1642960191,year_or_value,7688065.0
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s02aq03_9_R,12,,s02aq03_9b,287655572,1417193992.0,replace,valeurs_brutes,0.8,1417193992,brut 1417193992,year_or_value,7688065.0
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s02aq03_9_R,15,,s02aq03_9b,287655572,67920307762.0,replace,valeurs_brutes,0.8,67920307762,brut 67920307762,year_or_value,7688065.0
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s02aq03_9_R,20,,s02aq03_9b,287655572,2312230407.0,replace,valeurs_brutes,0.8,2 312 230 407,brut 2312230407,year_or_value,7688065.0
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s07bq02b,4,,s07bq02bb,2699941544.0,1124750241.0,replace,valeurs_brutes,0.8,1124750241,brut 1124750241,,
+8973001ec3754edbb481a324d0571bb9,73-80-80-97,,,,s09q02a,,778199470.0,replace,valeurs_brutes,0.8,778199470,brut 778199470,,
+8973001ec3754edbb481a324d0571bb9,73-80-80-97,,,,s09q02b,,777408460.0,replace,valeurs_brutes,0.8,777408460,brut 777408460,,
+d39a071c29834a96984b1ba15e8ff816,88-58-72-82,s03aq03,99,,s03aq03b,220927207,2209272078.0,replace,valeurs_brutes,0.8,2 209 272 078,brut 2209272078,,
+b32054a0c45f416ba791c34d128934d0,31-89-67-46,,,,s09q02b,,338896020.0,replace,valeurs_brutes,0.8,338896020,brut 338896020,,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,,,,s09q02a,,778403040.0,replace,valeurs_brutes,0.8,778403040,brut 778403040,,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,,,,s09q02b,,765555806.0,replace,valeurs_brutes,0.8,765555806,brut 765555806,,
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02aq03_9_R,3,,s02aq03_9a,249011163,10379230314.0,replace,phrase_montant,0.8,Montant valable : 10379230314,phrase->10379230314,year_or_value,2670240.0
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02aq03_9_R,3,,s02aq03_9b,606249837,6213028560.0,replace,phrase_montant,0.8,Montant valable : 6213028560,phrase->6213028560,year_or_value,7688065.0
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02aq03_9_R,4,,s02aq03_9a,249011163,2159742110.0,replace,phrase_montant,0.8,Montant valable : 2159742110,phrase->2159742110,year_or_value,2670240.0
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02aq03_9_R,4,,s02aq03_9b,606249837,1546880574.0,replace,phrase_montant,0.8,montant valable : 1546880574,phrase->1546880574,year_or_value,7688065.0
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02aq03_9_R,6,,s02aq03_9a,249011163,10465694584.0,replace,phrase_montant,0.8,Montant net: 10465694584,phrase->10465694584,year_or_value,2670240.0
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02aq03_9_R,6,,s02aq03_9b,606249837,8154375470.0,replace,phrase_montant,0.8,Montant net: 8154375470,phrase->8154375470,year_or_value,7688065.0
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02aq03_9_R,7,,s02aq03_9a,249011163,45906087029.0,replace,phrase_montant,0.65,Montant net: 45906087029,phrase->45906087029 (ecart 10^4.2 vs median attendue),year_or_value,2670240.0
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02aq03_9_R,7,,s02aq03_9b,606249837,33561424869.0,replace,phrase_montant,0.8,Montant net: 33561424869,phrase->33561424869,year_or_value,7688065.0
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02aq03_9_R,8,,s02aq03_9a,249011163,1426992246.0,replace,phrase_montant,0.8,Montant net: 1426992246,phrase->1426992246,year_or_value,2670240.0
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02aq03_9_R,11,,s02aq03_9a,249011163,3957540779.0,replace,phrase_montant,0.8,Montant net: 3957540779,phrase->3957540779,year_or_value,2670240.0
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02aq03_9_R,15,,s02aq03_9a,249011163,9586253894.0,replace,phrase_montant,0.8,Montant net : 9586253894,phrase->9586253894,year_or_value,2670240.0
+d7f94e063fdc4be095e990a94dce3c95,28-57-87-70,s07bq02c,4,,s07bq02cb,,6612379078.0,replace,valeurs_brutes,0.8,6612379078,brut 6612379078,,
+d7f94e063fdc4be095e990a94dce3c95,28-57-87-70,s07bq02c,5,,s07bq02cb,,2176126360.0,replace,valeurs_brutes,0.8,2176126360,brut 2176126360,,
+d7f94e063fdc4be095e990a94dce3c95,28-57-87-70,s07bq02c,99,,s07bq02cb,,8791505438.0,replace,valeurs_brutes,0.8,8791505438,brut 8791505438,,
+b8a4765bcbf8453592c303940dd66b34,21-39-49-29,s02aq03_9_R,3,,s02aq03_9a,1501263170,151073204292.0,replace,valeurs_brutes,0.65,151073204292,brut 151073204292 (ecart 10^4.8 vs median attendue),year_or_value,2670240.0
+b8a4765bcbf8453592c303940dd66b34,21-39-49-29,s02aq03_9_R,3,,s02aq03_9b,1673900557,154385521574.0,replace,valeurs_brutes,0.65,154385521574,brut 154385521574 (ecart 10^4.3 vs median attendue),year_or_value,7688065.0
+b8a4765bcbf8453592c303940dd66b34,21-39-49-29,s02aq03_9_R,4,,s02aq03_9a,1501263170,21604267804.0,replace,valeurs_brutes,0.8,21604267804,brut 21604267804,year_or_value,2670240.0
+b8a4765bcbf8453592c303940dd66b34,21-39-49-29,s02aq03_9_R,4,,s02aq03_9b,1673900557,3167536281.0,replace,valeurs_brutes,0.8,3167536281,brut 3167536281,year_or_value,7688065.0
+b8a4765bcbf8453592c303940dd66b34,21-39-49-29,s02aq03_9_R,16,,s02aq03_9a,1501263170,29457369790.0,replace,valeurs_brutes,0.65,29457369790,brut 29457369790 (ecart 10^4.0 vs median attendue),year_or_value,2670240.0
+b8a4765bcbf8453592c303940dd66b34,21-39-49-29,s02aq03_9_R,16,,s02aq03_9b,1673900557,35703174147.0,replace,valeurs_brutes,0.8,35703174147,brut 35703174147,year_or_value,7688065.0
+b8a4765bcbf8453592c303940dd66b34,21-39-49-29,s02aq03_9_R,15,,s02aq03_9a,1501263170,74847084593.0,replace,valeurs_brutes,0.65,74847084593,brut 74847084593 (ecart 10^4.4 vs median attendue),year_or_value,2670240.0
+b8a4765bcbf8453592c303940dd66b34,21-39-49-29,s02aq03_9_R,15,,s02aq03_9b,1673900557,77405661250.0,replace,valeurs_brutes,0.65,77405661250,brut 77405661250 (ecart 10^4.0 vs median attendue),year_or_value,7688065.0
+b8a4765bcbf8453592c303940dd66b34,21-39-49-29,s02aq03_9_R,13,,s02aq03_9a,1501263170,2186154106.0,replace,valeurs_brutes,0.8,2186154106,brut 2186154106,year_or_value,2670240.0
+b8a4765bcbf8453592c303940dd66b34,21-39-49-29,s02aq03_9_R,12,,s02aq03_9a,1501263170,4141095185.0,replace,valeurs_brutes,0.8,4141095185,brut 4141095185,year_or_value,2670240.0
+b8a4765bcbf8453592c303940dd66b34,21-39-49-29,s02aq03_9_R,12,,s02aq03_9b,1673900557,7658490528.0,replace,valeurs_brutes,0.8,7658490528,brut 7658490528,year_or_value,7688065.0
+b8a4765bcbf8453592c303940dd66b34,21-39-49-29,s02aq03_9_R,8,,s02aq03_9a,1501263170,501918208409.0,replace,valeurs_brutes,0.65,501918208409,brut 501918208409 (ecart 10^5.3 vs median attendue),year_or_value,2670240.0
+b8a4765bcbf8453592c303940dd66b34,21-39-49-29,s02aq03_9_R,8,,s02aq03_9b,1673900557,523453633943.0,replace,valeurs_brutes,0.65,523453633943,brut 523453633943 (ecart 10^4.8 vs median attendue),year_or_value,7688065.0
+b8a4765bcbf8453592c303940dd66b34,21-39-49-29,s02aq03_9_R,6,,s02aq03_9a,1501263170,29457369790.0,replace,valeurs_brutes,0.65,29457369790,brut 29457369790 (ecart 10^4.0 vs median attendue),year_or_value,2670240.0
+b8a4765bcbf8453592c303940dd66b34,21-39-49-29,s02aq03_9_R,6,,s02aq03_9b,1673900557,35703174147.0,replace,valeurs_brutes,0.8,35703174147,brut 35703174147,year_or_value,7688065.0
+b8a4765bcbf8453592c303940dd66b34,21-39-49-29,s02aq03_9_R,5,,s02aq03_9a,1501263170,13370288956.0,replace,valeurs_brutes,0.8,13370288956,brut 13370288956,year_or_value,2670240.0
+b8a4765bcbf8453592c303940dd66b34,21-39-49-29,s02aq03_9_R,5,,s02aq03_9b,1673900557,10654255617.0,replace,valeurs_brutes,0.8,10654255617,brut 10654255617,year_or_value,7688065.0
+b8a4765bcbf8453592c303940dd66b34,21-39-49-29,s02aq03_9_R,9,,s02aq03_9a,1501263170,13856212218.0,replace,valeurs_brutes,0.8,13856212218,brut 13856212218,year_or_value,2670240.0
+b8a4765bcbf8453592c303940dd66b34,21-39-49-29,s02aq03_9_R,9,,s02aq03_9b,1673900557,13326039725.0,replace,valeurs_brutes,0.8,13326039725,brut 13326039725,year_or_value,7688065.0
+b8a4765bcbf8453592c303940dd66b34,21-39-49-29,s02aq03_9_R,10,,s02aq03_9b,1673900557,13326039725.0,replace,valeurs_brutes,0.8,13326039725,brut 13326039725,year_or_value,7688065.0
+b8a4765bcbf8453592c303940dd66b34,21-39-49-29,s02aq03_9_R,10,,s02aq03_9a,1501263170,13856212218.0,replace,valeurs_brutes,0.8,13856212218,brut 13856212218,year_or_value,2670240.0
+b8a4765bcbf8453592c303940dd66b34,21-39-49-29,s02aq03_9_R,11,,s02aq03_9a,1501263170,4141095185.0,replace,valeurs_brutes,0.8,4141095185,brut 4141095185,year_or_value,2670240.0
+b8a4765bcbf8453592c303940dd66b34,21-39-49-29,s02aq03_9_R,11,,s02aq03_9b,1673900557,7658490528.0,replace,valeurs_brutes,0.8,7658490528,brut 7658490528,year_or_value,7688065.0
+e21b0d0949ae4cf1988476bf5524a438,09-99-16-11,s04cq01,3,,s04cq01b,1,1.5,replace,taux_pct,0.5,"1,5%",taux % mais var non %,,
+13a080cc300d4ef29c992ed1b5f2fdb8,87-72-23-84,s05bq01_5b_R,3,,s05bq01_5ba,121000000,11818000000.0,replace,valeurs_brutes,0.65,11 818  000 000,brut 11818000000 (ecart 10^6.9 vs median attendue),count_or_unknown,1387.0
+13a080cc300d4ef29c992ed1b5f2fdb8,87-72-23-84,s05bq01_5b_R,8,,s05bq01_5ba,121000000,3703000000.0,replace,valeurs_brutes,0.65,3 703 000 000,brut 3703000000 (ecart 10^6.4 vs median attendue),count_or_unknown,1387.0
+13a080cc300d4ef29c992ed1b5f2fdb8,87-72-23-84,s05bq01_5b_R,20,,s05bq01_5ba,121000000,2149000000.0,replace,valeurs_brutes,0.65,2 149 000 000,brut 2149000000 (ecart 10^6.2 vs median attendue),count_or_unknown,1387.0
+13a080cc300d4ef29c992ed1b5f2fdb8,87-72-23-84,,,,s09q02a,,778487585.0,replace,valeurs_brutes,0.8,778487585,brut 778487585,,
+13a080cc300d4ef29c992ed1b5f2fdb8,87-72-23-84,,,,s09q02b,,780158751.0,replace,valeurs_brutes,0.8,780158751,brut 780158751,,
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s05bq01_4b,1,,s05bq01_4ba,0,99.97,replace,taux_pct,0.5,"99,97%",taux % mais var non %,count_or_unknown,0.0
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s05bq01_4b,1,,s05bq01_4bb,0.0,99.88,replace,taux_pct,0.5,"99,88%",taux % mais var non %,count_or_unknown,0.0
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s05bq01_4b,3,,s05bq01_4ba,0,0.029,replace,taux_pct,0.5,"0,029%",taux % mais var non %,count_or_unknown,0.0
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s05bq01_4b,3,,s05bq01_4bb,0.0,0.12,replace,taux_pct,0.5,"0,12%",taux % mais var non %,count_or_unknown,0.0
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s05bq01_4b,6,,s05bq01_4ba,0,0.005,replace,taux_pct,0.5,"0,005%",taux % mais var non %,count_or_unknown,0.0
+b6b24e155fe7435dacb78ca080abb493,98-70-02-77,s02aq03_9_R,1,,s02aq03_9a,,4791654561.0,replace,valeurs_brutes,0.8,4 791 654 561,brut 4791654561,year_or_value,2670240.0
+b6b24e155fe7435dacb78ca080abb493,98-70-02-77,s02aq03_9_R,3,,s02aq03_9a,,18193255439.0,replace,valeurs_brutes,0.8,18 193 255 439,brut 18193255439,year_or_value,2670240.0
+b6b24e155fe7435dacb78ca080abb493,98-70-02-77,s02aq03_9_R,3,,s02aq03_9b,,30192122686.0,replace,valeurs_brutes,0.8,30 192 122 686,brut 30192122686,year_or_value,7688065.0
+b6b24e155fe7435dacb78ca080abb493,98-70-02-77,s02aq03_9_R,4,,s02aq03_9a,,14089360274.0,replace,valeurs_brutes,0.8,14 089 360 274,brut 14089360274,year_or_value,2670240.0
+b6b24e155fe7435dacb78ca080abb493,98-70-02-77,s02aq03_9_R,4,,s02aq03_9b,,10001479197.0,replace,valeurs_brutes,0.8,10 001 479 197,brut 10001479197,year_or_value,7688065.0
+b6b24e155fe7435dacb78ca080abb493,98-70-02-77,s02aq03_9_R,6,,s02aq03_9a,,34749337138.0,replace,valeurs_brutes,0.65,34 749 337 138,brut 34749337138 (ecart 10^4.1 vs median attendue),year_or_value,2670240.0
+b6b24e155fe7435dacb78ca080abb493,98-70-02-77,s02aq03_9_R,6,,s02aq03_9b,,23857841472.0,replace,valeurs_brutes,0.8,23 857 841 472,brut 23857841472,year_or_value,7688065.0
+b6b24e155fe7435dacb78ca080abb493,98-70-02-77,s02aq03_9_R,7,,s02aq03_9a,,45389492118.0,replace,valeurs_brutes,0.65,45 389 492 118,brut 45389492118 (ecart 10^4.2 vs median attendue),year_or_value,2670240.0
+b6b24e155fe7435dacb78ca080abb493,98-70-02-77,s02aq03_9_R,7,,s02aq03_9b,,43470884498.0,replace,valeurs_brutes,0.8,43 470 884 498,brut 43470884498,year_or_value,7688065.0
+b6b24e155fe7435dacb78ca080abb493,98-70-02-77,s02aq03_9_R,8,,s02aq03_9a,,9808283981.0,replace,valeurs_brutes,0.8,9 808 283 981,brut 9808283981,year_or_value,2670240.0
+b6b24e155fe7435dacb78ca080abb493,98-70-02-77,s02aq03_9_R,8,,s02aq03_9b,,11853383791.0,replace,valeurs_brutes,0.8,11 853 383 791,brut 11853383791,year_or_value,7688065.0
+b6b24e155fe7435dacb78ca080abb493,98-70-02-77,s02aq03_9_R,11,,s02aq03_9b,,6807018119.0,replace,valeurs_brutes,0.8,6 807 018 119,brut 6807018119,year_or_value,7688065.0
+a5370cc0263849da896f5539d2dcf916,95-00-35-47,,,,s09q02a,,339200303.0,replace,valeurs_brutes,0.8,339200303,brut 339200303,,
+a5370cc0263849da896f5539d2dcf916,95-00-35-47,,,,s09q02b,,777311285.0,replace,valeurs_brutes,0.8,777311285,brut 777311285,,
+ef6f833b53f5471fa0d2b6a3d69eab10,08-26-38-96,s02aq03_9_R,3,,s02aq03_9b,25268,30192122686.0,replace,valeurs_brutes,0.8,30192122686,brut 30192122686,year_or_value,7688065.0
+ef6f833b53f5471fa0d2b6a3d69eab10,08-26-38-96,s02aq03_9_R,6,,s02aq03_9a,84885,34749337138.0,replace,valeurs_brutes,0.65,34749337138,brut 34749337138 (ecart 10^4.1 vs median attendue),year_or_value,2670240.0
+ef6f833b53f5471fa0d2b6a3d69eab10,08-26-38-96,s02aq03_9_R,6,,s02aq03_9b,25268,23857841472.0,replace,valeurs_brutes,0.8,23857841472,brut 23857841472,year_or_value,7688065.0
+ef6f833b53f5471fa0d2b6a3d69eab10,08-26-38-96,s02aq03_9_R,7,,s02aq03_9a,84885,45389492118.0,replace,valeurs_brutes,0.65,45389492118,brut 45389492118 (ecart 10^4.2 vs median attendue),year_or_value,2670240.0
+ef6f833b53f5471fa0d2b6a3d69eab10,08-26-38-96,s02aq03_9_R,7,,s02aq03_9b,25268,43470884498.0,replace,valeurs_brutes,0.8,43470884498,brut 43470884498,year_or_value,7688065.0
+a4e8116ccf0a4cb4b28aa5293e740a0b,30-44-04-15,,,,s09q02a,,784623220.0,replace,valeurs_brutes,0.8,784623220,brut 784623220,,
+a4e8116ccf0a4cb4b28aa5293e740a0b,30-44-04-15,,,,s09q02b,,774591905.0,replace,valeurs_brutes,0.8,774591905,brut 774591905,,
+03c3a1eeac30469c9f970d5bb810583b,84-69-25-76,,,,s09q02a,,774424897.0,replace,valeurs_brutes,0.8,774424897,brut 774424897,,
+03c3a1eeac30469c9f970d5bb810583b,84-69-25-76,,,,s09q02b,,771866639.0,replace,valeurs_brutes,0.8,771866639,brut 771866639,,
+600715124e3947bea7b509554a53341e,70-39-03-60,s02aq03_9_R,1,,s02aq03_9a,,4205276716.0,replace,valeurs_brutes,0.8,4205276716,brut 4205276716,year_or_value,2670240.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s02aq03_9_R,1,,s02aq03_9b,59596,9993614949.0,replace,valeurs_brutes,0.8,9993614949,brut 9993614949,year_or_value,7688065.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s02aq03_9_R,2,,s02aq03_9a,,6663761134.0,replace,valeurs_brutes,0.8,6663761134,brut 6663761134,year_or_value,2670240.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s02aq03_9_R,2,,s02aq03_9b,59596,6337644001.0,replace,valeurs_brutes,0.8,6337644001,brut 6337644001,year_or_value,7688065.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s02aq03_9_R,3,,s02aq03_9a,,13606744464.0,replace,valeurs_brutes,0.8,13606744464,brut 13606744464,year_or_value,2670240.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s02aq03_9_R,3,,s02aq03_9b,59596,35504602673.0,replace,valeurs_brutes,0.8,35504602673,brut 35504602673,year_or_value,7688065.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s02aq03_9_R,4,,s02aq03_9a,,17097209517.0,replace,valeurs_brutes,0.8,17097209517,brut 17097209517,year_or_value,2670240.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s02aq03_9_R,4,,s02aq03_9b,59596,20254242016.0,replace,valeurs_brutes,0.8,20254242016,brut 20254242016,year_or_value,7688065.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s02aq03_9_R,6,,s02aq03_9a,,26125230034.0,replace,valeurs_brutes,0.8,26125230034,brut 26125230034,year_or_value,2670240.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s02aq03_9_R,6,,s02aq03_9b,59596,2530143704.0,replace,valeurs_brutes,0.8,2530143704,brut 2530143704,year_or_value,7688065.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s02aq03_9_R,7,,s02aq03_9a,,17129950302.0,replace,valeurs_brutes,0.8,17129950302,brut 17129950302,year_or_value,2670240.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s02aq03_9_R,7,,s02aq03_9b,59596,28495274509.0,replace,valeurs_brutes,0.8,28495274509,brut 28495274509,year_or_value,7688065.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s02aq03_9_R,8,,s02aq03_9a,,18857582812.0,replace,valeurs_brutes,0.8,18857582812,brut 18857582812,year_or_value,2670240.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s02aq03_9_R,8,,s02aq03_9b,59596,13960059976.0,replace,valeurs_brutes,0.8,13960059976,brut 13960059976,year_or_value,7688065.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s02aq03_9_R,9,,s02aq03_9b,59596,13960059976.0,replace,valeurs_brutes,0.8,13960059976,brut 13960059976,year_or_value,7688065.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s02aq03_9_R,10,,s02aq03_9b,59596,3410399536.0,replace,valeurs_brutes,0.8,3410399536,brut 3410399536,year_or_value,7688065.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s02aq03_9_R,11,,s02aq03_9a,,14046599309.0,replace,valeurs_brutes,0.8,14046599309,brut 14046599309,year_or_value,2670240.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s02aq03_9_R,11,,s02aq03_9b,59596,9444634997.0,replace,valeurs_brutes,0.8,9444634997,brut 9444634997,year_or_value,7688065.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s02aq03_9_R,12,,s02aq03_9b,59596,39676650192.0,replace,valeurs_brutes,0.8,39676650192,brut 39676650192,year_or_value,7688065.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s02aq03_9_R,15,,s02aq03_9b,59596,59596112290.0,replace,valeurs_brutes,0.8,59596112290,brut 59596112290,year_or_value,7688065.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s02aq03_9_R,19,,s02aq03_9b,59596,5324799392.0,replace,valeurs_brutes,0.8,5324799392,brut 5324799392,year_or_value,7688065.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s02aq03_9_R,20,,s02aq03_9a,,98462790948.0,replace,valeurs_brutes,0.65,98462790948,brut 98462790948 (ecart 10^4.6 vs median attendue),year_or_value,2670240.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s02aq03_9_R,20,,s02aq03_9b,59596,44802824094.0,replace,valeurs_brutes,0.8,44802824094,brut 44802824094,year_or_value,7688065.0
+a91e6a0902074c348fcbe7f9e2006c06,24-80-54-59,,,,s09q02a,,338897890.0,replace,valeurs_brutes,0.8,338897890,brut 338897890,,
+a91e6a0902074c348fcbe7f9e2006c06,24-80-54-59,,,,s09q02b,,778872490.0,replace,valeurs_brutes,0.8,778872490,brut 778872490,,
+e1e4c779471943468b300fbfce55de9d,71-45-46-07,,,,s09q02a,,785471661.0,replace,valeurs_brutes,0.8,785471661,brut 785471661,,
+e1e4c779471943468b300fbfce55de9d,71-45-46-07,,,,s09q02b,,775054567.0,replace,valeurs_brutes,0.8,775054567,brut 775054567,,
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s05bq01_5b_R,2,,s05bq01_5ba,2,0.23,replace,taux_pct,0.5,"0,23%",taux % mais var non %,count_or_unknown,1387.0
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s05bq01_5b_R,11,,s05bq01_5ba,2,1.3,replace,taux_pct,0.5,"1,30%",taux % mais var non %,count_or_unknown,1387.0
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s05bq01_5b_R,11,,s05bq01_5bb,0.0,0.03,replace,taux_pct,0.5,"0,03%",taux % mais var non %,count_or_unknown,11.5
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s05bq01_5b_R,12,,s05bq01_5ba,2,1.12,replace,taux_pct,0.5,"1,12%",taux % mais var non %,count_or_unknown,1387.0
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s05bq01_5b_R,14,,s05bq01_5ba,2,0.19,replace,taux_pct,0.5,"0,19%",taux % mais var non %,count_or_unknown,1387.0
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s05bq01_5b_R,14,,s05bq01_5bb,0.0,1.24,replace,taux_pct,0.5,"1,24%",taux % mais var non %,count_or_unknown,11.5
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s05bq01_5b_R,15,,s05bq01_5ba,2,53.59,replace,taux_pct,0.5,"53,59%",taux % mais var non %,count_or_unknown,1387.0
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s05bq01_5b_R,20,,s05bq01_5ba,2,1.7,replace,taux_pct,0.5,"1,70%",taux % mais var non %,count_or_unknown,1387.0
+871eb109362c479f99dafc598ea5d9b3,98-95-55-22,,,,s09q02a,,338645346.0,replace,valeurs_brutes,0.8,338645346,brut 338645346,,
+fbbbbf76aea946838f51bfb678242b83,05-20-76-60,,,,s09q02a,,338898000.0,replace,valeurs_brutes,0.8,338898000,brut 338898000,,
+fbbbbf76aea946838f51bfb678242b83,05-20-76-60,,,,s09q02b,,778892699.0,replace,valeurs_brutes,0.8,778892699,brut 778892699,,
+18b697738b32409ead4ad8df3f3c682a,42-37-18-71,,,,s09q02a,,776490381.0,replace,valeurs_brutes,0.8,776490381,brut 776490381,,
+18b697738b32409ead4ad8df3f3c682a,42-37-18-71,,,,s09q02b,,338370585.0,replace,valeurs_brutes,0.8,338370585,brut 338370585,,
+d4a03a77e1184add96643e894847563d,60-38-91-81,s03aq03,3,,s03aq03b,108724745,5031397893.0,replace,valeurs_brutes,0.8,5031397893,brut 5031397893,,
+d4a03a77e1184add96643e894847563d,60-38-91-81,s03aq03,99,,s03aq03b,108724745,5109122638.0,replace,valeurs_brutes,0.8,5109122638,brut 5109122638,,
+d4a03a77e1184add96643e894847563d,60-38-91-81,,,,s09q02a,,775226153.0,replace,valeurs_brutes,0.8,775226153,brut 775226153,,
+d4a03a77e1184add96643e894847563d,60-38-91-81,,,,s09q02b,,338895252.0,replace,valeurs_brutes,0.8,338895252,brut 338895252,,
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,,,,s09q02a,,338698420.0,replace,valeurs_brutes,0.8,338698420,brut 338698420,,
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,,,,s09q02b,,778281911.0,replace,valeurs_brutes,0.8,778281911,brut 778281911,,
+68327f2386264b0c97708ea167e93498,11-34-18-28,,,,s09q02b,,338896060.0,replace,valeurs_brutes,0.8,338896060,brut 338896060,,
+7482c4c45dd74f9bacb7634928b72357,77-40-64-57,,,,s09q02a,,338292400.0,replace,valeurs_brutes,0.8,338292400,brut 338292400,,
+7482c4c45dd74f9bacb7634928b72357,77-40-64-57,,,,s09q02b,,764500841.0,replace,valeurs_brutes,0.8,764500841,brut 764500841,,
+7482c4c45dd74f9bacb7634928b72357,77-40-64-57,s03aq03,3,,s03aq03b,,4678000700.0,replace,valeurs_brutes,0.8,4678000700,brut 4678000700,,
+7482c4c45dd74f9bacb7634928b72357,77-40-64-57,s03aq03,99,,s03aq03b,,5184001310.0,replace,valeurs_brutes,0.8,5184001310,brut 5184001310,,
+0042999ada5d4078a288d77c67f5f926,98-93-20-87,,,,s09q02a,,762231901.0,replace,valeurs_brutes,0.8,762231901,brut 762231901,,
+23ecd2abdad1498ea4d21d14956737a7,06-95-39-28,s04aq01,4,,s04aq01a,5232,3931101299.0,replace,valeurs_brutes,0.8,3931101299,brut 3931101299,,
+23ecd2abdad1498ea4d21d14956737a7,06-95-39-28,s04aq02,4,,s04aq02a,,3931101299.0,replace,valeurs_brutes,0.8,3931101299,brut 3931101299,,
+eb20d8af794348e3a66c3f65dd5050e7,07-03-64-93,,,,s09q02a,,338649451.0,replace,valeurs_brutes,0.8,338649451,brut 338649451,,
+eb20d8af794348e3a66c3f65dd5050e7,07-03-64-93,,,,s09q02b,,783793464.0,replace,valeurs_brutes,0.8,783793464,brut 783793464,,
+06fce18b639744e29ffaf4e263d5f454,11-65-78-08,,,,s09q02a,,771179992.0,replace,valeurs_brutes,0.8,771179992,brut 771179992,,
+06fce18b639744e29ffaf4e263d5f454,11-65-78-08,,,,s09q02b,,771718430.0,replace,valeurs_brutes,0.8,771718430,brut 771718430,,
+b3ee475f27884881969ca11efd8294ed,97-31-94-76,,,,s09q02a,,764503027.0,replace,valeurs_brutes,0.8,764503027,brut 764503027,,
+b3ee475f27884881969ca11efd8294ed,97-31-94-76,,,,s09q02b,,771050964.0,replace,valeurs_brutes,0.8,771050964,brut 771050964,,
+a91e6a0902074c348fcbe7f9e2006c06,24-80-54-59,s04aq02,5,,s04aq02a,26331,2179859687.0,replace,valeurs_brutes,0.8,2179859687,brut 2179859687,,
+23ecd2abdad1498ea4d21d14956737a7,06-95-39-28,,,,s09q02a,,786352107.0,replace,valeurs_brutes,0.8,786352107,brut 786352107,,
+23ecd2abdad1498ea4d21d14956737a7,06-95-39-28,,,,s09q02b,,786352235.0,replace,valeurs_brutes,0.8,786352235,brut 786352235,,
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_1b,1,,s05bq01_1ba,1828,18284916100.0,replace,valeurs_brutes,0.65,18284916100,brut 18284916100 (ecart 10^8.6 vs median attendue),count_or_unknown,42.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_1b,1,,s05bq01_1bc,1213,12131413300.0,replace,valeurs_brutes,0.8,12131413300,brut 12131413300,count_or_unknown,0.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_1b,3,,s05bq01_1ba,1828,68895408535.0,replace,valeurs_brutes,0.65,68895408535,brut 68895408535 (ecart 10^9.2 vs median attendue),count_or_unknown,42.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_1b,99,,s05bq01_1ba,1828,210103239943.0,replace,valeurs_brutes,0.65,210103239943,brut 210103239943 (ecart 10^9.7 vs median attendue),count_or_unknown,42.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_1b,99,,s05bq01_1bc,1213,19157545186.0,replace,valeurs_brutes,0.8,19157545186,brut 19157545186,count_or_unknown,0.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_2b,1,,s05bq01_2ba,1067,39794186079.0,replace,valeurs_brutes,0.65,39794186079,brut 39794186079 (ecart 10^8.7 vs median attendue),count_or_unknown,78.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_2b,1,,s05bq01_2bc,489213132,2086129583.0,replace,valeurs_brutes,0.8,2086129583,brut 2086129583,count_or_unknown,0.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_2b,2,,s05bq01_2ba,1067,10676482883.0,replace,valeurs_brutes,0.65,10676482883,brut 10676482883 (ecart 10^8.1 vs median attendue),count_or_unknown,78.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_2b,99,,s05bq01_2ba,1067,50470668962.0,replace,valeurs_brutes,0.65,50470668962,brut 50470668962 (ecart 10^8.8 vs median attendue),count_or_unknown,78.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_2b,99,,s05bq01_2bc,489213132,2575342715.0,replace,valeurs_brutes,0.8,2575342715,brut 2575342715,count_or_unknown,0.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_3b,1,,s05bq01_3ba,4000,4000319997.0,replace,valeurs_brutes,0.65,4000319997,brut 4000319997 (ecart 10^8.6 vs median attendue),count_or_unknown,10.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_3b,2,,s05bq01_3ba,4000,45147818661.0,replace,valeurs_brutes,0.65,45147818661,brut 45147818661 (ecart 10^9.7 vs median attendue),count_or_unknown,10.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_3b,2,,s05bq01_3bc,267740851,2267371232.0,replace,valeurs_brutes,0.8,2267371232,brut 2267371232,count_or_unknown,0.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_3b,99,,s05bq01_3ba,4000,49148138658.0,replace,valeurs_brutes,0.65,49148138658,brut 49148138658 (ecart 10^9.7 vs median attendue),count_or_unknown,10.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_3b,99,,s05bq01_3bc,267740851,2535112083.0,replace,valeurs_brutes,0.8,2535112083,brut 2535112083,count_or_unknown,0.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_4b,1,,s05bq01_4ba,,304005457159.0,replace,valeurs_brutes,0.8,304005457159,brut 304005457159,count_or_unknown,0.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_4b,3,,s05bq01_4ba,,3351562788.0,replace,valeurs_brutes,0.8,3351562788,brut 3351562788,count_or_unknown,0.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_4b,4,,s05bq01_4ba,,4100700327.0,replace,valeurs_brutes,0.8,4100700327,brut 4100700327,count_or_unknown,0.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_4b,6,,s05bq01_4ba,,7544396517.0,replace,valeurs_brutes,0.8,7544396517,brut 7544396517,count_or_unknown,0.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_4b,7,,s05bq01_4ba,,7008682923.0,replace,valeurs_brutes,0.8,7008682923,brut 7008682923,count_or_unknown,0.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_4b,99,,s05bq01_4ba,,315650554003.0,replace,valeurs_brutes,0.8,315650554003,brut 315650554003,count_or_unknown,0.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_5b_R,1,,s05bq01_5ba,8146,10260901263.0,replace,valeurs_brutes,0.65,10260901263,brut 10260901263 (ecart 10^6.9 vs median attendue),count_or_unknown,1387.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_5b_R,2,,s05bq01_5ba,8146,10314474142.0,replace,valeurs_brutes,0.65,10314474142,brut 10314474142 (ecart 10^6.9 vs median attendue),count_or_unknown,1387.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_5b_R,3,,s05bq01_5ba,8146,38565474472.0,replace,valeurs_brutes,0.65,38565474472,brut 38565474472 (ecart 10^7.4 vs median attendue),count_or_unknown,1387.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_5b_R,4,,s05bq01_5ba,8146,20392354463.0,replace,valeurs_brutes,0.65,20392354463,brut 20392354463 (ecart 10^7.2 vs median attendue),count_or_unknown,1387.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_5b_R,6,,s05bq01_5ba,8146,25167031736.0,replace,valeurs_brutes,0.65,25167031736,brut 25167031736 (ecart 10^7.3 vs median attendue),count_or_unknown,1387.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_5b_R,7,,s05bq01_5ba,8146,30125909269.0,replace,valeurs_brutes,0.65,30125909269,brut 30125909269 (ecart 10^7.3 vs median attendue),count_or_unknown,1387.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_5b_R,8,,s05bq01_5ba,8146,5930970268.0,replace,valeurs_brutes,0.65,5930970268,brut 5930970268 (ecart 10^6.6 vs median attendue),count_or_unknown,1387.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_5b_R,9,,s05bq01_5ba,8146,39527751.0,replace,valeurs_brutes,0.65,39527751,brut 39527751 (ecart 10^4.5 vs median attendue),count_or_unknown,1387.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_5b_R,10,,s05bq01_5ba,8146,4600984651.0,replace,valeurs_brutes,0.65,4600984651,brut 4600984651 (ecart 10^6.5 vs median attendue),count_or_unknown,1387.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_5b_R,11,,s05bq01_5ba,8146,9439617719.0,replace,valeurs_brutes,0.65,9439617719,brut 9439617719 (ecart 10^6.8 vs median attendue),count_or_unknown,1387.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_5b_R,12,,s05bq01_5ba,8146,39741961871.0,replace,valeurs_brutes,0.65,39741961871,brut 39741961871 (ecart 10^7.5 vs median attendue),count_or_unknown,1387.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_5b_R,14,,s05bq01_5ba,8146,1041480160.0,replace,valeurs_brutes,0.65,1041480160,brut 1041480160 (ecart 10^5.9 vs median attendue),count_or_unknown,1387.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_5b_R,15,,s05bq01_5ba,8146,81465687401.0,replace,valeurs_brutes,0.65,81465687401,brut 81465687401 (ecart 10^7.8 vs median attendue),count_or_unknown,1387.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_5b_R,16,,s05bq01_5ba,8146,139414166.0,replace,valeurs_brutes,0.65,139414166,brut 139414166 (ecart 10^5.0 vs median attendue),count_or_unknown,1387.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_5b_R,19,,s05bq01_5ba,8146,6186877777.0,replace,valeurs_brutes,0.65,6186877777,brut 6186877777 (ecart 10^6.6 vs median attendue),count_or_unknown,1387.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_5b_R,20,,s05bq01_5ba,8146,41031401656.0,replace,valeurs_brutes,0.65,41031401656,brut 41031401656 (ecart 10^7.5 vs median attendue),count_or_unknown,1387.0
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_5b_R,99,,s05bq01_5ba,8146,326010799714.0,replace,valeurs_brutes,0.65,326010799714,brut 326010799714 (ecart 10^8.4 vs median attendue),count_or_unknown,1387.0
+35ff854be01e44e785451213ff8c45ab,57-61-88-56,s02aq03_9_R,6,,s02aq03_9a,,2493670995.0,replace,valeurs_brutes,0.8,2493670995,brut 2493670995,year_or_value,2670240.0
+35ff854be01e44e785451213ff8c45ab,57-61-88-56,s02aq03_9_R,6,,s02aq03_9b,,34085451207.0,replace,valeurs_brutes,0.8,34085451207,brut 34085451207,year_or_value,7688065.0
+35ff854be01e44e785451213ff8c45ab,57-61-88-56,s02aq03_9_R,8,,s02aq03_9a,,2309328260.0,replace,valeurs_brutes,0.8,2309328260,brut 2309328260,year_or_value,2670240.0
+35ff854be01e44e785451213ff8c45ab,57-61-88-56,s02aq03_9_R,12,,s02aq03_9a,,8553385138.0,replace,valeurs_brutes,0.8,8553385138,brut 8553385138,year_or_value,2670240.0
+35ff854be01e44e785451213ff8c45ab,57-61-88-56,s02aq03_9_R,12,,s02aq03_9a,,8353385138.0,replace,valeurs_brutes,0.8,8353385138,brut 8353385138,year_or_value,2670240.0
+35ff854be01e44e785451213ff8c45ab,57-61-88-56,s02aq03_9_R,15,,s02aq03_9a,,17611144476.0,replace,valeurs_brutes,0.8,17611144476,brut 17611144476,year_or_value,2670240.0
+35ff854be01e44e785451213ff8c45ab,57-61-88-56,s02aq03_9_R,15,,s02aq03_9b,,26265229972.0,replace,valeurs_brutes,0.8,26265229972,brut 26265229972,year_or_value,7688065.0
+35ff854be01e44e785451213ff8c45ab,57-61-88-56,s02aq03_9_R,16,,s02aq03_9a,,24769973433.0,replace,valeurs_brutes,0.8,24769973433,brut 24769973433,year_or_value,2670240.0
+35ff854be01e44e785451213ff8c45ab,57-61-88-56,s02aq03_9_R,16,,s02aq03_9b,,29480441206.0,replace,valeurs_brutes,0.8,29480441206,brut 29480441206,year_or_value,7688065.0
+e13cd67b11904b8a8f5eacfab3a3d7d2,85-77-71-31,,,,s09q02a,,774334142.0,replace,valeurs_brutes,0.8,774334142,brut 774334142,,
+e13cd67b11904b8a8f5eacfab3a3d7d2,85-77-71-31,,,,s09q02b,,776584850.0,replace,valeurs_brutes,0.8,776584850,brut 776584850,,
+260914b7f2e243138e761905d051c27c,06-67-58-48,s05bq01_2a,99,,s05bq01_2aa,15,38.65,replace,taux_pct,0.5,"38,65%",taux % mais var non %,count_or_unknown,11.5
+260914b7f2e243138e761905d051c27c,06-67-58-48,s05bq01_2a,99,,s05bq01_2ac,8,25.82,replace,taux_pct,0.5,"25,82%",taux % mais var non %,pct_or_count_small,6.5
+0042999ada5d4078a288d77c67f5f926,98-93-20-87,,,,s09q02b,,765557415.0,replace,valeurs_brutes,0.8,765557415,brut 765557415,,
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s02aq03_9_R,19,,s02aq03_9a,108,27244540323.0,replace,valeurs_brutes,0.75,27244540323,brut 27244540323 (ecart 10^4.0 vs median attendue) (current=108 -> apurement vraisemblable),year_or_value,2670240.0
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s02aq03_9_R,7,,s02aq03_9a,108,108279639034.0,replace,valeurs_brutes,0.75,108279639034,brut 108279639034 (ecart 10^4.6 vs median attendue) (current=108 -> apurement vraisemblable),year_or_value,2670240.0
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s02aq03_9_R,7,,s02aq03_9b,152,152135833607.0,replace,valeurs_brutes,0.75,152135833607,brut 152135833607 (ecart 10^4.3 vs median attendue) (current=152 -> apurement vraisemblable),year_or_value,7688065.0
+6eacfea01fd6422c8d88e0ea8102b691,07-99-93-55,s03aq03,3,,s03aq03b,,73543000000.0,replace,valeurs_brutes,0.8,73543000000,brut 73543000000,,
+d3b7705ac6ff4018b86ca420697ce55c,56-08-46-64,s05bq01_1b,1,,s05bq01_1ba,8348753,13219185254.0,replace,valeurs_brutes,0.65,13 219 185 254,brut 13219185254 (ecart 10^8.5 vs median attendue),count_or_unknown,42.0
+d3b7705ac6ff4018b86ca420697ce55c,56-08-46-64,s05bq01_1b,3,,s05bq01_1ba,8348753,5575300010.0,replace,valeurs_brutes,0.65,5 575 300 010,brut 5575300010 (ecart 10^8.1 vs median attendue),count_or_unknown,42.0
+d3b7705ac6ff4018b86ca420697ce55c,56-08-46-64,s05bq01_1b,4,,s05bq01_1ba,8348753,15316155191.0,replace,valeurs_brutes,0.65,15 316 155 191,brut 15316155191 (ecart 10^8.6 vs median attendue),count_or_unknown,42.0
+d3b7705ac6ff4018b86ca420697ce55c,56-08-46-64,s05bq01_1b,2,,s05bq01_1ba,8348753,8348753539.0,replace,valeurs_brutes,0.65,8 348 753 539,brut 8348753539 (ecart 10^8.3 vs median attendue),count_or_unknown,42.0
+d3b7705ac6ff4018b86ca420697ce55c,56-08-46-64,s05bq01_1b,99,,s05bq01_1ba,8348753,9263710010.0,replace,valeurs_brutes,0.65,9 263 710 010,brut 9263710010 (ecart 10^8.3 vs median attendue),count_or_unknown,42.0
+d3b7705ac6ff4018b86ca420697ce55c,56-08-46-64,s05bq01_2b,1,,s05bq01_2ba,8348753,6292559827.0,replace,valeurs_brutes,0.65,6 292 559 827,brut 6292559827 (ecart 10^7.9 vs median attendue),count_or_unknown,78.0
+d3b7705ac6ff4018b86ca420697ce55c,56-08-46-64,s05bq01_2b,2,,s05bq01_2ba,8348753,2056193712.0,replace,valeurs_brutes,0.65,""" 2 056 193 712""",brut 2056193712 (ecart 10^7.4 vs median attendue),count_or_unknown,78.0
+d3b7705ac6ff4018b86ca420697ce55c,56-08-46-64,s05bq01_2b,99,,s05bq01_2ba,8348753,8348753539.0,replace,valeurs_brutes,0.65,8 348 753 539,brut 8348753539 (ecart 10^8.0 vs median attendue),count_or_unknown,78.0
+d3b7705ac6ff4018b86ca420697ce55c,56-08-46-64,s05bq01_3b,2,,s05bq01_3ba,8348753,7526685564.0,replace,valeurs_brutes,0.65,7 526 685 564,brut 7526685564 (ecart 10^8.9 vs median attendue),count_or_unknown,10.0
+d3b7705ac6ff4018b86ca420697ce55c,56-08-46-64,s05bq01_3b,99,,s05bq01_3ba,8348753,8348753539.0,replace,valeurs_brutes,0.65,8 348 753 539,brut 8348753539 (ecart 10^8.9 vs median attendue),count_or_unknown,10.0
+d3b7705ac6ff4018b86ca420697ce55c,56-08-46-64,s05bq01_5b_R,5,,s05bq01_5ba,9173908,1550817037.0,replace,valeurs_brutes,0.65,1 550 817 037,brut 1550817037 (ecart 10^6.0 vs median attendue),count_or_unknown,1387.0
+d3b7705ac6ff4018b86ca420697ce55c,56-08-46-64,s05bq01_5b_R,6,,s05bq01_5ba,9173908,5037505859.0,replace,valeurs_brutes,0.65,5 037 505859,brut 5037505859 (ecart 10^6.6 vs median attendue),count_or_unknown,1387.0
+d3b7705ac6ff4018b86ca420697ce55c,56-08-46-64,s05bq01_5b_R,7,,s05bq01_5ba,9173908,3321110010.0,replace,valeurs_brutes,0.65,3 321 110 010,brut 3321110010 (ecart 10^6.4 vs median attendue),count_or_unknown,1387.0
+d3b7705ac6ff4018b86ca420697ce55c,56-08-46-64,s05bq01_5b_R,8,,s05bq01_5ba,9173908,9173908504.0,replace,valeurs_brutes,0.65,9 173 908 504,brut 9173908504 (ecart 10^6.8 vs median attendue),count_or_unknown,1387.0
+d3b7705ac6ff4018b86ca420697ce55c,56-08-46-64,s05bq01_5b_R,14,,s05bq01_5ba,9173908,1012382444.0,replace,valeurs_brutes,0.65,1 012 382 444,brut 1012382444 (ecart 10^5.9 vs median attendue),count_or_unknown,1387.0
+d3b7705ac6ff4018b86ca420697ce55c,56-08-46-64,s05bq01_5b_R,15,,s05bq01_5ba,9173908,19470172692.0,replace,valeurs_brutes,0.65,19470172692,brut 19470172692 (ecart 10^7.1 vs median attendue),count_or_unknown,1387.0
+260914b7f2e243138e761905d051c27c,06-67-58-48,,,,s09q02a,,780153675.0,replace,valeurs_brutes,0.8,780153675,brut 780153675,,
+eb20d8af794348e3a66c3f65dd5050e7,07-03-64-93,s03aq03,99,,s03aq03b,,5227933088.0,replace,valeurs_brutes,0.8,5227933088,brut 5227933088,,
+eb20d8af794348e3a66c3f65dd5050e7,07-03-64-93,s03aq03,4,,s03aq03b,,5227933088.0,replace,valeurs_brutes,0.8,5227933088,brut 5227933088,,
+6eacfea01fd6422c8d88e0ea8102b691,07-99-93-55,,,,s09q02b,,776099521.0,replace,valeurs_brutes,0.8,776099521,brut 776099521,,
+6eacfea01fd6422c8d88e0ea8102b691,07-99-93-55,,,,s09q02a,,775429281.0,replace,valeurs_brutes,0.8,775429281,brut 775429281,,
+bebb60ac62df4593ad71880e0ca90036,21-76-10-63,,,,s09q02a,,338256546.0,replace,valeurs_brutes,0.8,338256546,brut 338256546,,
+bebb60ac62df4593ad71880e0ca90036,21-76-10-63,,,,s09q02b,,338326969.0,replace,valeurs_brutes,0.8,338326969,brut 338326969,,
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s02aq03_9_R,8,,s02aq03_9a,923795492,2460718059.0,replace,valeurs_brutes,0.8,2 460718 059,brut 2460718059,year_or_value,2670240.0
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s02aq03_9_R,8,,s02aq03_9b,1756292605,3622320899.0,replace,valeurs_brutes,0.8,3 622 320 899,brut 3622320899,year_or_value,7688065.0
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s02aq03_9_R,21,,s02aq03_9a,923795492,272260922.0,replace,valeurs_brutes,0.8,"2 722 609,22",brut 272260922,year_or_value,2670240.0
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s02aq03_9_R,21,,s02aq03_9b,1756292605,149825312.0,replace,valeurs_brutes,0.8,"1 498 253,12",brut 149825312,year_or_value,7688065.0
+b88ed29e3d694ceabea7530d602b6e65,21-72-58-76,,,,s09q02a,,338228700.0,replace,valeurs_brutes,0.8,338228700,brut 338228700,,
+b88ed29e3d694ceabea7530d602b6e65,21-72-58-76,,,,s09q02b,,777887994.0,replace,valeurs_brutes,0.8,777887994,brut 777887994,,
+c22d2ce4578847e39e0b311b6dd5fe2b,55-67-05-68,s02bq04d,1,,s02bq04da,,7886405000.0,replace,valeurs_brutes,0.8,7886405000,brut 7886405000,count,0.0
+6eacfea01fd6422c8d88e0ea8102b691,07-99-93-55,s03aq03,99,,s03aq03b,,73543000000.0,replace,valeurs_brutes,0.8,""" 73543000000""",brut 73543000000,,
+d4a03a77e1184add96643e894847563d,60-38-91-81,s03aq03,99,,s03aq03b,108724745,5140122638.0,replace,valeurs_brutes,0.8,5140122638,brut 5140122638,,
+c22d2ce4578847e39e0b311b6dd5fe2b,55-67-05-68,,,,s09q02a,,777137417.0,replace,valeurs_brutes,0.8,777137417,brut 777137417,,
+6075bda1886945339ba50b8781177a24,78-22-90-11,,,,s09q02b,,777867970.0,replace,valeurs_brutes,0.8,777867970,brut 777867970,,
+6075bda1886945339ba50b8781177a24,78-22-90-11,,,,s09q02a,,774014018.0,replace,valeurs_brutes,0.8,774014018,brut 774014018,,
+c746ea250b01487381532b0cdba96594,34-67-28-75,,,,s09q02a,,772395075.0,replace,valeurs_brutes,0.8,772395075,brut 772395075,,
+a48b50bf71a742f7b7e5c712b7b9882d,22-63-77-20,,,,s09q02a,,773339946.0,replace,valeurs_brutes,0.8,773339946,brut 773339946,,
+a48b50bf71a742f7b7e5c712b7b9882d,22-63-77-20,,,,s09q02b,,775154292.0,replace,valeurs_brutes,0.8,775154292,brut 775154292,,
+fb50b522d0bd40918cf6748c1fe76e23,44-94-93-79,,,,s09q02b,,784338388.0,replace,valeurs_brutes,0.8,784338388,brut 784338388,,
+dd722e99ca674075afd5665edfdb3321,40-40-63-48,,,,s09q02b,,338592771.0,replace,valeurs_brutes,0.8,338592771,brut 338592771,,
+be3a8de3f28f4204b4768974ad5186f3,88-44-10-57,,,,s09q02a,,776400358.0,replace,valeurs_brutes,0.8,776400358,brut 776400358,,
+be3a8de3f28f4204b4768974ad5186f3,88-44-10-57,,,,s09q02b,,773014439.0,replace,valeurs_brutes,0.8,773014439,brut 773014439,,

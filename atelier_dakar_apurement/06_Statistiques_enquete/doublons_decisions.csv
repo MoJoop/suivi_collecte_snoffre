@@ -1,0 +1,9 @@
+﻿doublon_valeur,type_doublon,gagnant_key,gagnant_score,gagnant_details,perdants_keys,perdants_scores,action
+IMPAXIS SECURITIES,nom,30-44-04-15,90.83,"{'taux_remplissage': 83.3, 'status_score': 5, 'nb_erreurs': 0, 'nb_comments': 5}",80-64-46-72,45.5,conserver_gagnant_supprimer_perdants
+BAOBAB SA,nom,40-86-60-02,110.0,"{'taux_remplissage': 100.0, 'status_score': 5, 'nb_erreurs': 0, 'nb_comments': 65}",55-28-99-17,88.3,conserver_gagnant_supprimer_perdants
+EVEREST FINANCE,nom,21-72-58-76,89.33,"{'taux_remplissage': 83.3, 'status_score': 5, 'nb_erreurs': 0, 'nb_comments': 2}",91-67-01-93,61.7,conserver_gagnant_supprimer_perdants
+ASKIA ASSURANCES,nom,13-92-30-16,89.33,"{'taux_remplissage': 83.3, 'status_score': 5, 'nb_erreurs': 0, 'nb_comments': 2}",64-86-43-84,73.2,conserver_gagnant_supprimer_perdants
+BGFIBANK,sigle,08-26-38-96,109.0,"{'taux_remplissage': 100.0, 'status_score': 5, 'nb_erreurs': 0, 'nb_comments': 8}",98-70-02-77,72.2,conserver_gagnant_supprimer_perdants
+CBAO,sigle,21-39-49-29,110.0,"{'taux_remplissage': 100.0, 'status_score': 5, 'nb_erreurs': 0, 'nb_comments': 42}",36-02-32-49,91.3,conserver_gagnant_supprimer_perdants
+BAOBAB,sigle,40-86-60-02,110.0,"{'taux_remplissage': 100.0, 'status_score': 5, 'nb_erreurs': 0, 'nb_comments': 65}",55-28-99-17,88.3,conserver_gagnant_supprimer_perdants
+ALIOS,sigle,88-44-10-57,105.0,"{'taux_remplissage': 100.0, 'status_score': 5, 'nb_erreurs': 0, 'nb_comments': 0}",62-71-06-00,88.3,conserver_gagnant_supprimer_perdants

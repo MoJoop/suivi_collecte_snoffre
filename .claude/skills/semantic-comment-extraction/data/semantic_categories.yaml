@@ -1,0 +1,123 @@
+# Taxonomie semantique pour le skill semantic-comment-extraction
+# Ce fichier sert de reference au skill (vocabulaire, exemples positifs/negatifs).
+# Il est versionnable et peut etre enrichi a chaque iteration.
+
+categories:
+  redirect:
+    description: "Redirection vers une autre institution / partenaire"
+    keywords_fr: ["voir avec", "demander a", "se rapprocher", "partenaire",
+                  "tout passe par", "intermediaire", "pour le compte de"]
+    examples_pos:
+      - "Tout passe par la SONAM, nous sommes intermediaires"
+      - "Voir avec la maison-mere a Paris"
+      - "Se rapprocher de la BCEAO pour ces chiffres"
+    examples_neg:
+      - "Voir tableau ci-joint"  # pas une redirection inter-institutionnelle
+    action_template: "route_to:<institution>"
+
+  refusal:
+    description: "Refus explicite de communiquer la donnee"
+    keywords_fr: ["confidentiel", "secret", "non communicable",
+                  "ne souhaite pas", "refuse", "interne uniquement",
+                  "ne peut pas etre divulgue"]
+    examples_pos:
+      - "Information confidentielle"
+      - "Ne souhaite pas communiquer"
+      - "Donnees internes, non communicables"
+    examples_neg:
+      - "Donnee non disponible chez nous"  # not_collected, pas refusal
+    action_template: "mark_missing_a"
+
+  partial_temporal:
+    description: "Donnees disponibles uniquement pour certaines periodes"
+    keywords_fr: ["uniquement", "depuis", "jusqu'a", "manque", "T1", "T2",
+                  "trimestre", "semestre", "annee", "2023", "2024"]
+    examples_pos:
+      - "Uniquement pour 2024, manque 2023"
+      - "Depuis le T2 2024"
+      - "Donnees 2023 partielles : T3-T4 manquants"
+    examples_neg:
+      - "Pas dispo"  # trop vague, plutot not_collected
+    action_template: "flag_partial:<periode>"
+
+  partial_segment:
+    description: "Donnees disponibles pour certains segments seulement"
+    keywords_fr: ["pas de segmentation", "uniquement total", "pas de detail",
+                  "global uniquement", "pas par categorie", "pas par age",
+                  "pas par genre", "pas par region"]
+    examples_pos:
+      - "Pas de segmentation Hommes/Femmes, total uniquement"
+      - "Donnees globales, pas par tranche d'age"
+      - "Pas de repartition par region disponible"
+    action_template: "flag_segment_incomplete"
+
+  delegated:
+    description: "Activite deleguee a un tiers (siege, partenaire)"
+    keywords_fr: ["geree par", "delegue", "centralise", "siege", "maison-mere",
+                  "groupe", "filiale de", "appartient a"]
+    examples_pos:
+      - "Gere par le siege a Paris"
+      - "Centralise au niveau du groupe"
+      - "Notre activite est integralement deleguee a Wari"
+    action_template: "route_to:<tiers>"
+
+  not_collected:
+    description: "L'institution ne tient pas cette donnee"
+    keywords_fr: ["pas de suivi", "ne tient pas", "ne traque pas",
+                  "non disponible chez nous", "pas dans notre systeme",
+                  "non collecte", "ne fait pas l'objet"]
+    examples_pos:
+      - "Notre SI ne traque pas cette information"
+      - "Pas dans notre base de donnees"
+      - "Ne fait pas l'objet de suivi specifique"
+    examples_neg:
+      - "Confidentiel"  # refusal, pas not_collected
+    action_template: "mark_missing_b"
+
+  technical_issue:
+    description: "Probleme technique d'extraction ou systeme indispo"
+    keywords_fr: ["bug", "extraction", "panne", "maintenance", "systeme",
+                  "indisponible", "probleme technique", "erreur"]
+    examples_pos:
+      - "Bug d'extraction, donnees a recuperer ulterieurement"
+      - "Systeme en maintenance, indisponible cette semaine"
+      - "Probleme extraction sur la base archive"
+    action_template: "flag_for_recall"
+
+  business_context:
+    description: "Annotation metier sans valeur numerique mais utile"
+    keywords_fr: []  # pas de keywords specifiques, c'est un fallback
+    examples_pos:
+      - "SGI ne participe pas aux IPO au Senegal"
+      - "Activite arretee depuis 2022"
+      - "Nouveau produit lance en 2025"
+    action_template: "keep_as_note"
+
+  noise:
+    description: "Bruit pur, aucun signal exploitable"
+    keywords_fr: []
+    examples_pos:
+      - "ok"
+      - "rien"
+      - "ca"
+      - "."
+      - "voir"
+    action_template: "ignore"
+
+# Regles de priorite si plusieurs categories matchent un commentaire
+priority_order:
+  - refusal           # tres explicite
+  - redirect          # signal metier fort
+  - delegated         # variante de redirect
+  - partial_temporal  # info structuree
+  - partial_segment   # info structuree
+  - technical_issue   # signal d'action immediate
+  - not_collected     # absence definitive
+  - business_context  # annotation, conserver
+  - noise             # fallback
+
+# Seuils de confidence pour les actions
+confidence_thresholds:
+  auto: 0.85          # action appliquee automatiquement
+  light_review: 0.70  # revue rapide par un humain
+  manual: 0.50        # validation manuelle obligatoire

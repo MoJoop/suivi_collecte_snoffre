@@ -1,0 +1,22 @@
+{
+  "_doc": "Taxonomie des colonnes s01bq01* selon le questionnaire QnrOffreSF. Sépare points physiques, équipements, instruments et correspondants pour éviter les sommes hétérogènes (biais identifié v1).",
+  "localites_dta": {
+    "s01bq01a": {"libelle": "Région couverte (indicateur O/N)", "categorie": "indicateur"},
+    "s01bq01b": {"libelle": "Agences", "categorie": "point_physique", "plafond_raisonnable": 500},
+    "s01bq01c": {"libelle": "Points express / Cash points / Agents", "categorie": "point_physique", "plafond_raisonnable": 20000},
+    "s01bq01d": {"libelle": "Caisses / Guichets", "categorie": "point_physique", "plafond_raisonnable": 500},
+    "s01bq01e": {"libelle": "GAB / DAB", "categorie": "equipement", "plafond_raisonnable": 2000},
+    "s01bq01f": {"libelle": "TPE", "categorie": "equipement", "plafond_raisonnable": 20000},
+    "s01bq01g": {"libelle": "Cartes bancaires actives", "categorie": "instrument", "plafond_raisonnable": 3000000},
+    "s01bq01h": {"libelle": "Comptes porte-monnaie électronique", "categorie": "instrument", "plafond_raisonnable": 5000000},
+    "s01bq01i": {"libelle": "Maisons de la PME", "categorie": "point_physique", "plafond_raisonnable": 500},
+    "s01bq01j": {"libelle": "Mobile accepteurs / agents EME", "categorie": "instrument", "plafond_raisonnable": 500000},
+    "s01bq01k": {"libelle": "Sites internet accepteurs", "categorie": "instrument", "plafond_raisonnable": 1000},
+    "s01bq01l": {"libelle": "Autres points de service", "categorie": "point_physique", "plafond_raisonnable": 10000}
+  },
+  "groupes_metier": {
+    "points_physiques": ["s01bq01b", "s01bq01c", "s01bq01d", "s01bq01i", "s01bq01l"],
+    "equipements": ["s01bq01e", "s01bq01f"],
+    "instruments_digitaux": ["s01bq01g", "s01bq01h", "s01bq01j", "s01bq01k"]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "pays": "SEN2026",
+  "nb_regions_pays": 14,
+  "prefixes_telephone": [33, 70, 75, 76, 77, 78, 79, 88, 30, 36, 99],
+  "seuil_zscore": 3.0,
+  "coef_iqr": 1.5,
+  "effectif_plafond": 10000,
+  "duree_min_minutes": 15,
+  "statuts_a_traiter": [65, 80, 100, 120, 125],
+  "bounding_box_senegal": {
+    "lat_min": 12.3,
+    "lat_max": 16.7,
+    "lon_min": -17.6,
+    "lon_max": -11.3
+  },
+  "tolerance_somme_fcfa": 1,
+  "libelles_type_institution": {
+    "1": "Banque",
+    "2": "IMF",
+    "3": "Poste",
+    "4": "Trésor",
+    "5": "Assurance",
+    "6": "EME",
+    "7": "Intervenants AMF-UEMOA",
+    "8": "Fonds de garantie",
+    "9": "Crédit-bail",
+    "10": "Fonds nationaux",
+    "11": "Caisses de retraite",
+    "12": "Capital-risque/investissement"
+  },
+  "libelles_statut": {
+    "0": "Restored",
+    "20": "Created",
+    "40": "SupervisorAssigned",
+    "60": "InterviewerAssigned",
+    "65": "Completed (non-standard)",
+    "80": "Completed",
+    "95": "ApprovedByHQ",
+    "100": "RejectedBySupervisor",
+    "120": "ApprovedBySupervisor",
+    "125": "RejectedByHQ",
+    "130": "Deleted",
+    "135": "Archived"
+  }
+}

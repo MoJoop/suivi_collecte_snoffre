@@ -1,0 +1,557 @@
+interview__id,interview__key,roster,id1,id2,variable,current_value,new_value,action,category,confidence,source_comment,reason,var_type_expected,expected_median
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05cq02_4,6,,s05cq02_4c,0,,missing_a,non_disponible,0.85,Données non disponoble,comment NA: 'donnees non',,
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05cq02_4,1,,s05cq02_4a,7,,missing_a,non_disponible,0.85,Pas disponible,comment NA: 'pas disponible',,
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05cq02_4,1,,s05cq02_4b,9.0,,missing_a,non_disponible,0.85,pas disponible,comment NA: 'pas disponible',,
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05cq02_5,3,,s05cq02_5c,0,,missing_a,non_disponible,0.85,Pas disponible,comment NA: 'pas disponible',,
+eb9d19444311487c809c5276dba0a382,08-84-79-60,,,,s01aq26e,,,missing_a,non_disponible,0.85,Il n’existe pas de non montant non nationaux pour la banque BIS,comment NA: 'n'existe pas',,
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,typesProdDepots,5,,s02aq01_2a,3,,missing_b,non_applicable,0.85,il n’y a pas de duree,comment NA: 'il n'y a pas de',pct,3.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,typesProdDepots,5,,s02aq01_2a,4,,missing_b,non_applicable,0.85,Il n’a pas de durée spécifique,comment NA: 'il n'a pas de',pct,3.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s07bq02c,3,,s07bq02cb,0,,missing_a,non_disponible,0.85,Donnees non disponible,comment NA: 'donnees non',,
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s07bq02c,3,,s07bq02cc,0,,missing_a,non_disponible,0.85,Données non disponible,comment NA: 'donnees non',,
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s07bq02c,4,,s07bq02cb,0,,missing_a,non_disponible,0.85,Données non disponible,comment NA: 'donnees non',,
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s07bq02c,99,,s07bq02cb,0,,missing_a,non_disponible,0.85,"""Données non disponible """,comment NA: 'donnees non',,
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s07bq02c,99,,s07bq02cc,0,,missing_a,non_disponible,0.85,Données non disponible,comment NA: 'donnees non',,
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,2,,s05bq01_4ba,0,0.6,replace,taux_pct,0.9,"0,6%",taux % explicit (0.6%) (current=0 aberrante),count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,2,,s05bq01_4bb,0.0,7.7,replace,taux_pct,0.9,"7,7%",taux % explicit (7.7%) (current=0 aberrante),count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,3,,s05bq01_4ba,0,0.5,replace,taux_pct,0.9,"0,5%",taux % explicit (0.5%) (current=0 aberrante),count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,1,,s05bq01_4bb,0.0,26.4336,replace,taux_pct,0.9,"26,4336%",taux % explicit (26.4336%) (current=0 aberrante),count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,2,,s05bq01_4bb,0.0,3.9,replace,taux_pct,0.9,"3,9%",taux % explicit (3.9%) (current=0 aberrante),count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,3,,s05bq01_4bb,0.0,7.7,replace,taux_pct,0.9,"7,7%",taux % explicit (7.7%) (current=0 aberrante),count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,4,,s05bq01_4ba,0,0.6,replace,taux_pct,0.9,"0,6%",taux % explicit (0.6%) (current=0 aberrante),count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,6,,s05bq01_4ba,0,0.6,replace,taux_pct,0.9,"0,6%",taux % explicit (0.6%) (current=0 aberrante),count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,6,,s05bq01_4bb,0.0,2.7,replace,taux_pct,0.9,"2,7%",taux % explicit (2.7%) (current=0 aberrante),count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,7,,s05bq01_4ba,0,0.7,replace,taux_pct,0.9,"0,7%",taux % explicit (0.7%) (current=0 aberrante),count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,7,,s05bq01_4bb,0.0,2.4,replace,taux_pct,0.9,"2,4%",taux % explicit (2.4%) (current=0 aberrante),count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,9,,s05bq01_4ba,0,0.4,replace,taux_pct,0.9,"0,4%",taux % explicit (0.4%) (current=0 aberrante),count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,9,,s05bq01_4bb,0.0,1.9,replace,taux_pct,0.9,"1,9%",taux % explicit (1.9%) (current=0 aberrante),count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,1,,s05bq01_5ba,1,3.6,replace,taux_pct,0.85,"3,6%",taux % explicit (3.6%),count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,1,,s05bq01_5bb,0.023,1.0,replace,taux_pct,0.85,1%,taux % explicit (1.0%),count_or_unknown,11.5
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,2,,s05bq01_5ba,1,0.3,replace,taux_pct,0.85,"0,3%",taux % explicit (0.3%),count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,4,,s05bq01_5ba,1,2.4,replace,taux_pct,0.85,"2,4%",taux % explicit (2.4%),count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,6,,s05bq01_5ba,1,6.6,replace,taux_pct,0.85,"6,6%",taux % explicit (6.6%),count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,7,,s05bq01_5ba,1,11.9,replace,taux_pct,0.85,"11,9%",taux % explicit (11.9%),count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,7,,s05bq01_5bb,0.023,24.0,replace,taux_pct,0.85,24%,taux % explicit (24.0%),count_or_unknown,11.5
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,8,,s05bq01_5ba,1,9.5,replace,taux_pct,0.85,"9,5%",taux % explicit (9.5%),count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,8,,s05bq01_5bb,0.023,6.0,replace,taux_pct,0.85,6%,taux % explicit (6.0%),count_or_unknown,11.5
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,9,,s05bq01_5ba,1,0.5,replace,taux_pct,0.85,"0,5%",taux % explicit (0.5%),count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,11,,s05bq01_5ba,1,6.0,replace,taux_pct,0.85,2’6%,taux % explicit (6.0%),count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,11,,s05bq01_5bb,0.023,3.0,replace,taux_pct,0.85,3%,taux % explicit (3.0%),count_or_unknown,11.5
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,11,,s05bq01_5ba,1,2.6,replace,taux_pct,0.85,"2,6%",taux % explicit (2.6%),count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,12,,s05bq01_5ba,1,7.0,replace,taux_pct,0.85,7%,taux % explicit (7.0%),count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,12,,s05bq01_5bb,0.023,31.0,replace,taux_pct,0.85,31%,taux % explicit (31.0%),count_or_unknown,11.5
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,13,,s05bq01_5ba,1,0.5,replace,taux_pct,0.85,"0,5%",taux % explicit (0.5%),count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,13,,s05bq01_5bb,0.023,3.0,replace,taux_pct,0.85,3%,taux % explicit (3.0%),count_or_unknown,11.5
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,14,,s05bq01_5ba,1,0.6,replace,taux_pct,0.85,"0,6%",taux % explicit (0.6%),count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,14,,s05bq01_5bb,0.023,4.0,replace,taux_pct,0.85,4%,taux % explicit (4.0%),count_or_unknown,11.5
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,15,,s05bq01_5ba,1,29.7,replace,taux_pct,0.85,"29,7%",taux % explicit (29.7%),count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,15,,s05bq01_5bb,0.023,67.0,replace,taux_pct,0.85,67%,taux % explicit (67.0%),count_or_unknown,11.5
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,17,,s05bq01_5ba,1,0.3,replace,taux_pct,0.85,"0,3%",taux % explicit (0.3%),count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,17,,s05bq01_5bb,0.023,14.0,replace,taux_pct,0.85,14%,taux % explicit (14.0%),count_or_unknown,11.5
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,19,,s05bq01_5ba,1,2.3,replace,taux_pct,0.85,"2,3%",taux % explicit (2.3%),count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,19,,s05bq01_5bb,0.023,11.0,replace,taux_pct,0.85,11%,taux % explicit (11.0%),count_or_unknown,11.5
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,20,,s05bq01_5ba,1,0.0,replace,taux_pct,0.85,0%,taux % explicit (0.0%),count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,20,,s05bq01_5bb,0.023,0.0,replace,taux_pct,0.85,0%,taux % explicit (0.0%),count_or_unknown,11.5
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,21,,s05bq01_5ba,1,0.0,replace,taux_pct,0.85,0%,taux % explicit (0.0%),count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,21,,s05bq01_5bb,0.023,0.0,replace,taux_pct,0.85,0%,taux % explicit (0.0%),count_or_unknown,11.5
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_4b,1,,s05bq01_4bb,0.0,26.4336,replace,taux_pct,0.9,"26,4336%",taux % explicit (26.4336%) (current=0 aberrante),count_or_unknown,0.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_4b,2,,s05bq01_4ba,1,0.6,replace,taux_pct,0.85,"0,6%",taux % explicit (0.6%),count_or_unknown,0.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_4b,3,,s05bq01_4ba,1,0.5,replace,taux_pct,0.85,"0,5%",taux % explicit (0.5%),count_or_unknown,0.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_4b,3,,s05bq01_4bb,0.0,7.7,replace,taux_pct,0.9,"7,7%",taux % explicit (7.7%) (current=0 aberrante),count_or_unknown,0.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_4b,4,,s05bq01_4ba,1,0.6,replace,taux_pct,0.85,"0,6%",taux % explicit (0.6%),count_or_unknown,0.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_4b,6,,s05bq01_4bb,0.0,2.7,replace,taux_pct,0.9,"2,7%",taux % explicit (2.7%) (current=0 aberrante),count_or_unknown,0.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_4b,7,,s05bq01_4ba,1,0.7,replace,taux_pct,0.85,"0,7%",taux % explicit (0.7%),count_or_unknown,0.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_4b,7,,s05bq01_4bb,0.0,2.4,replace,taux_pct,0.9,"2,4%",taux % explicit (2.4%) (current=0 aberrante),count_or_unknown,0.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_4b,9,,s05bq01_4bb,0.0,1.9,replace,taux_pct,0.9,"1,9%",taux % explicit (1.9%) (current=0 aberrante),count_or_unknown,0.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_4b,99,,s05bq01_4ba,1,96.4,replace,taux_pct,0.85,"96,4%",taux % explicit (96.4%),count_or_unknown,0.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_4b,99,,s05bq01_4bb,0.0,50.13,replace,taux_pct,0.9,"50,13%",taux % explicit (50.13%) (current=0 aberrante),count_or_unknown,0.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_5b_R,1,,s05bq01_5ba,0,3.6,replace,taux_pct,0.9,"3,6%",taux % explicit (3.6%) (current=0 aberrante),count_or_unknown,1387.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_5b_R,2,,s05bq01_5ba,0,0.3,replace,taux_pct,0.9,"0,3%",taux % explicit (0.3%) (current=0 aberrante),count_or_unknown,1387.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_5b_R,4,,s05bq01_5ba,0,2.4,replace,taux_pct,0.9,"2,4%",taux % explicit (2.4%) (current=0 aberrante),count_or_unknown,1387.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_5b_R,6,,s05bq01_5ba,0,6.6,replace,taux_pct,0.9,"6,6%",taux % explicit (6.6%) (current=0 aberrante),count_or_unknown,1387.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_5b_R,8,,s05bq01_5ba,0,9.5,replace,taux_pct,0.9,"9,5%",taux % explicit (9.5%) (current=0 aberrante),count_or_unknown,1387.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_5b_R,9,,s05bq01_5ba,0,0.5,replace,taux_pct,0.9,"0,5%",taux % explicit (0.5%) (current=0 aberrante),count_or_unknown,1387.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_5b_R,11,,s05bq01_5ba,0,2.6,replace,taux_pct,0.9,"2,6%",taux % explicit (2.6%) (current=0 aberrante),count_or_unknown,1387.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_5b_R,13,,s05bq01_5ba,0,0.5,replace,taux_pct,0.9,"0,5%",taux % explicit (0.5%) (current=0 aberrante),count_or_unknown,1387.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_5b_R,14,,s05bq01_5ba,0,0.6,replace,taux_pct,0.9,"0,6%",taux % explicit (0.6%) (current=0 aberrante),count_or_unknown,1387.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_5b_R,15,,s05bq01_5ba,0,29.7,replace,taux_pct,0.9,"29,7%",taux % explicit (29.7%) (current=0 aberrante),count_or_unknown,1387.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_5b_R,17,,s05bq01_5ba,0,0.3,replace,taux_pct,0.9,"0,3%",taux % explicit (0.3%) (current=0 aberrante),count_or_unknown,1387.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_5b_R,19,,s05bq01_5ba,0,2.3,replace,taux_pct,0.9,"2,3%",taux % explicit (2.3%) (current=0 aberrante),count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_2b,2,,s05bq01_2bb,26.0,0.22,replace,taux_pct,0.85,"0,22%",taux % explicit (0.22%),count_or_unknown,26.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,3,,s05bq01_4bb,0.0,0.04,replace,taux_pct,0.9,"0,04%",taux % explicit (0.04%) (current=0 aberrante),count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,4,,s05bq01_4ba,0,1.0,replace,taux_pct,0.9,1%,taux % explicit (1.0%) (current=0 aberrante),count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,4,,s05bq01_4bb,0.0,0.03,replace,taux_pct,0.9,"0,03%",taux % explicit (0.03%) (current=0 aberrante),count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,6,,s05bq01_4ba,0,1.0,replace,taux_pct,0.9,1%,taux % explicit (1.0%) (current=0 aberrante),count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,6,,s05bq01_4bb,0.0,0.02,replace,taux_pct,0.9,"0,02%",taux % explicit (0.02%) (current=0 aberrante),count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,7,,s05bq01_4ba,0,5.0,replace,taux_pct,0.9,5%,taux % explicit (5.0%) (current=0 aberrante),count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,7,,s05bq01_4bb,0.0,0.09,replace,taux_pct,0.9,"0,09%",taux % explicit (0.09%) (current=0 aberrante),count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,9,,s05bq01_4bb,0.0,0.01,replace,taux_pct,0.9,"0,01%",taux % explicit (0.01%) (current=0 aberrante),count_or_unknown,0.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,1,,s05bq01_5ba,1,4.0,replace,taux_pct,0.85,4%,taux % explicit (4.0%),count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,2,,s05bq01_5ba,1,0.26,replace,taux_pct,0.85,"0,26%",taux % explicit (0.26%),count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,4,,s05bq01_5ba,1,2.0,replace,taux_pct,0.85,2%,taux % explicit (2.0%),count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,4,,s05bq01_5bb,0.023,0.0,replace,taux_pct,0.85,0%,taux % explicit (0.0%),count_or_unknown,11.5
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,6,,s05bq01_5ba,1,6.0,replace,taux_pct,0.85,6%,taux % explicit (6.0%),count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,7,,s05bq01_5ba,1,9.0,replace,taux_pct,0.85,9%,taux % explicit (9.0%),count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,7,,s05bq01_5bb,0.023,3.0,replace,taux_pct,0.85,3%,taux % explicit (3.0%),count_or_unknown,11.5
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,8,,s05bq01_5bb,0.023,6.56,replace,taux_pct,0.85,"6,56%",taux % explicit (6.56%),count_or_unknown,11.5
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,9,,s05bq01_5bb,0.023,0.0,replace,taux_pct,0.85,0%,taux % explicit (0.0%),count_or_unknown,11.5
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,11,,s05bq01_5ba,1,3.0,replace,taux_pct,0.85,3%,taux % explicit (3.0%),count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,12,,s05bq01_5ba,1,5.0,replace,taux_pct,0.85,5%,taux % explicit (5.0%),count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,14,,s05bq01_5ba,1,1.0,replace,taux_pct,0.85,1%,taux % explicit (1.0%),count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,15,,s05bq01_5ba,1,10.0,replace,taux_pct,0.85,10%,taux % explicit (10.0%),count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,17,,s05bq01_5ba,1,0.23,replace,taux_pct,0.85,"0,23%",taux % explicit (0.23%),count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,20,,s05bq01_5ba,1,0.02,replace,taux_pct,0.85,"0,02%",taux % explicit (0.02%),count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,21,,s05bq01_5ba,1,0.01,replace,taux_pct,0.85,"0,01%",taux % explicit (0.01%),count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,10,,s05bq01_5ba,1,1.0,replace,taux_pct,0.85,1%,taux % explicit (1.0%),count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,16,,s05bq01_5ba,1,1.0,replace,taux_pct,0.85,1%,taux % explicit (1.0%),count_or_unknown,1387.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_2b,1,,s05bq01_2bb,26.0,26.0,replace,taux_pct,0.85,26%,taux % explicit (26.0%),count_or_unknown,26.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,2,,s05bq01_4ba,0,1.0,replace,taux_pct,0.9,1%,taux % explicit (1.0%) (current=0 aberrante),count_or_unknown,0.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_4b,6,,s05bq01_4bc,1,5.31,replace,taux_pct,0.85,"5,31%",taux % explicit (5.31%),count_or_unknown,0.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_4b,7,,s05bq01_4bc,1,5.54,replace,taux_pct,0.85,"5,54%",taux % explicit (5.54%),count_or_unknown,0.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_4b,99,,s05bq01_4ba,1,73.9,replace,taux_pct,0.85,"73,9%",taux % explicit (73.9%),count_or_unknown,0.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s02aq03_9_R,1,,s02aq03_9a,15,26836000000.0,replace,milliards_approx,0.85,"26,836 millard",26.836 x 1e+09 (ecart 10^4.0 vs median attendue) (current=15 -> apurement vraisemblable),year_or_value,2670240.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s02aq03_9_R,1,,s02aq03_9b,17,25954000000.0,replace,milliards_approx,1.0,"25,954 millard",25.954 x 1e+09 (current=17 -> apurement vraisemblable),year_or_value,7688065.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s02aq03_9_R,1,,s02aq03_9b,67,25954000000.0,replace,milliards,1.0,"25,954milliards",25.954 x 1e+09 (current=67 -> apurement vraisemblable),year_or_value,7688065.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s02aq03_9_R,3,,s02aq03_9a,138,73804000000.0,replace,milliards,0.85,"73,804milliards",73.804 x 1e+09 (ecart 10^4.4 vs median attendue) (current=138 -> apurement vraisemblable),year_or_value,2670240.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s02aq03_9_R,3,,s02aq03_9a,15,73804000000.0,replace,milliards_approx,0.85,"73,804 millard",73.804 x 1e+09 (ecart 10^4.4 vs median attendue) (current=15 -> apurement vraisemblable),year_or_value,2670240.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s02aq03_9_R,3,,s02aq03_9b,67,57260000000.0,replace,milliards,1.0,"57,26milliards",57.26 x 1e+09 (current=67 -> apurement vraisemblable),year_or_value,7688065.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s02aq03_9_R,3,,s02aq03_9b,17,57260000000.0,replace,milliards_approx,1.0,"57,26 millard",57.26 x 1e+09 (current=17 -> apurement vraisemblable),year_or_value,7688065.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s02aq03_9_R,4,,s02aq03_9a,138,16503000000.0,replace,milliards,1.0,"16,503milliards",16.503 x 1e+09 (current=138 -> apurement vraisemblable),year_or_value,2670240.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s02aq03_9_R,4,,s02aq03_9a,15,16503000000.0,replace,milliards_approx,1.0,"16,503 millard",16.503 x 1e+09 (current=15 -> apurement vraisemblable),year_or_value,2670240.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s02aq03_9_R,4,,s02aq03_9b,67,17149999999.999998,replace,milliards,1.0,"17,15milliards",17.15 x 1e+09 (current=67 -> apurement vraisemblable),year_or_value,7688065.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s02aq03_9_R,4,,s02aq03_9b,17,17149999999.999998,replace,milliards_approx,1.0,"17,15 millard",17.15 x 1e+09 (current=17 -> apurement vraisemblable),year_or_value,7688065.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s02aq03_9_R,6,,s02aq03_9a,138,57868000000.0,replace,milliards,0.85,"57,868milliards",57.868 x 1e+09 (ecart 10^4.3 vs median attendue) (current=138 -> apurement vraisemblable),year_or_value,2670240.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s02aq03_9_R,6,,s02aq03_9a,15,57868000000.0,replace,milliards_approx,0.85,"57,868 millard",57.868 x 1e+09 (ecart 10^4.3 vs median attendue) (current=15 -> apurement vraisemblable),year_or_value,2670240.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s02aq03_9_R,6,,s02aq03_9b,67,56699000000.0,replace,milliards,1.0,"56,699milliards",56.699 x 1e+09 (current=67 -> apurement vraisemblable),year_or_value,7688065.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s02aq03_9_R,6,,s02aq03_9b,17,56699000000.0,replace,milliards_approx,1.0,"56,699 millard",56.699 x 1e+09 (current=17 -> apurement vraisemblable),year_or_value,7688065.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s02aq03_9_R,7,,s02aq03_9a,138,77304000000.0,replace,milliards,0.85,"77,304milliards",77.304 x 1e+09 (ecart 10^4.5 vs median attendue) (current=138 -> apurement vraisemblable),year_or_value,2670240.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s02aq03_9_R,7,,s02aq03_9b,67,86492000000.0,replace,milliards,0.85,"86,492milliards",86.492 x 1e+09 (ecart 10^4.1 vs median attendue) (current=67 -> apurement vraisemblable),year_or_value,7688065.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s02aq03_9_R,7,,s02aq03_9b,17,86492000000.0,replace,milliards_approx,0.85,"86,492 millard",86.492 x 1e+09 (ecart 10^4.1 vs median attendue) (current=17 -> apurement vraisemblable),year_or_value,7688065.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s02aq03_9_R,8,,s02aq03_9a,138,138198000000.0,replace,milliards,0.85,"138,198milliards",138.198 x 1e+09 (ecart 10^4.7 vs median attendue) (current=138 -> apurement vraisemblable),year_or_value,2670240.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s02aq03_9_R,8,,s02aq03_9b,67,67525000000.00001,replace,milliards,1.0,"67,525milliards",67.525 x 1e+09 (current=67 -> apurement vraisemblable),year_or_value,7688065.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s02aq03_9_R,8,,s02aq03_9a,15,138198000000.0,replace,milliards_approx,0.85,"138,198 millard",138.198 x 1e+09 (ecart 10^4.7 vs median attendue) (current=15 -> apurement vraisemblable),year_or_value,2670240.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s02aq03_9_R,8,,s02aq03_9b,17,67525000000.00001,replace,milliards_approx,1.0,"67,525 millard",67.525 x 1e+09 (current=17 -> apurement vraisemblable),year_or_value,7688065.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s02aq03_9_R,9,,s02aq03_9a,15,2769000000.0,replace,milliards_approx,1.0,"2,769 millard",2.769 x 1e+09 (current=15 -> apurement vraisemblable),year_or_value,2670240.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s02aq03_9_R,9,,s02aq03_9b,67,3649000000.0,replace,milliards_approx,1.0,"3,649millards",3.649 x 1e+09 (current=67 -> apurement vraisemblable),year_or_value,7688065.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s02aq03_9_R,9,,s02aq03_9b,17,3649000000.0,replace,milliards_approx,1.0,"3,649 millard",3.649 x 1e+09 (current=17 -> apurement vraisemblable),year_or_value,7688065.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s02aq03_9_R,10,,s02aq03_9a,138,5712000000.0,replace,milliards,1.0,"5,712milliards",5.712 x 1e+09 (current=138 -> apurement vraisemblable),year_or_value,2670240.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s02aq03_9_R,10,,s02aq03_9a,15,5712000000.0,replace,milliards_approx,1.0,"5,712 millard",5.712 x 1e+09 (current=15 -> apurement vraisemblable),year_or_value,2670240.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s02aq03_9_R,10,,s02aq03_9b,67,4819000000.0,replace,milliards,1.0,"4,819milliards",4.819 x 1e+09 (current=67 -> apurement vraisemblable),year_or_value,7688065.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s02aq03_9_R,10,,s02aq03_9b,17,4819000000.0,replace,milliards_approx,1.0,"4,819 millard",4.819 x 1e+09 (current=17 -> apurement vraisemblable),year_or_value,7688065.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s02aq03_9_R,11,,s02aq03_9a,138,14555000000.0,replace,milliards,1.0,"14,555milliards",14.555 x 1e+09 (current=138 -> apurement vraisemblable),year_or_value,2670240.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s02aq03_9_R,11,,s02aq03_9a,15,14555000000.0,replace,milliards_approx,1.0,"14,555 millard",14.555 x 1e+09 (current=15 -> apurement vraisemblable),year_or_value,2670240.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s02aq03_9_R,11,,s02aq03_9b,67,18258000000.0,replace,milliards,1.0,"18,258milliards",18.258 x 1e+09 (current=67 -> apurement vraisemblable),year_or_value,7688065.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s02aq03_9_R,11,,s02aq03_9b,17,18258000000.0,replace,milliards_approx,1.0,"18,258 millards",18.258 x 1e+09 (current=17 -> apurement vraisemblable),year_or_value,7688065.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s02aq03_9_R,12,,s02aq03_9a,138,32006999999.999996,replace,milliards,0.85,"32,007milliards",32.007 x 1e+09 (ecart 10^4.1 vs median attendue) (current=138 -> apurement vraisemblable),year_or_value,2670240.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s02aq03_9_R,12,,s02aq03_9a,15,32006999999.999996,replace,milliards_approx,0.85,"32,007 millard",32.007 x 1e+09 (ecart 10^4.1 vs median attendue) (current=15 -> apurement vraisemblable),year_or_value,2670240.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s02aq03_9_R,12,,s02aq03_9b,67,42650000000.0,replace,milliards,1.0,"42,65milliards",42.65 x 1e+09 (current=67 -> apurement vraisemblable),year_or_value,7688065.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s02aq03_9_R,12,,s02aq03_9b,17,42650000000.0,replace,milliards_approx,1.0,"42,65 millard",42.65 x 1e+09 (current=17 -> apurement vraisemblable),year_or_value,7688065.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s02aq03_9_R,13,,s02aq03_9a,138,4239000000.0,replace,milliards,1.0,"4,239milliards",4.239 x 1e+09 (current=138 -> apurement vraisemblable),year_or_value,2670240.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s02aq03_9_R,13,,s02aq03_9a,15,4239000000.0,replace,milliards_approx,1.0,"4,239 millard",4.239 x 1e+09 (current=15 -> apurement vraisemblable),year_or_value,2670240.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s02aq03_9_R,13,,s02aq03_9b,67,3663000000.0,replace,milliards,1.0,"3,663milliards",3.663 x 1e+09 (current=67 -> apurement vraisemblable),year_or_value,7688065.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s02aq03_9_R,13,,s02aq03_9b,17,3663000000.0,replace,milliards_approx,1.0,"3,663 millard",3.663 x 1e+09 (current=17 -> apurement vraisemblable),year_or_value,7688065.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s02aq03_9_R,14,,s02aq03_9a,15,2640000000.0,replace,milliards_approx,1.0,"2,64 millard",2.64 x 1e+09 (current=15 -> apurement vraisemblable),year_or_value,2670240.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s02aq03_9_R,14,,s02aq03_9b,17,2575000000.0,replace,milliards_approx,1.0,"2,575 millard",2.575 x 1e+09 (current=17 -> apurement vraisemblable),year_or_value,7688065.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s02aq03_9_R,14,,s02aq03_9b,67,2575000000.0,replace,milliards_approx,1.0,"2,575millards",2.575 x 1e+09 (current=67 -> apurement vraisemblable),year_or_value,7688065.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s02aq03_9_R,15,,s02aq03_9a,15,153565000000.0,replace,milliards_approx,0.85,"153,565 millard",153.565 x 1e+09 (ecart 10^4.8 vs median attendue) (current=15 -> apurement vraisemblable),year_or_value,2670240.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s02aq03_9_R,15,,s02aq03_9a,138,153565000000.0,replace,milliards,0.85,"153,565milliards",153.565 x 1e+09 (ecart 10^4.8 vs median attendue) (current=138 -> apurement vraisemblable),year_or_value,2670240.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s02aq03_9_R,15,,s02aq03_9b,67,211252000000.0,replace,milliards,0.85,"211,252milliards",211.252 x 1e+09 (ecart 10^4.4 vs median attendue) (current=67 -> apurement vraisemblable),year_or_value,7688065.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s02aq03_9_R,15,,s02aq03_9b,17,211252000000.0,replace,milliards_approx,0.85,"211,252 millard",211.252 x 1e+09 (ecart 10^4.4 vs median attendue) (current=17 -> apurement vraisemblable),year_or_value,7688065.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s02aq03_9_R,17,,s02aq03_9a,138,3076000000.0,replace,milliards,1.0,"3,076milliards",3.076 x 1e+09 (current=138 -> apurement vraisemblable),year_or_value,2670240.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s02aq03_9_R,17,,s02aq03_9a,15,3076000000.0,replace,milliards_approx,1.0,"3,076 millard",3.076 x 1e+09 (current=15 -> apurement vraisemblable),year_or_value,2670240.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s02aq03_9_R,17,,s02aq03_9b,17,1890000000.0,replace,milliards_approx,1.0,"1,890 millard",1.89 x 1e+09 (current=17 -> apurement vraisemblable),year_or_value,7688065.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s02aq03_9_R,19,,s02aq03_9a,15,15205000000.0,replace,milliards_approx,1.0,"15,205 millard",15.205 x 1e+09 (current=15 -> apurement vraisemblable),year_or_value,2670240.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s02aq03_9_R,21,,s02aq03_9a,138,15205000000.0,replace,milliards,1.0,"15,205milliards",15.205 x 1e+09 (current=138 -> apurement vraisemblable),year_or_value,2670240.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s02aq03_9_R,21,,s02aq03_9b,67,17296000000.0,replace,milliards,1.0,"17,296milliards",17.296 x 1e+09 (current=67 -> apurement vraisemblable),year_or_value,7688065.0
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s02aq03_9_R,19,,s02aq03_9b,17,17296000000.0,replace,milliards_approx,1.0,"17,296 millard",17.296 x 1e+09 (current=17 -> apurement vraisemblable),year_or_value,7688065.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s02aq03_9_R,17,,s02aq03_9b,67,1890000000.0,replace,milliards,1.0,"1,890milliards",1.89 x 1e+09 (current=67 -> apurement vraisemblable),year_or_value,7688065.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s02aq03_9_R,19,,s02aq03_9a,138,15205000000.0,replace,milliards,1.0,"15,205milliards",15.205 x 1e+09 (current=138 -> apurement vraisemblable),year_or_value,2670240.0
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s02aq03_9_R,19,,s02aq03_9b,67,17596000000.0,replace,milliards,1.0,"17,596milliards",17.596 x 1e+09 (current=67 -> apurement vraisemblable),year_or_value,7688065.0
+a33a0dbbe2d64ed1890bec7f24ce13e6,45-70-58-93,typesProdDepots,1,,s02aq01_2a,1,,missing_b,non_applicable,0.85,Pour les depots à vue il n’y a pas de durée,comment NA: 'il n'y a pas de',pct,3.0
+0aaafa7cbab74b2c833ad7c09e3ba13d,75-76-57-91,s04cq01,1,,s04cq01b,,0.8,replace,taux_pct,0.85,"0,8%",taux % explicit (0.8%),,
+0aaafa7cbab74b2c833ad7c09e3ba13d,75-76-57-91,s04cq01,3,,s04cq01b,,0.8,replace,taux_pct,0.85,"0,8%",taux % explicit (0.8%),,
+0aaafa7cbab74b2c833ad7c09e3ba13d,75-76-57-91,s04cq01,3,,s04cq01b,,1.5,replace,taux_pct,0.85,"c’est 1,5%",taux % explicit (1.5%),,
+d687f27ac2624d5f8304f07a241f63f2,05-92-64-57,typesProdDepots,3,,s02aq01_2b,3.0,0.0,replace,taux_pct,0.9,si c’est un  DAT sa peu varier mais si un depot de garantie classiquec’est 0%,taux % explicit (0.0%),pct,3.5
+d687f27ac2624d5f8304f07a241f63f2,05-92-64-57,,,,s02aq03_01f,,10.0,replace,taux_pct,0.85,10%a 13%,taux % explicit (10.0%),,
+9f31848845aa421da1a189d140f63fba,06-60-99-04,s08bq07,2,,s08bq07a,2,2.0,replace,taux_pct,0.85,2%,taux % explicit (2.0%),,
+9f31848845aa421da1a189d140f63fba,06-60-99-04,s08bq07,2,,s08bq07b,2,2.0,replace,taux_pct,0.85,2%,taux % explicit (2.0%),,
+9f31848845aa421da1a189d140f63fba,06-60-99-04,s08bq07,2,,s08bq07d,2,2.0,replace,taux_pct,0.85,2%,taux % explicit (2.0%),,
+47bd7c9257dd46c19a98d4756b34e559,93-34-88-78,typesProdDepots,1,,s02aq01_2a,1,,missing_b,non_applicable,0.85,"""il n’y a pas de durée """,comment NA: 'il n'y a pas de',pct,3.0
+c22d2ce4578847e39e0b311b6dd5fe2b,55-67-05-68,typesProdDepots,1,,s02aq01_2a,2,,missing_b,non_applicable,0.85,Il n’y a pas de limite,comment NA: 'il n'y a pas de',pct,3.0
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s02aq03_01,2,,s02aq03_01a,2.5,15.0,replace,taux_pct,0.9,15% degressof,taux % explicit (15.0%),pct,8.75
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s02aq03_01,7,,s02aq03_01a,2.5,15.0,replace,taux_pct,0.9,15% degressif,taux % explicit (15.0%),pct,8.75
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s02aq03_01,5,,s02aq03_01a,2.5,15.0,replace,taux_pct,0.9,15 % degressif,taux % explicit (15.0%),pct,8.75
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_1a,4,,s05bq01_1aa,67,46.48,replace,taux_pct,0.85,"46,48%",taux % explicit (46.48%),count_or_unknown,7.0
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_1a,4,,s05bq01_1ac,57,38.91,replace,taux_pct,0.85,"38,91%",taux % explicit (38.91%),pct_or_count_small,5.0
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_1a,1,,s05bq01_1aa,67,3.57,replace,taux_pct,0.85,"3,57%",taux % explicit (3.57%),count_or_unknown,7.0
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_1a,1,,s05bq01_1ac,57,2.82,replace,taux_pct,0.85,"2,82%",taux % explicit (2.82%),pct_or_count_small,5.0
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_1a,2,,s05bq01_1ac,57,15.29,replace,taux_pct,0.85,"15,29%",taux % explicit (15.29%),pct_or_count_small,5.0
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_1a,99,,s05bq01_1aa,67,67.35,replace,taux_pct,0.85,"67,35 %",taux % explicit (67.35%),count_or_unknown,7.0
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_2a,1,,s05bq01_2aa,34,28.23,replace,taux_pct,0.85,"28,23%",taux % explicit (28.23%),count_or_unknown,11.5
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_2a,1,,s05bq01_2ac,28,25.31,replace,taux_pct,0.85,"25,31%",taux % explicit (25.31%),pct_or_count_small,6.5
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_2a,2,,s05bq01_2aa,34,5.8,replace,taux_pct,0.85,"5,8%",taux % explicit (5.8%),count_or_unknown,11.5
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_2a,2,,s05bq01_2ac,28,3.55,replace,taux_pct,0.85,"3,55%",taux % explicit (3.55%),pct_or_count_small,6.5
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_2a,99,,s05bq01_2aa,34,34.03,replace,taux_pct,0.85,"34,03%",taux % explicit (34.03%),count_or_unknown,11.5
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_3a,2,,s05bq01_3aa,0,14.9,replace,taux_pct,0.9,"14,90%",taux % explicit (14.9%) (current=0 aberrante),pct_or_count_small,9.0
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_3a,2,,s05bq01_3ab,0.0,14.3,replace,taux_pct,0.9,"14,30%",taux % explicit (14.3%) (current=0 aberrante),pct_or_count_small,8.0
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_4a,3,,s05bq01_4aa,40,14.59,replace,taux_pct,0.85,"14,59%",taux % explicit (14.59%),count_or_unknown,7.0
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_5a_R,12,,s05bq01_5aa,100,5.95,replace,taux_pct,0.85,"5,95%",taux % explicit (5.95%),count_or_unknown,8.0
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_5a_R,7,,s05bq01_5aa,100,4.95,replace,taux_pct,0.85,"4,95%",taux % explicit (4.95%),count_or_unknown,8.0
+7a7f48cf49fb46b185f4faac2a4ed608,00-86-34-91,typesProdDepots,99,,s02aq01_2b,3.5,4.5,replace,taux_pct,0.9,"3,5 à 4,5%",taux % explicit (4.5%),pct,3.5
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_1b,2,,s05bq01_1ba,36,0.65,replace,taux_pct,0.85,"0,65%",taux % explicit (0.65%),count_or_unknown,42.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_1b,4,,s05bq01_1ba,36,36.87,replace,taux_pct,0.85,"36,87%",taux % explicit (36.87%),count_or_unknown,42.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_2b,2,,s05bq01_2ba,21,21.5,replace,taux_pct,0.85,"21,5%",taux % explicit (21.5%),count_or_unknown,78.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_3b,1,,s05bq01_3ba,81,18.75,replace,taux_pct,0.85,"18,75%",taux % explicit (18.75%),count_or_unknown,10.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_3b,2,,s05bq01_3ba,81,81.25,replace,taux_pct,0.85,"81,25%",taux % explicit (81.25%),count_or_unknown,10.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_1b,3,,s05bq01_1ba,36,42.07,replace,taux_pct,0.85,"42,07%",taux % explicit (42.07%),count_or_unknown,42.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_1b,99,,s05bq01_1bb,2.07,100.55,replace,taux_pct,0.85,"100,55%",taux % explicit (100.55%),count_or_unknown,9.5
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_4b,2,,s05bq01_4ba,0,0.28,replace,taux_pct,0.9,"0,28%",taux % explicit (0.28%) (current=0 aberrante),count_or_unknown,0.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_4b,4,,s05bq01_4ba,0,0.22,replace,taux_pct,0.9,"0,22%",taux % explicit (0.22%) (current=0 aberrante),count_or_unknown,0.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_4b,10,,s05bq01_4ba,0,0.17,replace,taux_pct,0.9,"0,17%",taux % explicit (0.17%) (current=0 aberrante),count_or_unknown,0.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_5b_R,1,,s05bq01_5ba,16,0.66,replace,taux_pct,0.85,"0,66%",taux % explicit (0.66%),count_or_unknown,1387.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_5b_R,2,,s05bq01_5ba,16,5.25,replace,taux_pct,0.85,"5,25%",taux % explicit (5.25%),count_or_unknown,1387.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_5b_R,4,,s05bq01_5ba,16,5.85,replace,taux_pct,0.85,"5,85%",taux % explicit (5.85%),count_or_unknown,1387.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_5b_R,6,,s05bq01_5ba,16,9.69,replace,taux_pct,0.85,"9,69%",taux % explicit (9.69%),count_or_unknown,1387.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_5b_R,7,,s05bq01_5ba,16,11.2,replace,taux_pct,0.85,"11,20%",taux % explicit (11.2%),count_or_unknown,1387.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_5b_R,8,,s05bq01_5ba,16,3.38,replace,taux_pct,0.85,"3,38%",taux % explicit (3.38%),count_or_unknown,1387.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_5b_R,9,,s05bq01_5ba,16,0.76,replace,taux_pct,0.85,"0,76%",taux % explicit (0.76%),count_or_unknown,1387.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_5b_R,10,,s05bq01_5ba,16,1.18,replace,taux_pct,0.85,"1,18%",taux % explicit (1.18%),count_or_unknown,1387.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_5b_R,11,,s05bq01_5ba,16,6.25,replace,taux_pct,0.85,"6,25%",taux % explicit (6.25%),count_or_unknown,1387.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_5b_R,12,,s05bq01_5ba,16,16.76,replace,taux_pct,0.85,"16,76%",taux % explicit (16.76%),count_or_unknown,1387.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_5b_R,15,,s05bq01_5ba,16,20.23,replace,taux_pct,0.85,"20,23%",taux % explicit (20.23%),count_or_unknown,1387.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_5b_R,16,,s05bq01_5ba,16,0.65,replace,taux_pct,0.85,"0,65%",taux % explicit (0.65%),count_or_unknown,1387.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_5b_R,17,,s05bq01_5ba,16,0.51,replace,taux_pct,0.85,"0,51%",taux % explicit (0.51%),count_or_unknown,1387.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_5b_R,18,,s05bq01_5ba,16,0.36,replace,taux_pct,0.85,"0,36%",taux % explicit (0.36%),count_or_unknown,1387.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_5b_R,19,,s05bq01_5ba,16,0.02,replace,taux_pct,0.85,"0,02%",taux % explicit (0.02%),count_or_unknown,1387.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_5b_R,20,,s05bq01_5ba,16,1.02,replace,taux_pct,0.85,"1,02%",taux % explicit (1.02%),count_or_unknown,1387.0
+d5c01f0936254b70b498671ca0b65a65,78-61-29-26,s04cq01,1,,s04cq01b,0,0.5,replace,taux_pct,0.9,"0,5%",taux % explicit (0.5%) (current=0 aberrante),,
+d5c01f0936254b70b498671ca0b65a65,78-61-29-26,s04cq01,3,,s04cq01c,0,0.8,replace,taux_pct,0.9,"0,8%",taux % explicit (0.8%) (current=0 aberrante),,
+dd722e99ca674075afd5665edfdb3321,40-40-63-48,s02aq03_9_R,1,,s02aq03_9a,2,7321802797.0,replace,valeurs_brutes,0.9,7321802797,brut 7321802797 (current=2 -> apurement vraisemblable),year_or_value,2670240.0
+dd722e99ca674075afd5665edfdb3321,40-40-63-48,s02aq03_9_R,8,,s02aq03_9a,2,2689494642.0,replace,valeurs_brutes,0.9,2689494642,brut 2689494642 (current=2 -> apurement vraisemblable),year_or_value,2670240.0
+dd722e99ca674075afd5665edfdb3321,40-40-63-48,s02aq03_9_R,12,,s02aq03_9a,2,5763588956.0,replace,valeurs_brutes,0.9,5763588956,brut 5763588956 (current=2 -> apurement vraisemblable),year_or_value,2670240.0
+d687f27ac2624d5f8304f07a241f63f2,05-92-64-57,s02aq02_2,1,,s02aq02_2d,0.0,,missing_a,non_disponible,0.85,non disponible,comment NA: 'non disponible',,
+d687f27ac2624d5f8304f07a241f63f2,05-92-64-57,s02aq02_2,1,,s02aq02_2e,0.0,,missing_a,non_disponible,0.85,non disponible,comment NA: 'non disponible',,
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s02aq03_9_R,1,,s02aq03_9b,32,2536294558.0,replace,valeurs_brutes,0.9,2536294558,brut 2536294558 (current=32 -> apurement vraisemblable),year_or_value,7688065.0
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s02aq03_9_R,6,,s02aq03_9a,34,3728674837.0,replace,valeurs_brutes,0.9,3728674837,brut 3728674837 (current=34 -> apurement vraisemblable),year_or_value,2670240.0
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s02aq03_9_R,6,,s02aq03_9b,32,3586522743.0,replace,valeurs_brutes,0.9,3586522743,brut 3586522743 (current=32 -> apurement vraisemblable),year_or_value,7688065.0
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s02aq03_9_R,8,,s02aq03_9b,32,5713812414.0,replace,valeurs_brutes,0.9,5713812414,brut 5713812414 (current=32 -> apurement vraisemblable),year_or_value,7688065.0
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s02aq03_9_R,11,,s02aq03_9b,32,2379645430.0,replace,valeurs_brutes,0.9,2379645430,brut 2379645430 (current=32 -> apurement vraisemblable),year_or_value,7688065.0
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s02aq03_9_R,12,,s02aq03_9a,34,2188230710.0,replace,valeurs_brutes,0.9,2188230710,brut 2188230710 (current=34 -> apurement vraisemblable),year_or_value,2670240.0
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s02aq03_9_R,12,,s02aq03_9b,32,2762969469.0,replace,valeurs_brutes,0.9,2762969469,brut 2762969469 (current=32 -> apurement vraisemblable),year_or_value,7688065.0
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s02aq03_9_R,14,,s02aq03_9b,32,4138419037.0,replace,valeurs_brutes,0.9,4138419037,brut 4138419037 (current=32 -> apurement vraisemblable),year_or_value,7688065.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s01bq04,1,,s01bq04aa,0,,missing_a,non_disponible,0.85,nondisponible,comment NA: 'nondisponible',count,0.0
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,,,,s01aq26d,,14.62,replace,taux_pct,0.85,"14,62%",taux % explicit (14.62%),,
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,,,,s01aq26e,,4.77,replace,taux_pct,0.85,"4,77%",taux % explicit (4.77%),,
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,,,,s01aq26b,,63.27,replace,taux_pct,0.85,"63,27%",taux % explicit (63.27%),,
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,s05bq01_1b,1,,s05bq01_1bc,,0.06,replace,taux_pct,0.85,"0,06%",taux % explicit (0.06%),count_or_unknown,0.0
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s02aq02_2,1,,s02aq02_2a,0.0,,missing_a,non_disponible,0.85,"""non disponible """,comment NA: 'non disponible',,
+68ab512da8fd44fc9e37114a4024c53c,73-41-54-37,categoriesClients,1,,s01bq03aa,0,,missing_a,non_disponible,0.85,la repartition n’est pas disponible,comment NA: 'pas disponible',count_or_unknown,0.0
+68ab512da8fd44fc9e37114a4024c53c,73-41-54-37,categoriesComptes,1,,s01bq03ab,0,,missing_a,non_disponible,0.85,non disponible,comment NA: 'non disponible',count_or_unknown,0.0
+68ab512da8fd44fc9e37114a4024c53c,73-41-54-37,categoriesComptes,3,,s01bq03ab,0,,missing_a,non_disponible,0.85,non disponible,comment NA: 'non disponible',count_or_unknown,0.0
+78c3fdf77b56468aab75e52ac0947c9a,45-75-75-84,s02aq02_2,1,,s02aq02_2d,0.0,,missing_a,non_disponible,0.85,non disponible,comment NA: 'non disponible',,
+78c3fdf77b56468aab75e52ac0947c9a,45-75-75-84,s02aq03_01,2,,s02aq03_01b,0.0,,missing_a,non_disponible,0.85,non disponible,comment NA: 'non disponible',pct,9.6
+78c3fdf77b56468aab75e52ac0947c9a,45-75-75-84,s02aq03_01,3,,s02aq03_01b,0.0,,missing_a,non_disponible,0.85,non disponible,comment NA: 'non disponible',pct,9.6
+78c3fdf77b56468aab75e52ac0947c9a,45-75-75-84,s02aq03_01,4,,s02aq03_01b,0.0,,missing_a,non_disponible,0.85,non disponible,comment NA: 'non disponible',pct,9.6
+78c3fdf77b56468aab75e52ac0947c9a,45-75-75-84,s02aq03_01,5,,s02aq03_01a,7.0,,missing_a,non_disponible,0.85,non disponible,comment NA: 'non disponible',pct,8.75
+d7f94e063fdc4be095e990a94dce3c95,28-57-87-70,s02bq01c,1,,s02bq01ca,,,missing_a,non_disponible,0.85,"""données non disponible """,comment NA: 'donnees non',,
+d7f94e063fdc4be095e990a94dce3c95,28-57-87-70,s05bq01_2a,1,,s05bq01_2aa,,,missing_a,non_disponible,0.85,"""données pas disponible """,comment NA: 'pas disponible',count_or_unknown,11.5
+6328446f308e46a09dede380220b4ba5,33-54-58-37,,,,s01aq18,,,missing_a,non_disponible,0.85,Elle ne connait pas le jour et le mois juste la date,comment NA: 'ne connait pas',,
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_1a,4,,s05bq01_1aa,21,21.25,replace,taux_pct,0.85,"21,25%",taux % explicit (21.25%),count_or_unknown,7.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_1a,4,,s05bq01_1ac,13,13.43,replace,taux_pct,0.85,"13,43%",taux % explicit (13.43%),pct_or_count_small,5.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_1a,99,,s05bq01_1aa,21,21.25,replace,taux_pct,0.85,"21,25%",taux % explicit (21.25%),count_or_unknown,7.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_1a,99,,s05bq01_1ac,13,13.43,replace,taux_pct,0.85,"13,43%",taux % explicit (13.43%),pct_or_count_small,5.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_2a,1,,s05bq01_2aa,17,17.64,replace,taux_pct,0.85,"17,64%",taux % explicit (17.64%),count_or_unknown,11.5
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_2a,1,,s05bq01_2ac,11,11.68,replace,taux_pct,0.85,"11,68%",taux % explicit (11.68%),pct_or_count_small,6.5
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_2a,2,,s05bq01_2aa,17,3.61,replace,taux_pct,0.85,"3,61%",taux % explicit (3.61%),count_or_unknown,11.5
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_2a,99,,s05bq01_2aa,17,21.25,replace,taux_pct,0.85,"21,25%",taux % explicit (21.25%),count_or_unknown,11.5
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_2a,99,,s05bq01_2ac,11,13.43,replace,taux_pct,0.85,"13,43%",taux % explicit (13.43%),pct_or_count_small,6.5
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_3a,1,,s05bq01_3aa,3,3.2,replace,taux_pct,0.85,"3,20%",taux % explicit (3.2%),pct_or_count_small,9.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_3a,1,,s05bq01_3ac,2,2.19,replace,taux_pct,0.85,"2,19%",taux % explicit (2.19%),pct_or_count_small,7.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_3a,2,,s05bq01_3aa,3,18.05,replace,taux_pct,0.85,"18,05%",taux % explicit (18.05%),pct_or_count_small,9.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_3a,2,,s05bq01_3ac,2,11.23,replace,taux_pct,0.85,"11,23%",taux % explicit (11.23%),pct_or_count_small,7.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_3a,99,,s05bq01_3aa,3,21.25,replace,taux_pct,0.85,"21,25%",taux % explicit (21.25%),pct_or_count_small,9.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_3a,99,,s05bq01_3ac,2,13.43,replace,taux_pct,0.85,"13,43%",taux % explicit (13.43%),pct_or_count_small,7.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_4a,1,,s05bq01_4aa,21,7.44,replace,taux_pct,0.85,"7,44%",taux % explicit (7.44%),count_or_unknown,7.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_4a,1,,s05bq01_4ac,13,4.16,replace,taux_pct,0.85,"4,16%",taux % explicit (4.16%),pct_or_count_small,6.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_4a,2,,s05bq01_4aa,21,10.03,replace,taux_pct,0.85,"10,03%",taux % explicit (10.03%),count_or_unknown,7.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_4a,2,,s05bq01_4ac,13,7.03,replace,taux_pct,0.85,"7,03%",taux % explicit (7.03%),pct_or_count_small,6.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_4a,3,,s05bq01_4aa,21,3.78,replace,taux_pct,0.85,"3,78%",taux % explicit (3.78%),count_or_unknown,7.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_4a,3,,s05bq01_4ac,13,2.24,replace,taux_pct,0.85,"2,24%",taux % explicit (2.24%),pct_or_count_small,6.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_4a,99,,s05bq01_4ac,13,13.43,replace,taux_pct,0.85,"13,43%",taux % explicit (13.43%),pct_or_count_small,6.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,1,,s05bq01_5aa,12,31.64,replace,taux_pct,0.85,"31,64%",taux % explicit (31.64%),count_or_unknown,8.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,1,,s05bq01_5ac,7,21.9,replace,taux_pct,0.85,"21,90%",taux % explicit (21.9%),count_or_unknown,4.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,3,,s05bq01_5aa,12,9.54,replace,taux_pct,0.85,"9,54%",taux % explicit (9.54%),count_or_unknown,8.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,3,,s05bq01_5ac,7,5.99,replace,taux_pct,0.85,"5,99%",taux % explicit (5.99%),count_or_unknown,4.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,6,,s05bq01_5aa,12,9.77,replace,taux_pct,0.85,"9,77%",taux % explicit (9.77%),count_or_unknown,8.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,6,,s05bq01_5ac,7,6.14,replace,taux_pct,0.85,"6,14%",taux % explicit (6.14%),count_or_unknown,4.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,7,,s05bq01_5aa,12,19.53,replace,taux_pct,0.85,"19,53%",taux % explicit (19.53%),count_or_unknown,8.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,7,,s05bq01_5ac,7,9.15,replace,taux_pct,0.85,"9,15%",taux % explicit (9.15%),count_or_unknown,4.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,8,,s05bq01_5aa,12,12.9,replace,taux_pct,0.85,"12,90%",taux % explicit (12.9%),count_or_unknown,8.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,8,,s05bq01_5ac,7,7.54,replace,taux_pct,0.85,"7,54%",taux % explicit (7.54%),count_or_unknown,4.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,9,,s05bq01_5aa,12,10.57,replace,taux_pct,0.85,"10,57%",taux % explicit (10.57%),count_or_unknown,8.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,9,,s05bq01_5ac,7,9.46,replace,taux_pct,0.85,"9,46%",taux % explicit (9.46%),count_or_unknown,4.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,10,,s05bq01_5aa,12,16.18,replace,taux_pct,0.85,"16,18%",taux % explicit (16.18%),count_or_unknown,8.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,10,,s05bq01_5ac,7,9.53,replace,taux_pct,0.85,"9,53%",taux % explicit (9.53%),count_or_unknown,4.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,12,,s05bq01_5aa,12,6.23,replace,taux_pct,0.85,"6,23%",taux % explicit (6.23%),count_or_unknown,8.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,12,,s05bq01_5ac,7,3.95,replace,taux_pct,0.85,"3,95%",taux % explicit (3.95%),count_or_unknown,4.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,16,,s05bq01_5aa,12,3.2,replace,taux_pct,0.85,"3,20%",taux % explicit (3.2%),count_or_unknown,8.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,16,,s05bq01_5ac,7,2.99,replace,taux_pct,0.85,"2,99%",taux % explicit (2.99%),count_or_unknown,4.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,19,,s05bq01_5aa,12,11.4,replace,taux_pct,0.85,"11,40%",taux % explicit (11.4%),count_or_unknown,8.0
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_5a_R,19,,s05bq01_5ac,7,6.93,replace,taux_pct,0.85,"6,93%",taux % explicit (6.93%),count_or_unknown,4.0
+7a7f48cf49fb46b185f4faac2a4ed608,00-86-34-91,s02aq03_9_R,1,,s02aq03_9b,0,3418701601.0,replace,valeurs_brutes,0.9,3 418 701 601,brut 3418701601 (current=0 -> apurement vraisemblable),year_or_value,7688065.0
+7a7f48cf49fb46b185f4faac2a4ed608,00-86-34-91,s02aq03_9_R,7,,s02aq03_9a,0,25650320437.0,replace,valeurs_brutes,0.9,25 650 320 437,brut 25650320437 (current=0 -> apurement vraisemblable),year_or_value,2670240.0
+7a7f48cf49fb46b185f4faac2a4ed608,00-86-34-91,s02aq03_9_R,7,,s02aq03_9b,0,23138220630.0,replace,valeurs_brutes,0.9,23 138 220 630,brut 23138220630 (current=0 -> apurement vraisemblable),year_or_value,7688065.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02bq04a,1,,s02bq04ac,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02bq04a,2,,s02bq04ac,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02bq04a,3,,s02bq04ac,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02bq04a,4,,s02bq04ac,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02bq04a,4,,s02bq04ad,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02bq04a,99,,s02bq04ac,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02bq04a,99,,s02bq04ad,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02bq04b,1,,s02bq04bc,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02bq04b,1,,s02bq04bd,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02bq04b,2,,s02bq04bc,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02bq04b,2,,s02bq04bd,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02bq04b,99,,s02bq04bc,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02bq04b,99,,s02bq04bd,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02bq04c,1,,s02bq04cc,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',count,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02bq04c,1,,s02bq04cd,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',fcfa,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02bq04c,2,,s02bq04cc,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',count,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02bq04c,2,,s02bq04cd,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',fcfa,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02bq04c,99,,s02bq04cc,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',count,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02bq04c,99,,s02bq04cd,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',fcfa,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02bq04d,1,,s02bq04dc,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',count,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02bq04d,1,,s02bq04dd,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',fcfa,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02bq04d,2,,s02bq04dc,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',count,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02bq04d,2,,s02bq04dd,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',fcfa,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02bq04d,3,,s02bq04dd,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',fcfa,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02bq04d,5,,s02bq04dc,0,,missing_a,non_disponible,0.85,""" Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',count,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02bq04d,5,,s02bq04dd,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',fcfa,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02bq04d,6,,s02bq04dc,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',count,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02bq04d,6,,s02bq04dd,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',fcfa,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02bq04d,10,,s02bq04dc,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',count,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02bq04d,10,,s02bq04dd,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',fcfa,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02bq04d,7,,s02bq04dc,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',count,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02bq04d,7,,s02bq04dd,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',fcfa,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02bq04d,99,,s02bq04dc,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',count,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02bq04d,99,,s02bq04dd,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',fcfa,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03a,1,,s02cq03ac,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03a,1,,s02cq03ad,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03a,2,,s02cq03ac,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03a,2,,s02cq03ad,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03a,3,,s02cq03ac,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03a,3,,s02cq03ad,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03a,4,,s02cq03ac,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03a,4,,s02cq03ad,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03a,99,,s02cq03ad,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03b,1,,s02cq03bc,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03b,1,,s02cq03bd,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03b,2,,s02cq03bc,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03b,2,,s02cq03bd,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03b,99,,s02cq03bc,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03b,99,,s02cq03bd,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03c,1,,s02cq03cc,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03c,1,,s02cq03cd,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03c,2,,s02cq03cc,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03c,2,,s02cq03cd,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',,
+7a7f48cf49fb46b185f4faac2a4ed608,00-86-34-91,s05bq01_2a,1,,s05bq01_2aa,9,9.93,replace,taux_pct,0.85,"9,93%",taux % explicit (9.93%),count_or_unknown,11.5
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03c,99,,s02cq03cc,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03c,99,,s02cq03cd,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',,
+7a7f48cf49fb46b185f4faac2a4ed608,00-86-34-91,s05bq01_2a,2,,s05bq01_2aa,9,10.47,replace,taux_pct,0.85,"10,47%",taux % explicit (10.47%),count_or_unknown,11.5
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03d,1,,s02cq03db,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',fcfa,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03d,1,,s02cq03dc,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',count,0.0
+7a7f48cf49fb46b185f4faac2a4ed608,00-86-34-91,s05bq01_2a,99,,s05bq01_2aa,9,20.4,replace,taux_pct,0.85,"20,40%",taux % explicit (20.4%),count_or_unknown,11.5
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03d,1,,s02cq03dd,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',fcfa,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03d,2,,s02cq03dc,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',count,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03d,2,,s02cq03dd,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',fcfa,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03d,4,,s02cq03dc,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',count,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03d,4,,s02cq03dd,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',fcfa,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03d,3,,s02cq03dc,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',count,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03d,3,,s02cq03dd,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',fcfa,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03d,5,,s02cq03dc,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',count,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03d,5,,s02cq03dd,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',fcfa,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03d,6,,s02cq03db,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',fcfa,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03d,6,,s02cq03dc,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',count,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03d,7,,s02cq03dc,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',count,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03d,7,,s02cq03dd,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',fcfa,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03d,8,,s02cq03dc,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',count,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03d,8,,s02cq03dd,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',fcfa,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03d,9,,s02cq03dc,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',count,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03d,9,,s02cq03dd,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',fcfa,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03d,10,,s02cq03dc,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',count,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03d,10,,s02cq03dd,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',fcfa,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03d,11,,s02cq03dc,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',count,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03d,11,,s02cq03dd,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',fcfa,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03d,12,,s02cq03db,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',fcfa,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03d,12,,s02cq03dd,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',fcfa,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03d,12,,s02cq03dc,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',count,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03d,13,,s02cq03dc,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',count,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03d,13,,s02cq03dd,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',fcfa,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03d,14,,s02cq03dc,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',count,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03d,14,,s02cq03dd,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',fcfa,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03d,99,,s02cq03dc,0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',count,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02cq03d,99,,s02cq03dd,0.0,,missing_a,non_disponible,0.85,"""Pas de données disponibles sur les crédits rejetés """,comment NA: 'pas de donnees',fcfa,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s07aq01b,4,,s07aq01bb,0.0,,missing_a,non_disponible,0.85,"""Non disponible """,comment NA: 'non disponible',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s07aq01b,4,,s07aq01bd,0.0,,missing_a,non_disponible,0.85,"""Non disponible """,comment NA: 'non disponible',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s07aq01b,99,,s07aq01bb,0.0,,missing_a,non_disponible,0.85,"""Non disponible """,comment NA: 'non disponible',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s07aq01b,99,,s07aq01bd,0.0,,missing_a,non_disponible,0.85,"""Non disponible """,comment NA: 'non disponible',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s07aq01c,1,,s07aq01cb,0.0,,missing_a,non_disponible,0.85,"""Non disponible """,comment NA: 'non disponible',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s07aq01c,1,,s07aq01cd,0.0,,missing_a,non_disponible,0.85,"""Non disponible """,comment NA: 'non disponible',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s07aq01c,2,,s07aq01cb,0.0,,missing_a,non_disponible,0.85,"""Non disponible """,comment NA: 'non disponible',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s07aq01c,2,,s07aq01cd,0.0,,missing_a,non_disponible,0.85,"""Non disponible """,comment NA: 'non disponible',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s07aq01c,3,,s07aq01cb,0.0,,missing_a,non_disponible,0.85,"""Non disponible """,comment NA: 'non disponible',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s07aq01c,3,,s07aq01cd,0.0,,missing_a,non_disponible,0.85,"""Non disponible """,comment NA: 'non disponible',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s07aq01c,4,,s07aq01cb,0.0,,missing_a,non_disponible,0.85,"""Non disponible """,comment NA: 'non disponible',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s07aq01c,4,,s07aq01cd,0.0,,missing_a,non_disponible,0.85,"""Non disponible """,comment NA: 'non disponible',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s07aq01c,99,,s07aq01cb,0.0,,missing_a,non_disponible,0.85,"""Non disponible """,comment NA: 'non disponible',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s07aq01c,99,,s07aq01cd,0.0,,missing_a,non_disponible,0.85,"""Non disponible """,comment NA: 'non disponible',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s07aq01d,1,,s07aq01db,0.0,,missing_a,non_disponible,0.85,"""Non disponible """,comment NA: 'non disponible',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s07aq01d,1,,s07aq01dd,0.0,,missing_a,non_disponible,0.85,"""Non disponible """,comment NA: 'non disponible',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s07aq01d,2,,s07aq01db,0.0,,missing_a,non_disponible,0.85,"""Non disponible """,comment NA: 'non disponible',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s07aq01d,2,,s07aq01dd,0.0,,missing_a,non_disponible,0.85,"""Non disponible """,comment NA: 'non disponible',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s07aq01d,3,,s07aq01db,0.0,,missing_a,non_disponible,0.85,"""Non disponible """,comment NA: 'non disponible',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s07aq01d,3,,s07aq01dd,0.0,,missing_a,non_disponible,0.85,"""Non disponible """,comment NA: 'non disponible',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s07aq01d,4,,s07aq01db,0.0,,missing_a,non_disponible,0.85,"""Non disponible """,comment NA: 'non disponible',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s07aq01d,4,,s07aq01dd,0.0,,missing_a,non_disponible,0.85,"""Non disponible """,comment NA: 'non disponible',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s07aq01d,99,,s07aq01db,0.0,,missing_a,non_disponible,0.85,"""Non disponible """,comment NA: 'non disponible',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s07aq01d,99,,s07aq01dd,0.0,,missing_a,non_disponible,0.85,"""Non disponible """,comment NA: 'non disponible',,
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s05bq01_1b,1,,s05bq01_1ba,0,4.7,replace,taux_pct,0.9,"créances saines 4,7%",taux % explicit (4.7%) (current=0 aberrante),count_or_unknown,42.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s05bq01_4b,99,,s05bq01_4bc,1,100.0,replace,taux_pct,0.85,100%,taux % explicit (100.0%),count_or_unknown,0.0
+dd01cbd6f1e241deae143121ab10cb0c,94-98-19-35,s04aq02,5,,s04aq02c,17,2525717666.0,replace,valeurs_brutes,0.9,2525717666,brut 2525717666 (current=17 -> apurement vraisemblable),,
+6328446f308e46a09dede380220b4ba5,33-54-58-37,s02aq03_9_R,1,,s02aq03_9a,141,15195138918.0,replace,valeurs_brutes,0.9,15195138918,brut 15195138918 (current=141 -> apurement vraisemblable),year_or_value,2670240.0
+6328446f308e46a09dede380220b4ba5,33-54-58-37,s02aq03_9_R,1,,s02aq03_9b,146,11543412772.0,replace,valeurs_brutes,0.9,11543412772,brut 11543412772 (current=146 -> apurement vraisemblable),year_or_value,7688065.0
+6328446f308e46a09dede380220b4ba5,33-54-58-37,s02aq03_9_R,6,,s02aq03_9a,141,11008799866.0,replace,valeurs_brutes,0.9,11008799866,brut 11008799866 (current=141 -> apurement vraisemblable),year_or_value,2670240.0
+6328446f308e46a09dede380220b4ba5,33-54-58-37,s02aq03_9_R,6,,s02aq03_9b,146,7822427401.0,replace,valeurs_brutes,0.9,7822427401,brut 7822427401 (current=146 -> apurement vraisemblable),year_or_value,7688065.0
+6328446f308e46a09dede380220b4ba5,33-54-58-37,s02aq03_9_R,7,,s02aq03_9a,141,12751180393.0,replace,valeurs_brutes,0.9,12751180393,brut 12751180393 (current=141 -> apurement vraisemblable),year_or_value,2670240.0
+6328446f308e46a09dede380220b4ba5,33-54-58-37,s02aq03_9_R,7,,s02aq03_9b,146,9462201516.0,replace,valeurs_brutes,0.9,9462201516,brut 9462201516 (current=146 -> apurement vraisemblable),year_or_value,7688065.0
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s02aq03_9_R,7,,s02aq03_9b,32,32087565268.0,replace,valeurs_brutes,0.9,32087565268,brut 32087565268 (current=32 -> apurement vraisemblable),year_or_value,7688065.0
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s02aq03_9_R,8,,s02aq03_9a,34,6488191861.0,replace,valeurs_brutes,0.9,6488191861,brut 6488191861 (current=34 -> apurement vraisemblable),year_or_value,2670240.0
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s02aq03_9_R,14,,s02aq03_9a,34,4044299114.0,replace,valeurs_brutes,0.9,4044299114,brut 4044299114 (current=34 -> apurement vraisemblable),year_or_value,2670240.0
+8ce8af1d7afc4f98a000efd6a7863799,62-66-81-01,s07aq01c,3,,s07aq01ca,0.0,,missing_a,non_disponible,0.85,"""non disponible """,comment NA: 'non disponible',,
+8ce8af1d7afc4f98a000efd6a7863799,62-66-81-01,s07aq01d,1,,s07aq01da,0.0,,missing_a,non_disponible,0.85,"""Non disponible """,comment NA: 'non disponible',,
+8ce8af1d7afc4f98a000efd6a7863799,62-66-81-01,s07aq01d,2,,s07aq01da,0.0,,missing_a,non_disponible,0.85,"""Non disponible """,comment NA: 'non disponible',,
+8ce8af1d7afc4f98a000efd6a7863799,62-66-81-01,s07aq01d,3,,s07aq01da,0.0,,missing_a,non_disponible,0.85,"""Non disponible """,comment NA: 'non disponible',,
+8ce8af1d7afc4f98a000efd6a7863799,62-66-81-01,s07aq01d,99,,s07aq01da,0.0,,missing_a,non_disponible,0.85,"""Non disponible """,comment NA: 'non disponible',,
+1bd7a80a86f54f4483957d40dd86e98a,88-41-07-59,,,,s02aq03_4a,,,missing_a,non_disponible,0.85,"""n'existe pas chez eux """,comment NA: 'n'existe pas',,
+8ce8af1d7afc4f98a000efd6a7863799,62-66-81-01,typesProdDepots,2,,s02aq01_2b,0.0,,missing_b,non_applicable,0.85,on a pas de dépôt à  terme,comment NA: 'n a pas de',pct,3.5
+8ce8af1d7afc4f98a000efd6a7863799,62-66-81-01,s02dq05,5,,s02dq05a,0,,missing_b,non_applicable,0.85,on a pas de GAB et DAB,comment NA: 'n a pas de',,
+e21b0d0949ae4cf1988476bf5524a438,09-99-16-11,categoriesComptes,4,,s01bq03ab,0,,missing_a,non_disponible,0.85,"""ne sait pas """,comment NA: 'ne sait pas',count_or_unknown,0.0
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_01,1,,s02aq03_01b,0.0,,missing_a,non_disponible,0.85,"""information non disponible """,comment NA: 'information non',pct,9.6
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_01,2,,s02aq03_01b,0.0,,missing_a,non_disponible,0.85,"""information non disponible """,comment NA: 'information non',pct,9.6
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_01,3,,s02aq03_01b,0.0,,missing_a,non_disponible,0.85,"""information non disponible """,comment NA: 'information non',pct,9.6
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_01,6,,s02aq03_01b,0.0,,missing_a,non_disponible,0.85,"""données non disponible """,comment NA: 'donnees non',pct,9.6
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s02cq03a,1,,s02cq03ac,0,,missing_a,non_disponible,0.85,non disponible,comment NA: 'non disponible',,
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s02cq03a,2,,s02cq03ac,0,,missing_a,non_disponible,0.85,non disponible,comment NA: 'non disponible',,
+d7f94e063fdc4be095e990a94dce3c95,28-57-87-70,s01bq04,1,,s01bq04aa,0,,missing_a,non_disponible,0.85,"""Données non disponible à leurs niveaux """,comment NA: 'donnees non',count,0.0
+d7f94e063fdc4be095e990a94dce3c95,28-57-87-70,s02bq02,1,,s02bq02a,,,missing_a,non_disponible,0.85,Données non disponible à leurs i,comment NA: 'donnees non',,
+b8a4765bcbf8453592c303940dd66b34,21-39-49-29,s02cq01a,1,,s02cq01aa,,,missing_a,non_disponible,0.85,le nombre e pret n’est pas disponible,comment NA: 'pas disponible',,
+e21b0d0949ae4cf1988476bf5524a438,09-99-16-11,s01bq04,1,,s01bq04cg,0,,missing_a,non_disponible,0.85,du Sénégal donc il n'ont pas fait d'extractions parcequ'ils ne savent pas,comment NA: 'ne savent pas',count,0.0
+8ce8af1d7afc4f98a000efd6a7863799,62-66-81-01,s05cq02_5,2,,s05cq02_5a,0,,missing_a,non_disponible,0.85,"""Données pas disponible """,comment NA: 'pas disponible',,
+8ce8af1d7afc4f98a000efd6a7863799,62-66-81-01,s05cq02_5,3,,s05cq02_5a,0,,missing_a,non_disponible,0.85,"""Données pas disponible """,comment NA: 'pas disponible',,
+8ce8af1d7afc4f98a000efd6a7863799,62-66-81-01,s05cq02_4,2,,s05cq02_4a,0,,missing_a,non_disponible,0.85,Données non disponibles,comment NA: 'donnees non',,
+e21b0d0949ae4cf1988476bf5524a438,09-99-16-11,s04cq01,3,,s04cq01b,1,1.5,replace,taux_pct,0.85,"1,5%",taux % explicit (1.5%),,
+e21b0d0949ae4cf1988476bf5524a438,09-99-16-11,,,,@@Completed,,,missing_a,non_disponible,0.85,"""Pour certains partie des réponses l'entreprise ne fait pas de segmentation il donne juste le Total . Pour la réparation par unité administrative de clients l'entreprise n'a pas donné de chiffres  """,comment NA: 'pas donne',,
+884a387a912b44e5ae06b6695f01483a,31-85-57-62,s02aq03_01,1,,s02aq03_01a,7.0,9.0,replace,taux_pct,0.9,7 à 9%,taux % explicit (9.0%),pct,8.75
+884a387a912b44e5ae06b6695f01483a,31-85-57-62,s02aq03_01,1,,s02aq03_01b,12.0,14.0,replace,taux_pct,0.9,12 à 14%,taux % explicit (14.0%),pct,9.6
+884a387a912b44e5ae06b6695f01483a,31-85-57-62,s02aq03_01,7,,s02aq03_01a,7.0,9.0,replace,taux_pct,0.9,7 à 9%,taux % explicit (9.0%),pct,8.75
+884a387a912b44e5ae06b6695f01483a,31-85-57-62,s02aq03_01,2,,s02aq03_01a,7.0,9.0,replace,taux_pct,0.9,7 à 9%,taux % explicit (9.0%),pct,8.75
+884a387a912b44e5ae06b6695f01483a,31-85-57-62,s02aq03_01,3,,s02aq03_01a,7.0,9.0,replace,taux_pct,0.9,7 à 9%,taux % explicit (9.0%),pct,8.75
+884a387a912b44e5ae06b6695f01483a,31-85-57-62,s02aq03_01,3,,s02aq03_01b,12.0,14.0,replace,taux_pct,0.9,12à 14%,taux % explicit (14.0%),pct,9.6
+884a387a912b44e5ae06b6695f01483a,31-85-57-62,s02aq03_01,4,,s02aq03_01a,7.0,9.0,replace,taux_pct,0.9,7 à 9%,taux % explicit (9.0%),pct,8.75
+884a387a912b44e5ae06b6695f01483a,31-85-57-62,s02aq03_01,5,,s02aq03_01a,7.0,9.0,replace,taux_pct,0.9,7 à 9%,taux % explicit (9.0%),pct,8.75
+e21b0d0949ae4cf1988476bf5524a438,09-99-16-11,,,,@@Completed,,,missing_a,non_disponible,0.85,"""Pour certains partie des réponses l'entreprise ne fait pas de segmentation il donne juste le Total . Pour d'autres j'ai mis zero(0) parceque l'entreprise ne connais pas ses données exactent , et pour",comment NA: 'pas donne',,
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s05bq01_4b,1,,s05bq01_4ba,0,99.97,replace,taux_pct,0.9,"99,97%",taux % explicit (99.97%) (current=0 aberrante),count_or_unknown,0.0
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s05bq01_4b,1,,s05bq01_4bb,0.0,99.88,replace,taux_pct,0.9,"99,88%",taux % explicit (99.88%) (current=0 aberrante),count_or_unknown,0.0
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s05bq01_4b,3,,s05bq01_4ba,0,0.029,replace,taux_pct,0.9,"0,029%",taux % explicit (0.029%) (current=0 aberrante),count_or_unknown,0.0
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s05bq01_4b,3,,s05bq01_4bb,0.0,0.12,replace,taux_pct,0.9,"0,12%",taux % explicit (0.12%) (current=0 aberrante),count_or_unknown,0.0
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s05bq01_4b,6,,s05bq01_4ba,0,0.005,replace,taux_pct,0.9,"0,005%",taux % explicit (0.005%) (current=0 aberrante),count_or_unknown,0.0
+7ea8bfed949b41818f07d725fcebee8e,09-92-95-52,s02bq04c,1,,s02bq04ca,0,,missing_a,non_disponible,0.85,"""Non disponible """,comment NA: 'non disponible',count,64.5
+7ea8bfed949b41818f07d725fcebee8e,09-92-95-52,s02cq01a,1,,s02cq01aa,0,,missing_a,non_disponible,0.85,"""non disponible """,comment NA: 'non disponible',,
+7ea8bfed949b41818f07d725fcebee8e,09-92-95-52,s02cq01a,99,,s02cq01aa,0,,missing_a,non_disponible,0.85,"""non disponible """,comment NA: 'non disponible',,
+7ea8bfed949b41818f07d725fcebee8e,09-92-95-52,s05cq02_4,1,,s05cq02_4a,0,,missing_a,non_disponible,0.85,"""Non disponible """,comment NA: 'non disponible',,
+7ea8bfed949b41818f07d725fcebee8e,09-92-95-52,s05cq02_4,2,,s05cq02_4a,0,,missing_a,non_disponible,0.85,"""Non disponible """,comment NA: 'non disponible',,
+7ea8bfed949b41818f07d725fcebee8e,09-92-95-52,s05cq02_4,3,,s05cq02_4a,0,,missing_a,non_disponible,0.85,"""Non disponible """,comment NA: 'non disponible',,
+7ea8bfed949b41818f07d725fcebee8e,09-92-95-52,s05cq02_4,4,,s05cq02_4a,0,,missing_a,non_disponible,0.85,"""Non disponible """,comment NA: 'non disponible',,
+7ea8bfed949b41818f07d725fcebee8e,09-92-95-52,s05cq02_4,5,,s05cq02_4a,0,,missing_a,non_disponible,0.85,"""Non disponible """,comment NA: 'non disponible',,
+7ea8bfed949b41818f07d725fcebee8e,09-92-95-52,s05cq02_4,6,,s05cq02_4a,0,,missing_a,non_disponible,0.85,"""non disponible """,comment NA: 'non disponible',,
+7ea8bfed949b41818f07d725fcebee8e,09-92-95-52,s05cq02_5,1,,s05cq02_5a,0,,missing_a,non_disponible,0.85,"""Non disponible """,comment NA: 'non disponible',,
+7ea8bfed949b41818f07d725fcebee8e,09-92-95-52,s05cq02_5,2,,s05cq02_5a,0,,missing_a,non_disponible,0.85,"""Non disponible """,comment NA: 'non disponible',,
+a5370cc0263849da896f5539d2dcf916,95-00-35-47,categoriesClients,1,,s01bq03ca,0,,missing_a,non_disponible,0.85,"""les données selon genre n'est pas disponible nous avons que les totaux """,comment NA: 'pas disponible',count_or_unknown,240.0
+a5370cc0263849da896f5539d2dcf916,95-00-35-47,,,,s02aq03_13a,,10000000.0,replace,millions,0.9,"""au delà de 10 millions la demande est soumise au siège """,10.0 x 1e+06,,
+a4e8116ccf0a4cb4b28aa5293e740a0b,30-44-04-15,s08aq07,2,,s08aq07a,29,30806993502.0,replace,valeurs_brutes,0.9,30806993502,brut 30806993502 (current=29 -> apurement vraisemblable),,
+a4e8116ccf0a4cb4b28aa5293e740a0b,30-44-04-15,s08aq07,2,,s08aq07b,57,65798633637.0,replace,valeurs_brutes,0.9,65798633637,brut 65798633637 (current=57 -> apurement vraisemblable),,
+d7d28200019e4200871ef819b83a077a,76-25-61-29,s03aq04,1,,s03aq04a,0,,missing_a,non_disponible,0.85,N/A,comment NA: 'n/a',count,0.0
+d7d28200019e4200871ef819b83a077a,76-25-61-29,s03aq04,2,,s03aq04a,0,,missing_a,non_disponible,0.85,N/A,comment NA: 'n/a',count,0.0
+d7d28200019e4200871ef819b83a077a,76-25-61-29,s03aq04,4,,s03aq04a,0,,missing_a,non_disponible,0.85,N/A,comment NA: 'n/a',count,0.0
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s05bq01_5b_R,2,,s05bq01_5ba,2,0.23,replace,taux_pct,0.85,"0,23%",taux % explicit (0.23%),count_or_unknown,1387.0
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s05bq01_5b_R,11,,s05bq01_5ba,2,1.3,replace,taux_pct,0.85,"1,30%",taux % explicit (1.3%),count_or_unknown,1387.0
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s05bq01_5b_R,11,,s05bq01_5bb,0.0,0.03,replace,taux_pct,0.9,"0,03%",taux % explicit (0.03%) (current=0 aberrante),count_or_unknown,11.5
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s05bq01_5b_R,12,,s05bq01_5ba,2,1.12,replace,taux_pct,0.85,"1,12%",taux % explicit (1.12%),count_or_unknown,1387.0
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s05bq01_5b_R,14,,s05bq01_5ba,2,0.19,replace,taux_pct,0.85,"0,19%",taux % explicit (0.19%),count_or_unknown,1387.0
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s05bq01_5b_R,14,,s05bq01_5bb,0.0,1.24,replace,taux_pct,0.9,"1,24%",taux % explicit (1.24%) (current=0 aberrante),count_or_unknown,11.5
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s05bq01_5b_R,15,,s05bq01_5ba,2,53.59,replace,taux_pct,0.85,"53,59%",taux % explicit (53.59%),count_or_unknown,1387.0
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s05bq01_5b_R,20,,s05bq01_5ba,2,1.7,replace,taux_pct,0.85,"1,70%",taux % explicit (1.7%),count_or_unknown,1387.0
+7000620ac80640d8a90bc8c12829d9a5,28-58-76-93,,,,s02aq03_13a,,,missing_a,non_disponible,0.85,NA,comment NA: 'na',,
+7000620ac80640d8a90bc8c12829d9a5,28-58-76-93,,,,s02aq03_17a,,,missing_a,non_disponible,0.85,NA,comment NA: 'na',,
+d39a071c29834a96984b1ba15e8ff816,88-58-72-82,s03aq02a,1,7,s03aq02b,,,missing_a,non_disponible,0.85,"""données non disponible """,comment NA: 'donnees non',count,0.0
+d39a071c29834a96984b1ba15e8ff816,88-58-72-82,s03aq02a,2,1,s03aq02b,,,missing_a,non_disponible,0.85,"""données non disponible """,comment NA: 'donnees non',count,0.0
+d39a071c29834a96984b1ba15e8ff816,88-58-72-82,s03aq02a,3,1,s03aq02b,,,missing_a,non_disponible,0.85,"""données non disponible """,comment NA: 'donnees non',count,0.0
+d39a071c29834a96984b1ba15e8ff816,88-58-72-82,s03aq02a,3,7,s03aq02b,,,missing_a,non_disponible,0.85,données non disponible,comment NA: 'donnees non',count,0.0
+d39a071c29834a96984b1ba15e8ff816,88-58-72-82,s03aq02a,5,1,s03aq02b,,,missing_a,non_disponible,0.85,données non disponible,comment NA: 'donnees non',count,0.0
+d39a071c29834a96984b1ba15e8ff816,88-58-72-82,s03aq02a,5,3,s03aq02b,,,missing_a,non_disponible,0.85,données non disponible,comment NA: 'donnees non',count,0.0
+d39a071c29834a96984b1ba15e8ff816,88-58-72-82,s03aq02a,5,7,s03aq02b,,,missing_a,non_disponible,0.85,données non disponible,comment NA: 'donnees non',count,0.0
+d39a071c29834a96984b1ba15e8ff816,88-58-72-82,s03aq02a,6,7,s03aq02b,,,missing_a,non_disponible,0.85,données non disponible,comment NA: 'donnees non',count,0.0
+d39a071c29834a96984b1ba15e8ff816,88-58-72-82,s03aq02a,10,7,s03aq02b,,,missing_a,non_disponible,0.85,données non disponible,comment NA: 'donnees non',count,0.0
+d39a071c29834a96984b1ba15e8ff816,88-58-72-82,s03aq02a,11,7,s03aq02b,,,missing_a,non_disponible,0.85,données non disponible,comment NA: 'donnees non',count,0.0
+d39a071c29834a96984b1ba15e8ff816,88-58-72-82,s03aq02a,12,7,s03aq02b,,,missing_a,non_disponible,0.85,données non disponible,comment NA: 'donnees non',count,0.0
+d39a071c29834a96984b1ba15e8ff816,88-58-72-82,s03aq02a,99,7,s03aq02b,,,missing_a,non_disponible,0.85,données non disponible,comment NA: 'donnees non',count,0.0
+d39a071c29834a96984b1ba15e8ff816,88-58-72-82,s03aq03,4,,s03aq03a,,,missing_a,non_disponible,0.85,données non disponible,comment NA: 'donnees non',,
+d39a071c29834a96984b1ba15e8ff816,88-58-72-82,s03aq03,99,,s03aq03a,,,missing_a,non_disponible,0.85,données non disponible,comment NA: 'donnees non',,
+d39a071c29834a96984b1ba15e8ff816,88-58-72-82,s03cq01a,1,,s03cq01aa,,,missing_a,non_disponible,0.85,données non disponible,comment NA: 'donnees non',,
+d39a071c29834a96984b1ba15e8ff816,88-58-72-82,s03cq01a,3,,s03cq01aa,,,missing_a,non_disponible,0.85,données non disponible,comment NA: 'donnees non',,
+d39a071c29834a96984b1ba15e8ff816,88-58-72-82,s03cq01a,7,,s03cq01aa,,,missing_a,non_disponible,0.85,données non disponible,comment NA: 'donnees non',,
+d39a071c29834a96984b1ba15e8ff816,88-58-72-82,s03cq01b,4,,s03cq01ba,,,missing_a,non_disponible,0.85,données non disponible,comment NA: 'donnees non',,
+d39a071c29834a96984b1ba15e8ff816,88-58-72-82,s03aq05a,4,,s03aq05aa,12,,missing_a,non_disponible,0.85,données non disponible,comment NA: 'donnees non',,
+1bd7a80a86f54f4483957d40dd86e98a,88-41-07-59,localites,1,1,s01bq01d,14,,missing_a,non_disponible,0.85,données non disponible,comment NA: 'donnees non',,
+d4a03a77e1184add96643e894847563d,60-38-91-81,s03aq03,3,,s03aq03b,108724745,5000000000.0,replace,milliards_approx,0.9,5 millard,5.0 x 1e+09,,
+1bd7a80a86f54f4483957d40dd86e98a,88-41-07-59,,,,@@Completed,,,missing_a,non_disponible,0.85,"""Incomplete; Mr Sow m'a dit que les autres données ne sera pas disponible """,comment NA: 'pas disponible',,
+0547355f1948487abe40aab01ee4f1cf,04-77-25-66,s02cq01a,1,,s02cq01aa,0,,missing_a,non_disponible,0.85,non renseigne,comment NA: 'non renseigne',,
+0547355f1948487abe40aab01ee4f1cf,04-77-25-66,s02cq01a,4,,s02cq01aa,0,,missing_a,non_disponible,0.85,non renseigne,comment NA: 'non renseigne',,
+1bd7a80a86f54f4483957d40dd86e98a,88-41-07-59,,,,@@Completed,,,missing_a,non_disponible,0.85,"""Incomplete; Mr Sow m'a dit que les autres données ne sera pas disponible """,comment NA: 'pas disponible',,
+7000620ac80640d8a90bc8c12829d9a5,28-58-76-93,typesProdDepots,1,,s02aq01_3c,,,missing_a,non_disponible,0.85,N/A,comment NA: 'n/a',pct,2.75
+0547355f1948487abe40aab01ee4f1cf,04-77-25-66,categoriesComptes,2,,s01bq03ab,0,,missing_a,non_disponible,0.85,non renseigne,comment NA: 'non renseigne',count_or_unknown,0.0
+a91e6a0902074c348fcbe7f9e2006c06,24-80-54-59,s04aq01,5,,s04aq01a,7,7640872027.0,replace,valeurs_brutes,0.9,7640872027,brut 7640872027 (current=7 -> apurement vraisemblable),,
+35ff854be01e44e785451213ff8c45ab,57-61-88-56,,,,s02aq03_10,,,missing_a,non_disponible,0.85,non renseigné,comment NA: 'non renseigne',,
+0547355f1948487abe40aab01ee4f1cf,04-77-25-66,s04aq06c,7,,s04aq06ca,0,,missing_a,non_disponible,0.85,non disponible,comment NA: 'non disponible',,
+6841faa99d2c4ecc9ce4f264fff687d5,36-85-54-63,s07bq02c,1,,s07bq02ca,0,44666213231.0,replace,phrase_montant,0.9,Montant 44666213231,phrase->44666213231 (current=0 -> apurement vraisemblable),,
+6841faa99d2c4ecc9ce4f264fff687d5,36-85-54-63,s07bq02c,2,,s07bq02ca,0,26318234211.0,replace,valeurs_brutes,0.9,26318234211,brut 26318234211 (current=0 -> apurement vraisemblable),,
+6841faa99d2c4ecc9ce4f264fff687d5,36-85-54-63,s07bq02c,3,,s07bq02ca,0,41752547053.0,replace,phrase_montant,0.9,Montant 41752547053,phrase->41752547053 (current=0 -> apurement vraisemblable),,
+260914b7f2e243138e761905d051c27c,06-67-58-48,typesProdDepots,3,,s02aq01_2b,5.0,5.0,replace,taux_pct,0.9,5%annuel,taux % explicit (5.0%),pct,3.5
+260914b7f2e243138e761905d051c27c,06-67-58-48,,,,s02aq03_23c,,,missing_a,non_disponible,0.85,ça n’existe pas,comment NA: 'n'existe pas',,
+260914b7f2e243138e761905d051c27c,06-67-58-48,s02cq02a,99,,s02cq02aa,0,,missing_a,non_disponible,0.85,pas de données hors bilan,comment NA: 'pas de donnees',,
+260914b7f2e243138e761905d051c27c,06-67-58-48,s05bq01_2a,99,,s05bq01_2aa,15,38.65,replace,taux_pct,0.85,"38,65%",taux % explicit (38.65%),count_or_unknown,11.5
+260914b7f2e243138e761905d051c27c,06-67-58-48,s05bq01_2a,99,,s05bq01_2ac,8,25.82,replace,taux_pct,0.85,"25,82%",taux % explicit (25.82%),pct_or_count_small,6.5
+35ff854be01e44e785451213ff8c45ab,57-61-88-56,,,,s05aq04,,,missing_a,non_disponible,0.85,non renseigné,comment NA: 'non renseigne',,
+35ff854be01e44e785451213ff8c45ab,57-61-88-56,,,,s05aq06,,,missing_a,non_disponible,0.85,non renseigné,comment NA: 'non renseigne',,
+35ff854be01e44e785451213ff8c45ab,57-61-88-56,,,,s05aq08,,,missing_a,non_disponible,0.85,non renseigné,comment NA: 'non renseigne',,
+35ff854be01e44e785451213ff8c45ab,57-61-88-56,,,,s05aq11,,,missing_a,non_disponible,0.85,non renseigné,comment NA: 'non renseigne',,
+0042999ada5d4078a288d77c67f5f926,98-93-20-87,s02aq03_9_R,15,,s02aq03_9a,17,17301200232.0,replace,valeurs_brutes,0.9,17301200232,brut 17301200232 (current=17 -> apurement vraisemblable),year_or_value,2670240.0
+0042999ada5d4078a288d77c67f5f926,98-93-20-87,s02aq03_9_R,15,,s02aq03_9b,24,24991474205.0,replace,valeurs_brutes,0.9,24991474205,brut 24991474205 (current=24 -> apurement vraisemblable),year_or_value,7688065.0
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s02aq03_9_R,19,,s02aq03_9b,152,34171760222.0,replace,valeurs_brutes,0.9,34171760222,brut 34171760222 (current=152 -> apurement vraisemblable),year_or_value,7688065.0
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s02aq03_9_R,5,,s02aq03_9a,108,4035976776.0,replace,valeurs_brutes,0.9,4035976776,brut 4035976776 (current=108 -> apurement vraisemblable),year_or_value,2670240.0
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s02aq03_9_R,5,,s02aq03_9b,152,5569867235.0,replace,valeurs_brutes,0.9,5569867235,brut 5569867235 (current=152 -> apurement vraisemblable),year_or_value,7688065.0
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s02aq03_9_R,1,,s02aq03_9a,108,5758286621.0,replace,valeurs_brutes,0.9,5758286621,brut 5758286621 (current=108 -> apurement vraisemblable),year_or_value,2670240.0
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s02aq03_9_R,1,,s02aq03_9b,152,8989144425.0,replace,valeurs_brutes,0.9,8989144425,brut 8989144425 (current=152 -> apurement vraisemblable),year_or_value,7688065.0
+6841faa99d2c4ecc9ce4f264fff687d5,36-85-54-63,categoriesComptes,1,,s01bq03ab,0,,missing_a,non_disponible,0.85,"""Données non disponible """,comment NA: 'donnees non',count_or_unknown,0.0
+d3b7705ac6ff4018b86ca420697ce55c,56-08-46-64,s05bq01_4b,1,,s05bq01_4ba,0,9263710010.0,replace,valeurs_brutes,0.9,9 263 710 010,brut 9263710010 (current=0 -> apurement vraisemblable),count_or_unknown,0.0
+d3b7705ac6ff4018b86ca420697ce55c,56-08-46-64,s05bq01_4b,99,,s05bq01_4ba,0,9263710010.0,replace,valeurs_brutes,0.9,9 263 710 010,brut 9263710010 (current=0 -> apurement vraisemblable),count_or_unknown,0.0
+260914b7f2e243138e761905d051c27c,06-67-58-48,,,,s05bq01_5a,,,missing_a,non_disponible,0.85,pas de donnees pour cetttepartie,comment NA: 'pas de donnees',,
+c746ea250b01487381532b0cdba96594,34-67-28-75,s02aq02_2,1,,s02aq02_2a,99.0,,missing_a,non_disponible,0.85,"""Données Non disponible """,comment NA: 'donnees non',,
+c746ea250b01487381532b0cdba96594,34-67-28-75,s02aq02_2,2,,s02aq02_2a,99.0,,missing_a,non_disponible,0.85,Données Non disponible 99,comment NA: 'donnees non',,
+c746ea250b01487381532b0cdba96594,34-67-28-75,s02aq02_2,3,,s02aq02_2a,99.0,,missing_a,non_disponible,0.85,Données Non disponible 99,comment NA: 'donnees non',,
+c746ea250b01487381532b0cdba96594,34-67-28-75,s02aq02_2,99,,s02aq02_2a,99.0,,missing_a,non_disponible,0.85,Données Non disponible 99,comment NA: 'donnees non',,
+bebb60ac62df4593ad71880e0ca90036,21-76-10-63,categoriesClients,1,,s01bq03ca,,,missing_a,non_disponible,0.85,Non disponible,comment NA: 'non disponible',count_or_unknown,240.0
+d3e150b273db4d3baee01d1fc1571ec3,23-78-32-80,,,,s01aq20,,,missing_a,non_disponible,0.85,non renseigné,comment NA: 'non renseigne',,
+d3e150b273db4d3baee01d1fc1571ec3,23-78-32-80,,,,s08cq01,,,missing_a,non_disponible,0.85,non renseigné,comment NA: 'non renseigne',,
+d3e150b273db4d3baee01d1fc1571ec3,23-78-32-80,,,,s08cq05,,,missing_a,non_disponible,0.85,non renseigné,comment NA: 'non renseigne',,
+35ff854be01e44e785451213ff8c45ab,57-61-88-56,,,,s02aq03_27,,,missing_a,non_disponible,0.85,non renseigné,comment NA: 'non renseigne',,
+c22d2ce4578847e39e0b311b6dd5fe2b,55-67-05-68,s02cq01a,1,,s02cq01aa,0,,missing_a,non_disponible,0.85,pas de données hors bilan,comment NA: 'pas de donnees',,

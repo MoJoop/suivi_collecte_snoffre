@@ -1,0 +1,1189 @@
+interview__id,interview_key,roster,variable,comment,semantic_category,redirected_to,confidence,action_suggested,reasoning
+1bd7a80a86f54f4483957d40dd86e98a,88-41-07-59,,s02aq03_13a,0,noise,,0.95,ignore,Texte trop court ou vide.
+1bd7a80a86f54f4483957d40dd86e98a,88-41-07-59,,s02aq03_13b,0,noise,,0.95,ignore,Texte trop court ou vide.
+7a7f48cf49fb46b185f4faac2a4ed608,00-86-34-91,,s02aq03_13b,0,noise,,0.95,ignore,Texte trop court ou vide.
+fdb251ca222c4de9b29925f7d6dd2543,75-76-03-10,,s02aq03_13b,o,noise,,0.95,ignore,Texte trop court ou vide.
+7a7f48cf49fb46b185f4faac2a4ed608,00-86-34-91,,s02aq03_13c,0,noise,,0.95,ignore,Texte trop court ou vide.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,,s02aq03_13c,0,noise,,0.95,ignore,Texte trop court ou vide.
+fdb251ca222c4de9b29925f7d6dd2543,75-76-03-10,,s02aq03_13c,o,noise,,0.95,ignore,Texte trop court ou vide.
+1bd7a80a86f54f4483957d40dd86e98a,88-41-07-59,,s02aq03_13d,0,noise,,0.95,ignore,Texte trop court ou vide.
+1bd7a80a86f54f4483957d40dd86e98a,88-41-07-59,,s02aq03_13e,0,noise,,0.95,ignore,Texte trop court ou vide.
+1bd7a80a86f54f4483957d40dd86e98a,88-41-07-59,,s02aq03_13f,0,noise,,0.95,ignore,Texte trop court ou vide.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,,s02aq03_31c,non,noise,,0.95,ignore,Texte trop court ou vide.
+e21b0d0949ae4cf1988476bf5524a438,09-99-16-11,s04cq01,s04cq01e,%,noise,,0.95,ignore,Texte trop court ou vide.
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,s05bq01_4bb,3,noise,,0.95,ignore,Texte trop court ou vide.
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,s05bq01_5ba,9,noise,,0.95,ignore,Texte trop court ou vide.
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,s05bq01_5bb,%,noise,,0.95,ignore,Texte trop court ou vide.
+810cadc0b94a475faeca4f898f05317c,21-17-01-62,,s06q07,0,noise,,0.95,ignore,Texte trop court ou vide.
+0042999ada5d4078a288d77c67f5f926,98-93-20-87,,s09q02a,76,noise,,0.95,ignore,Texte trop court ou vide.
+47bd7c9257dd46c19a98d4756b34e559,93-34-88-78,,s09q02b,33,noise,,0.95,ignore,Texte trop court ou vide.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,categoriesComptes,s01bq03ab,pas d’extraction,technical_issue,,0.85,flag_for_recall,Probleme technique : 'extraction'.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s01bq04,s01bq04ab,""" problèmes extraction """,technical_issue,,0.85,flag_for_recall,Probleme technique : 'extraction'.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s01bq04,s01bq04ab,"""Problème extraction """,technical_issue,,0.85,flag_for_recall,Probleme technique : 'extraction'.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s01bq04,s01bq04bb,"""problème extraction """,technical_issue,,0.85,flag_for_recall,Probleme technique : 'extraction'.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s01bq04,s01bq04ca,"""problème extraction """,technical_issue,,0.85,flag_for_recall,Probleme technique : 'extraction'.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s01bq04,s01bq04ca,"""problème extraction """,technical_issue,,0.85,flag_for_recall,Probleme technique : 'extraction'.
+8973001ec3754edbb481a324d0571bb9,73-80-80-97,s01bq04,s01bq04cb,Problème extraction d’âge,technical_issue,,0.85,flag_for_recall,Probleme technique : 'extraction'.
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,typesProdDepots,s02aq01_2a,"""il n’ ya pas de duree """,not_collected,,0.85,mark_missing_b,Modalite 'il n'y a pas de X' non prevue dans le CAPI.
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,typesProdDepots,s02aq01_2a,il n’ya pas de duree,not_collected,,0.85,mark_missing_b,Modalite 'il n'y a pas de X' non prevue dans le CAPI.
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,,s02aq03_10,il n’ya pas de credits siocaux,not_collected,,0.85,mark_missing_b,Modalite 'il n'y a pas de X' non prevue dans le CAPI.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02cq01b,s02cq01ba,"""Problème extraction """,technical_issue,,0.85,flag_for_recall,Probleme technique : 'extraction'.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02cq01c,s02cq01ca,"""Problème extraction """,technical_issue,,0.85,flag_for_recall,Probleme technique : 'extraction'.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02cq01c,s02cq01ca,"""Problème extraction """,technical_issue,,0.85,flag_for_recall,Probleme technique : 'extraction'.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02cq01c,s02cq01ca,"""Problème extraction """,technical_issue,,0.85,flag_for_recall,Probleme technique : 'extraction'.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02cq03b,s02cq03ba,"""Problème extraction """,technical_issue,,0.85,flag_for_recall,Probleme technique : 'extraction'.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02cq03b,s02cq03ba,"""Problème extraction """,technical_issue,,0.85,flag_for_recall,Probleme technique : 'extraction'.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02cq03b,s02cq03ba,"""Problème extraction """,technical_issue,,0.85,flag_for_recall,Probleme technique : 'extraction'.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02cq03c,s02cq03ca,"""Problème extraction """,technical_issue,,0.85,flag_for_recall,Probleme technique : 'extraction'.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02cq03c,s02cq03ca,"""Problème extraction """,technical_issue,,0.85,flag_for_recall,Probleme technique : 'extraction'.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02cq03c,s02cq03ca,"""Problème extraction """,technical_issue,,0.85,flag_for_recall,Probleme technique : 'extraction'.
+d7d28200019e4200871ef819b83a077a,76-25-61-29,s03aq01_1,s03aq01_1a,"""Problème extraction """,technical_issue,,0.85,flag_for_recall,Probleme technique : 'extraction'.
+7ea8bfed949b41818f07d725fcebee8e,09-92-95-52,s05bq01_2b,s05bq01_2ba,"""problème extraction """,technical_issue,,0.85,flag_for_recall,Probleme technique : 'extraction'.
+7ea8bfed949b41818f07d725fcebee8e,09-92-95-52,s05bq01_2b,s05bq01_2ba,"""problème extraction """,technical_issue,,0.85,flag_for_recall,Probleme technique : 'extraction'.
+7ea8bfed949b41818f07d725fcebee8e,09-92-95-52,s05bq01_2b,s05bq01_2ba,"""Problème extraction """,technical_issue,,0.85,flag_for_recall,Probleme technique : 'extraction'.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s05bq01_3b,s05bq01_3ba,"""Problème extraction """,technical_issue,,0.85,flag_for_recall,Probleme technique : 'extraction'.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s05bq01_3b,s05bq01_3ba,"""Problème extraction """,technical_issue,,0.85,flag_for_recall,Probleme technique : 'extraction'.
+7ea8bfed949b41818f07d725fcebee8e,09-92-95-52,s05bq01_3b,s05bq01_3ba,"""Problème extraction """,technical_issue,,0.85,flag_for_recall,Probleme technique : 'extraction'.
+7ea8bfed949b41818f07d725fcebee8e,09-92-95-52,s05bq01_3b,s05bq01_3ba,"""Problème extraction """,technical_issue,,0.85,flag_for_recall,Probleme technique : 'extraction'.
+7ea8bfed949b41818f07d725fcebee8e,09-92-95-52,s05bq01_3b,s05bq01_3ba,"""Problème extraction """,technical_issue,,0.85,flag_for_recall,Probleme technique : 'extraction'.
+8973001ec3754edbb481a324d0571bb9,73-80-80-97,s08aq02,s08aq02d,Pas moyen extraction,technical_issue,,0.85,flag_for_recall,Probleme technique : 'extraction'.
+8ce8af1d7afc4f98a000efd6a7863799,62-66-81-01,s05cq02_4,s05cq02_4a,Non disponibles,not_collected,,0.8,mark_missing_b,Donnee non collectee : 'non disponible'.
+8ce8af1d7afc4f98a000efd6a7863799,62-66-81-01,s05cq02_4,s05cq02_4a,Non disponibles,not_collected,,0.8,mark_missing_b,Donnee non collectee : 'non disponible'.
+8ce8af1d7afc4f98a000efd6a7863799,62-66-81-01,s05cq02_4,s05cq02_4a,Non disponibles,not_collected,,0.8,mark_missing_b,Donnee non collectee : 'non disponible'.
+8ce8af1d7afc4f98a000efd6a7863799,62-66-81-01,s05cq02_5,s05cq02_5_autre,Données pas disponibles,not_collected,,0.8,mark_missing_b,Donnee non collectee : 'pas dispo'.
+8ce8af1d7afc4f98a000efd6a7863799,62-66-81-01,s05cq02_5,s05cq02_5a,Données pas disponibles,not_collected,,0.8,mark_missing_b,Donnee non collectee : 'pas dispo'.
+7eaa464a8d464b0e9f99f0401df019bd,11-55-87-60,,s01aq08,"""Ils n'ont pas de siège dans tout les 14 regions mais ils se déplacent dans tous les régions """,redirect,SIEGE,0.65,route_to:SIEGE,"Institution SIEGE mentionnee, redirection probable."
+a4e8116ccf0a4cb4b28aa5293e740a0b,30-44-04-15,localites,s01bq01b,siege senegal,redirect,SIEGE,0.65,route_to:SIEGE,"Institution SIEGE mentionnee, redirection probable."
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,categoriesClients,s01bq03aa,"""Groupement """,redirect,GROUPE,0.65,route_to:GROUPE,"Institution GROUPE mentionnee, redirection probable."
+896707e399e04b4eafe874d62eeea502,12-76-84-68,s01bq04,s01bq04ad,"ces 80 regroupe ( PME, Grande Entreprises)",redirect,GROUPE,0.65,route_to:GROUPE,"Institution GROUPE mentionnee, redirection probable."
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s01bq04,s01bq04ae,"""Groupement """,redirect,GROUPE,0.65,route_to:GROUPE,"Institution GROUPE mentionnee, redirection probable."
+03c3a1eeac30469c9f970d5bb810583b,84-69-25-76,s01bq04,s01bq04ae,les groupement,redirect,GROUPE,0.65,route_to:GROUPE,"Institution GROUPE mentionnee, redirection probable."
+a48b50bf71a742f7b7e5c712b7b9882d,22-63-77-20,s01bq04,s01bq04ae,PME Groupement de femmes,redirect,GROUPE,0.65,route_to:GROUPE,"Institution GROUPE mentionnee, redirection probable."
+a33a0dbbe2d64ed1890bec7f24ce13e6,45-70-58-93,typesProdDepots,s02aq01_2a,"""Durée variable """,redirect,RIA,0.65,route_to:RIA,"Institution RIA mentionnee, redirection probable."
+a33a0dbbe2d64ed1890bec7f24ce13e6,45-70-58-93,typesProdDepots,s02aq01_2b,"""3,5 c’est variable """,redirect,RIA,0.65,route_to:RIA,"Institution RIA mentionnee, redirection probable."
+a33a0dbbe2d64ed1890bec7f24ce13e6,45-70-58-93,typesProdDepots,s02aq01_2b,"""c,est variable """,redirect,RIA,0.65,route_to:RIA,"Institution RIA mentionnee, redirection probable."
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,,s02aq03_18c,1 000 000 par membre /5 000 000 par groupement,redirect,GROUPE,0.65,route_to:GROUPE,"Institution GROUPE mentionnee, redirection probable."
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s07bq02b,s07bq02ba,Small world,redirect,SMALL WORLD,0.65,route_to:SMALL WORLD,"Institution SMALL WORLD mentionnee, redirection probable."
+1bd7a80a86f54f4483957d40dd86e98a,88-41-07-59,s07bq02b,s07bq02ba,"""BOA Express """,redirect,BOA,0.65,route_to:BOA,"Institution BOA mentionnee, redirection probable."
+1bd7a80a86f54f4483957d40dd86e98a,88-41-07-59,s07bq02b,s07bq02ba,"""Orange Money """,redirect,ORANGE MONEY,0.65,route_to:ORANGE MONEY,"Institution ORANGE MONEY mentionnee, redirection probable."
+1bd7a80a86f54f4483957d40dd86e98a,88-41-07-59,s07bq02b,s07bq02ba,Wave Nombre = 12284,redirect,WAVE,0.65,route_to:WAVE,"Institution WAVE mentionnee, redirection probable."
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s07bq02b,s07bq02ba,"""orange Money """,redirect,ORANGE MONEY,0.65,route_to:ORANGE MONEY,"Institution ORANGE MONEY mentionnee, redirection probable."
+d7f94e063fdc4be095e990a94dce3c95,28-57-87-70,s07bq02b,s07bq02ba,Orange Money,redirect,ORANGE MONEY,0.65,route_to:ORANGE MONEY,"Institution ORANGE MONEY mentionnee, redirection probable."
+d3b7705ac6ff4018b86ca420697ce55c,56-08-46-64,s07bq02b,s07bq02ba,pas de western union,redirect,WESTERN UNION,0.65,route_to:WESTERN UNION,"Institution WESTERN UNION mentionnee, redirection probable."
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s07bq02b,s07bq02ba,wave digital,redirect,WAVE,0.65,route_to:WAVE,"Institution WAVE mentionnee, redirection probable."
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s07bq02b,s07bq02ba,orange money,redirect,ORANGE MONEY,0.65,route_to:ORANGE MONEY,"Institution ORANGE MONEY mentionnee, redirection probable."
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s07bq02b,s07bq02bb,il ne font pas moneygram,redirect,MONEYGRAM,0.65,route_to:MONEYGRAM,"Institution MONEYGRAM mentionnee, redirection probable."
+1bd7a80a86f54f4483957d40dd86e98a,88-41-07-59,s07bq02b,s07bq02bb,Wave Montant=23171920540,redirect,WAVE,0.65,route_to:WAVE,"Institution WAVE mentionnee, redirection probable."
+1bd7a80a86f54f4483957d40dd86e98a,88-41-07-59,s07bq02b,s07bq02bc,Wave Nombre Envoyées - 5188,redirect,WAVE,0.65,route_to:WAVE,"Institution WAVE mentionnee, redirection probable."
+1bd7a80a86f54f4483957d40dd86e98a,88-41-07-59,s07bq02b,s07bq02bd,Wave Montant Envoyées - 1218792830,redirect,WAVE,0.65,route_to:WAVE,"Institution WAVE mentionnee, redirection probable."
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s07bq02c,s07bq02ca,small world,redirect,SMALL WORLD,0.65,route_to:SMALL WORLD,"Institution SMALL WORLD mentionnee, redirection probable."
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s07bq02c,s07bq02ca,"""Orange Money """,redirect,ORANGE MONEY,0.65,route_to:ORANGE MONEY,"Institution ORANGE MONEY mentionnee, redirection probable."
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s07bq02c,s07bq02ca,orange money,redirect,ORANGE MONEY,0.65,route_to:ORANGE MONEY,"Institution ORANGE MONEY mentionnee, redirection probable."
+fdb251ca222c4de9b29925f7d6dd2543,75-76-03-10,,@@Completed,"""L'institution à commencer à faire des crédits en 2025 """,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+5d2ec09d64354b818dd31de5667cd6ac,14-49-09-38,,@@Completed,ils ont demarre leur activite le 16 fevrier 2025,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+de19bbd8bebf4eac9603474557ee43e5,41-94-80-29,,@@Completed,"""Entretien terminé avec succès """,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+ba586f2646924b1197c8e1024649aaec,80-73-29-65,,@@Completed,"""Entretien terminé avec succès """,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+47bd7c9257dd46c19a98d4756b34e559,93-34-88-78,,@@Completed,"""Entretien terminé avec succès """,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+8973001ec3754edbb481a324d0571bb9,73-80-80-97,,@@Completed,"""Entretien terminé avec succès """,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,,@@Completed,"""Entretien terminé avec succès """,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+8ce8af1d7afc4f98a000efd6a7863799,62-66-81-01,,@@Completed,"""Entretien terminé avec succès """,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+7ea8bfed949b41818f07d725fcebee8e,09-92-95-52,,@@Completed,"""Entretien terminé avec succès """,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+d7d28200019e4200871ef819b83a077a,76-25-61-29,,@@Completed,"""Entretien terminé avec succès """,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+e1e4c779471943468b300fbfce55de9d,71-45-46-07,,s01aq08,"En le regroupant sur 3 zones( zone centre, zone nord, et zone sud)",business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+130c28d044cd4a6f8064b675d375ded9,36-02-32-49,localites,s01bq01g,ils n’ont pas les donnees par region mais le total 273586,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+b6b24e155fe7435dacb78ca080abb493,98-70-02-77,localites,s01bq01g,"""c’est pour les 3 régions d’intervention """,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+130c28d044cd4a6f8064b675d375ded9,36-02-32-49,localites,s01bq01h,ils n’ont pas les donnees par region mais le total senegal 172961,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+d39a071c29834a96984b1ba15e8ff816,88-58-72-82,categoriesClients,s01bq03ca,"les 39 c'est le nombre des clients ( Autre Assurance Caution 32, responsabilité civile 1, santé 3",business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+8973001ec3754edbb481a324d0571bb9,73-80-80-97,s01bq04,s01bq04ab,"""655 c'est le montant global cumule de PME Producteur grandes entreprises """,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+8973001ec3754edbb481a324d0571bb9,73-80-80-97,s01bq04,s01bq04bc,655 est le cumul de grandes entreprises et autres,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+dd01cbd6f1e241deae143121ab10cb0c,94-98-19-35,s01bq04,s01bq04cf,Autes numéros erronés et Âges indisponibles 100089,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+06b2569a3c234f18b182866619db78c4,54-87-19-89,s02aq03_01,s02aq03_01a,Marge de 21 avec une durée de 24 mois,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,,s02aq03_12a,"""Nous n’accordons pas de crédit """,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+35ff854be01e44e785451213ff8c45ab,57-61-88-56,,s02aq03_12a,toutes les parties qui ont 0 ou 1 sont non applicable,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,,s02aq03_13a,"""pour les montants plafond et plancher c'est 0 partout mais y'a un problème avec l'application """,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,,s02aq03_13b,erreur d'application mais c'est 0,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+abf217cf2a9c4ef09d66a995adf316a8,49-53-60-81,,s02aq03_13c,"""c'est 0 parce que quand tu met """,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+1bd7a80a86f54f4483957d40dd86e98a,88-41-07-59,,s02aq03_13c,erreur d'application mais partout c'est 0,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,,s02aq03_13c,erreur d'application mais c'est 0,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+06b2569a3c234f18b182866619db78c4,54-87-19-89,,s02aq03_13c,""" erreur d'application mais c'est 0 """,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,,s02aq03_15d,12 a 36 mois pour le credit equipement agricole,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,,s02aq03_18b,"""erreur d'application mais c'est 0 """,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+abf217cf2a9c4ef09d66a995adf316a8,49-53-60-81,,s02aq03_18b,"""erreur d'application mais c'est 0 """,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,,s02aq03_23c,selon besoin limité au ratio de9 limitation sur une signature,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+d687f27ac2624d5f8304f07a241f63f2,05-92-64-57,,s02aq03_8,selon le cycle de vie du credit qui peut aller jusqu’a 36 mois,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,,s02aq03_8,"""12 à 24 mois et plus de 36 mois """,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,,s02aq03_9,il on pas les détails Encours de crédits pour chaqu'un. Mais il l'on en global Particulier: 2576000000; Grandes Entreprises: 124214000000,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_9_R,s02aq03_9a,Le montant pour l’année 2023 est de 23734060531,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_9_R,s02aq03_9a,le montant pour l’année 2023 est: 17984099642,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_9_R,s02aq03_9a,Le montant pour l’année 2023 est: 150708955129,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_9_R,s02aq03_9a,Le montant pour l’année 2023 est: 3473748721,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_9_R,s02aq03_9a,Le montant pour l’année 2023 est: 5366733055,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_9_R,s02aq03_9a,Le montant pour l’année 2023 est : 22557778372,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_9_R,s02aq03_9a,Le montant pour l’année 2023 est: 53067383929,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_9_R,s02aq03_9a,Le montant pour l’année 2023:  37297899398,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_9_R,s02aq03_9a,Le montant pour l’année 2023: 41272885944,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_9_R,s02aq03_9a,Le montant pour l’année 2023: 26281790436,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_9_R,s02aq03_9a,Le montant pour l’année 2023: 6901156696,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_9_R,s02aq03_9a,Le montant pour l’année 2023: 18853207185,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_9_R,s02aq03_9a,Le montant pour l’année 2023: 320227940929,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_9_R,s02aq03_9a,Le montant pour l’année 2023: 2905626818,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_9_R,s02aq03_9a,Le montant pour l’année 2023: 5634466890,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+7ea8bfed949b41818f07d725fcebee8e,09-92-95-52,s02aq03_9_R,s02aq03_9a,Nous ne faisons pas de crédits,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_9_R,s02aq03_9b,le montant pour l’année 2024 est de : 22746149803,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_9_R,s02aq03_9b,le montant pour l’année 2024 est de : 18364496142,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_9_R,s02aq03_9b,Le montant pour l’année 2024 est : 143219766414,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_9_R,s02aq03_9b,Le montant pour l’année 2024 est : 2265632063,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_9_R,s02aq03_9b,Le montant pour l’année 2024 est: 547152573,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_9_R,s02aq03_9b,Le montant pour l’année 2024 est : 11370854915,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_9_R,s02aq03_9b,Le montant pour l’année 2024 est: 30743915842,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_9_R,s02aq03_9b,Le montant pour l’année 2024: 45498206190,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_9_R,s02aq03_9b,Le  montant pour l’année 2024: 38378409227,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_9_R,s02aq03_9b,Le montant pour l’année 2024: 18855491193,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_9_R,s02aq03_9b,Le montant pour l’année 2024: 7802892994,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_9_R,s02aq03_9b,Le montant pour l’année 2024: 26388046109,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_9_R,s02aq03_9b,Le montant pour l’année 2024: 380688261377,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_9_R,s02aq03_9b,Le montant pour l’année 2024: 4009827052,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_9_R,s02aq03_9b,Le montant pour l’année 2024: 3631671098,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_9_R,s02aq03_9b,Le montant pour l’année 2024: 2524820289,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+06b2569a3c234f18b182866619db78c4,54-87-19-89,s02aq03_9_R,s02aq03_9b,c'est le montant Encours de crédits de 2022 /2025,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+b8a4765bcbf8453592c303940dd66b34,21-39-49-29,s02cq02a,s02cq02ab,"Total des trois regions Dakar, Diourbel et Thies 1945568088,09",business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+a6c05febbefd4553be7e2ca9d9f9ed62,10-84-41-71,s03aq01_1,s03aq01_1h,"""ils n’ont  pas categoriser  les types de contrats donc il ne dispose pas des donnees statistiques par categorie il a donne que le montant global qui est de 6171455752 """,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+a6c05febbefd4553be7e2ca9d9f9ed62,10-84-41-71,s03aq01_1,s03aq01_1h,il n’ont les statistiques par categorie juste le montant total 8622679771,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+a6c05febbefd4553be7e2ca9d9f9ed62,10-84-41-71,s03aq02a,s03aq02b,""" il dispose que les montants globaux 6171455752""",business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+a6c05febbefd4553be7e2ca9d9f9ed62,10-84-41-71,s03aq02a,s03aq02b,8622679771 c’est le montant global,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s04aq06c,s04aq06ca,Nombre total de transferts émis 1248,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s04aq06c,s04aq06ca,Nombre total de transferts émis en 2023- 15661,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s04aq06c,s04aq06ca,Nombre total de transferts émis en 2023 -4296,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s04aq06c,s04aq06cb,valeurs en 2023 émis 4272097072,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s04aq06c,s04aq06cb,valeurs en 2023 émis 4165493194,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s04aq06c,s04aq06cc,Nombre total de transferts émis en 2024 23970,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s04aq06c,s04aq06cc,Nombre total de transferts émis en 2024 -16181,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s04aq06c,s04aq06cc,Nombre total de transferts en 2024 émis 8241,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s04aq06c,s04aq06cd,valeurs en 2024 émis 1107026735,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s04aq06c,s04aq06cd,valeurs en 2024 émis 5203948595,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s04aq06c,s04aq06cd,valeurs en 2024 émis 31839440487,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_1b,s05bq01_1ba,Particuliers 53553295565 / Autre 69369619743,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05cq02_4,s05cq02_4a,le numero de l’institution etait confondu avec le numero vert de Xbet et il a ete change il y’a 2 mois et depuis il n’y’a pas eu de reclamation,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,,s06q07,24 à 36 mois et plus de 36 mois,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+b8a4765bcbf8453592c303940dd66b34,21-39-49-29,s07aq01b,s07aq01bd,5850/ope  (offre publique d’echange ),business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+b8a4765bcbf8453592c303940dd66b34,21-39-49-29,s07aq01c,s07aq01cd,23400/ ope ( offre publique d’echange),business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+8973001ec3754edbb481a324d0571bb9,73-80-80-97,s08aq06a,s08aq06ab,On n’à pas d’opérations en 2024,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,,s09q02a,Marie Celestine Biagui Responsable risques et monitoring 777379561,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+0c9a3f6c451f48509914e8f37c5a9759,64-86-43-84,,s09q02a,SEYDINA ISSA DIONE 77525 73 57,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+b32054a0c45f416ba791c34d128934d0,31-89-67-46,,s09q02a,"""SAMBA SIDIBE AUDITEUR INTERNE  78 134 46 45 """,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+a4b4fb062a044355a5e8392f13cd33af,13-92-30-16,,s09q02a,SEYDINA ISSA DIONE 77 525 73 57,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+35ff854be01e44e785451213ff8c45ab,57-61-88-56,,s09q02a,BABACAR KANE  Adjoint au Directeur du Réseau 77 110 11 66,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+cc416278f13d4a12ad6db60ba365079a,76-97-72-89,,s09q02a,NDEYE THIAW MANAGING PARTNER 77 798 07 93,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+d3e150b273db4d3baee01d1fc1571ec3,23-78-32-80,,s09q02a,INGRID ASECNA OFFICE MANAGER 77 013 87 61,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+8ce8af1d7afc4f98a000efd6a7863799,62-66-81-01,,s09q02b,NUMÉRO DE TÉLÉPHONE : 772570035,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+35ff854be01e44e785451213ff8c45ab,57-61-88-56,,s09q02b,BABACAR DIOUCK Directeur de la zone 1A 77 922 96 48,business_context,,0.55,keep_as_note,Commentaire metier long sans signal d'action automatique.
+eb9d19444311487c809c5276dba0a382,08-84-79-60,,@@Completed,RAS,noise,,0.5,ignore,Aucun signal exploitable detecte.
+a33a0dbbe2d64ed1890bec7f24ce13e6,45-70-58-93,,@@Completed,RAS,noise,,0.5,ignore,Aucun signal exploitable detecte.
+13a080cc300d4ef29c992ed1b5f2fdb8,87-72-23-84,,@@Completed,RAS,noise,,0.5,ignore,Aucun signal exploitable detecte.
+8dfc435b00d34fcb8437152d618f792a,91-99-61-66,,@@Completed,RAS,noise,,0.5,ignore,Aucun signal exploitable detecte.
+b6b24e155fe7435dacb78ca080abb493,98-70-02-77,,@@Completed,RAS,noise,,0.5,ignore,Aucun signal exploitable detecte.
+de19bbd8bebf4eac9603474557ee43e5,41-94-80-29,,@@Completed,"""Aucun problème """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+de19bbd8bebf4eac9603474557ee43e5,41-94-80-29,,@@Completed,RAS,noise,,0.5,ignore,Aucun signal exploitable detecte.
+bffcd4a565ef48bdb8102ddb44438d1f,06-41-42-67,,@@Completed,RAS,noise,,0.5,ignore,Aucun signal exploitable detecte.
+ba586f2646924b1197c8e1024649aaec,80-73-29-65,,@@Completed,RAS,noise,,0.5,ignore,Aucun signal exploitable detecte.
+de19bbd8bebf4eac9603474557ee43e5,41-94-80-29,,@@Completed,RAS,noise,,0.5,ignore,Aucun signal exploitable detecte.
+ba586f2646924b1197c8e1024649aaec,80-73-29-65,,@@Completed,RAS,noise,,0.5,ignore,Aucun signal exploitable detecte.
+de19bbd8bebf4eac9603474557ee43e5,41-94-80-29,,@@Completed,RAS,noise,,0.5,ignore,Aucun signal exploitable detecte.
+47bd7c9257dd46c19a98d4756b34e559,93-34-88-78,,@@Completed,RAS,noise,,0.5,ignore,Aucun signal exploitable detecte.
+8973001ec3754edbb481a324d0571bb9,73-80-80-97,,@@Completed,RAS,noise,,0.5,ignore,Aucun signal exploitable detecte.
+de19bbd8bebf4eac9603474557ee43e5,41-94-80-29,,@@Completed,RAS,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,,@@Completed,"""Entretien terminé succès """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+884a387a912b44e5ae06b6695f01483a,31-85-57-62,,@@Completed,"""il manque certaines détails  """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,,@@Completed,"""Trop disponible """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+2af6885c49f94dd8a4eb4b4a35a402c7,80-64-46-72,,@@Completed,"""ce n'est pas la bonne  """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d7f94e063fdc4be095e990a94dce3c95,28-57-87-70,,creditSpecifique,néant,noise,,0.5,ignore,Aucun signal exploitable detecte.
+35ff854be01e44e785451213ff8c45ab,57-61-88-56,,creditSpecifique,non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+7eaa464a8d464b0e9f99f0401df019bd,11-55-87-60,,s01aq08,"""pour intervenir """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+7636aa68e0724994bd0f50c148a6d80c,95-79-62-42,,s01aq14,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+43ed7145cec842f1a7c361e0c3835687,67-17-08-49,,s01aq18,il on juste l'année 2020,noise,,0.5,ignore,Aucun signal exploitable detecte.
+43ed7145cec842f1a7c361e0c3835687,67-17-08-49,,s01aq20,par décret N 2020-1461,noise,,0.5,ignore,Aucun signal exploitable detecte.
+0547355f1948487abe40aab01ee4f1cf,04-77-25-66,,s01aq26b,milliard,noise,,0.5,ignore,Aucun signal exploitable detecte.
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,,s01aq26c,"17,33",noise,,0.5,ignore,Aucun signal exploitable detecte.
+0547355f1948487abe40aab01ee4f1cf,04-77-25-66,,s01aq26c,milliard,noise,,0.5,ignore,Aucun signal exploitable detecte.
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,,s01aq26d,"14,63",noise,,0.5,ignore,Aucun signal exploitable detecte.
+0547355f1948487abe40aab01ee4f1cf,04-77-25-66,,s01aq26e,milliard,noise,,0.5,ignore,Aucun signal exploitable detecte.
+0aaafa7cbab74b2c833ad7c09e3ba13d,75-76-57-91,s01aq27a,s01aq27aa,plus de 35 ans,noise,,0.5,ignore,Aucun signal exploitable detecte.
+0547355f1948487abe40aab01ee4f1cf,04-77-25-66,s01aq27a,s01aq27aa,on peut l’inditifier,noise,,0.5,ignore,Aucun signal exploitable detecte.
+0aaafa7cbab74b2c833ad7c09e3ba13d,75-76-57-91,s01aq27a,s01aq27ab,plus de 35 ans,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e21b0d0949ae4cf1988476bf5524a438,09-99-16-11,s01aq27a,s01aq27ac,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e21b0d0949ae4cf1988476bf5524a438,09-99-16-11,s01aq27a,s01aq27ac,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e21b0d0949ae4cf1988476bf5524a438,09-99-16-11,s01aq27a,s01aq27ac,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e21b0d0949ae4cf1988476bf5524a438,09-99-16-11,s01aq27a,s01aq27ac,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e40b92817882433d978231fa1d48ecc6,46-75-56-30,,s01aq27ba,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e40b92817882433d978231fa1d48ecc6,46-75-56-30,,s01aq27bb,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,,s01aq27bb,pas de non nationaux,noise,,0.5,ignore,Aucun signal exploitable detecte.
+abf217cf2a9c4ef09d66a995adf316a8,49-53-60-81,localites,s01bq01b,"""1siege """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+1bd7a80a86f54f4483957d40dd86e98a,88-41-07-59,localites,s01bq01b,"""Richard-Toll """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+03c3a1eeac30469c9f970d5bb810583b,84-69-25-76,localites,s01bq01b,le siege,noise,,0.5,ignore,Aucun signal exploitable detecte.
+abf217cf2a9c4ef09d66a995adf316a8,49-53-60-81,localites,s01bq01c,"Dabo , kounkané",noise,,0.5,ignore,Aucun signal exploitable detecte.
+abf217cf2a9c4ef09d66a995adf316a8,49-53-60-81,localites,s01bq01c,"Missira, Moussanar",noise,,0.5,ignore,Aucun signal exploitable detecte.
+abf217cf2a9c4ef09d66a995adf316a8,49-53-60-81,localites,s01bq01c,Nioro,noise,,0.5,ignore,Aucun signal exploitable detecte.
+abf217cf2a9c4ef09d66a995adf316a8,49-53-60-81,localites,s01bq01c,"""Khouguel """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+68327f2386264b0c97708ea167e93498,11-34-18-28,localites,s01bq01c,"""Points services """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+47bd7c9257dd46c19a98d4756b34e559,93-34-88-78,localites,s01bq01e,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+a33a0dbbe2d64ed1890bec7f24ce13e6,45-70-58-93,categoriesClients,s01bq03aa,"""pas """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,categoriesClients,s01bq03aa,il ne peuvent pasl’avoir,noise,,0.5,ignore,Aucun signal exploitable detecte.
+896707e399e04b4eafe874d62eeea502,12-76-84-68,categoriesClients,s01bq03aa,"""il ne peut pas les détailler """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,categoriesClients,s01bq03aa,"""Non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,categoriesClients,s01bq03aa,"""Non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,categoriesClients,s01bq03aa,"""Non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,categoriesClients,s01bq03aa,"""Non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,categoriesClients,s01bq03aa,"""Non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,categoriesClients,s01bq03aa,"""Non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d7f94e063fdc4be095e990a94dce3c95,28-57-87-70,categoriesComptes,s01bq03ab,pas de distinction,noise,,0.5,ignore,Aucun signal exploitable detecte.
+7a7f48cf49fb46b185f4faac2a4ed608,00-86-34-91,categoriesComptes,s01bq03ab,c'est des personnes morales,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e21b0d0949ae4cf1988476bf5524a438,09-99-16-11,categoriesComptes,s01bq03ab,"""ne sais pas """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,categoriesComptes,s01bq03ab,"""Non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,categoriesComptes,s01bq03ab,"""Non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,categoriesComptes,s01bq03ab,"""Non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,categoriesComptes,s01bq03ab,"""Non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,categoriesComptes,s01bq03ab,"""Non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,categoriesComptes,s01bq03ab,"""Non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+03c3a1eeac30469c9f970d5bb810583b,84-69-25-76,categoriesClients,s01bq03ba,"""les femmes beneficiaires """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e21b0d0949ae4cf1988476bf5524a438,09-99-16-11,categoriesComptes,s01bq03bb,"""ne sais pas """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e21b0d0949ae4cf1988476bf5524a438,09-99-16-11,categoriesComptes,s01bq03bb,"""ne sais pas """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+47bd7c9257dd46c19a98d4756b34e559,93-34-88-78,categoriesClients,s01bq03ca,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+47bd7c9257dd46c19a98d4756b34e559,93-34-88-78,categoriesClients,s01bq03ca,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+0042999ada5d4078a288d77c67f5f926,98-93-20-87,categoriesClients,s01bq03ca,36407+6635+397 =43439,noise,,0.5,ignore,Aucun signal exploitable detecte.
+ef6f833b53f5471fa0d2b6a3d69eab10,08-26-38-96,categoriesClients,s01bq03ca,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+ef6f833b53f5471fa0d2b6a3d69eab10,08-26-38-96,categoriesClients,s01bq03ca,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+ef6f833b53f5471fa0d2b6a3d69eab10,08-26-38-96,categoriesClients,s01bq03ca,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+7a7f48cf49fb46b185f4faac2a4ed608,00-86-34-91,categoriesComptes,s01bq03cb,"""PME et Grande Entreprises """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e21b0d0949ae4cf1988476bf5524a438,09-99-16-11,categoriesComptes,s01bq03cb,"""ne sais """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e40b92817882433d978231fa1d48ecc6,46-75-56-30,categoriesComptes,s01bq03cb,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s01bq04,s01bq04aa,"""Non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+03c3a1eeac30469c9f970d5bb810583b,84-69-25-76,s01bq04,s01bq04aa,les femmes,noise,,0.5,ignore,Aucun signal exploitable detecte.
+8973001ec3754edbb481a324d0571bb9,73-80-80-97,s01bq04,s01bq04bb,totaux  655,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s01bq04,s01bq04bb,"""Non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+dd01cbd6f1e241deae143121ab10cb0c,94-98-19-35,s01bq04,s01bq04ca,( 0-14) 158,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s01bq04,s01bq04ca,Non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,s01bq04,s01bq04ca,"""Non défini """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d687f27ac2624d5f8304f07a241f63f2,05-92-64-57,typesProdDepots,s02aq01_2a,selon le delais contractuelle,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d3b7705ac6ff4018b86ca420697ce55c,56-08-46-64,typesProdDepots,s02aq01_2a,Il n’y a pas durée pour ça,noise,,0.5,ignore,Aucun signal exploitable detecte.
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,typesProdDepots,s02aq01_2a,il n’yas pas de duree,noise,,0.5,ignore,Aucun signal exploitable detecte.
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,typesProdDepots,s02aq01_2a,il n’a y’ as pas de duree,noise,,0.5,ignore,Aucun signal exploitable detecte.
+7a7f48cf49fb46b185f4faac2a4ed608,00-86-34-91,typesProdDepots,s02aq01_2a,depends du duré de crédit,noise,,0.5,ignore,Aucun signal exploitable detecte.
+7a7f48cf49fb46b185f4faac2a4ed608,00-86-34-91,typesProdDepots,s02aq01_2a,Durée du crédit,noise,,0.5,ignore,Aucun signal exploitable detecte.
+7a7f48cf49fb46b185f4faac2a4ed608,00-86-34-91,typesProdDepots,s02aq01_2a,"""Durée de vie du compte """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+7a7f48cf49fb46b185f4faac2a4ed608,00-86-34-91,typesProdDepots,s02aq01_2a,"""y'a pas autre """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+7a7f48cf49fb46b185f4faac2a4ed608,00-86-34-91,typesProdDepots,s02aq01_2a,"""erreur """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,typesProdDepots,s02aq01_2a,pas de duree,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,typesProdDepots,s02aq01_2a,pas de duree,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,typesProdDepots,s02aq01_2a,pas de duree,noise,,0.5,ignore,Aucun signal exploitable detecte.
+dd722e99ca674075afd5665edfdb3321,40-40-63-48,typesProdDepots,s02aq01_2a,Non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+fdb251ca222c4de9b29925f7d6dd2543,75-76-03-10,typesProdDepots,s02aq01_2a,"""pas de limite """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,typesProdDepots,s02aq01_2a,pas de dureespecifique,noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,typesProdDepots,s02aq01_2a,pas de durée,noise,,0.5,ignore,Aucun signal exploitable detecte.
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,typesProdDepots,s02aq01_2a,"""pas de duré """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,typesProdDepots,s02aq01_2a,non précisé,noise,,0.5,ignore,Aucun signal exploitable detecte.
+b0e347ebe8df4ab3ac831ae6af6963ba,62-21-08-39,typesProdDepots,s02aq01_2a,Aucune durée n'est fixée.,noise,,0.5,ignore,Aucun signal exploitable detecte.
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,typesProdDepots,s02aq01_2a,"""pas de durée """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,typesProdDepots,s02aq01_2a,"""pas de durée """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,typesProdDepots,s02aq01_2a,"""pas de durée """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,typesProdDepots,s02aq01_2a,"""pas durée """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+6328446f308e46a09dede380220b4ba5,33-54-58-37,typesProdDepots,s02aq01_2a,"""c'est indéterminée """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+1bd7a80a86f54f4483957d40dd86e98a,88-41-07-59,typesProdDepots,s02aq01_2a,"""pas de durée """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+1bd7a80a86f54f4483957d40dd86e98a,88-41-07-59,typesProdDepots,s02aq01_2a,"""pas de durée """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+1bd7a80a86f54f4483957d40dd86e98a,88-41-07-59,typesProdDepots,s02aq01_2a,"""pas de durée """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+1bd7a80a86f54f4483957d40dd86e98a,88-41-07-59,typesProdDepots,s02aq01_2a,"""pas de durée """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+78c3fdf77b56468aab75e52ac0947c9a,45-75-75-84,typesProdDepots,s02aq01_2a,pas de duree,noise,,0.5,ignore,Aucun signal exploitable detecte.
+78c3fdf77b56468aab75e52ac0947c9a,45-75-75-84,typesProdDepots,s02aq01_2a,pas de duree,noise,,0.5,ignore,Aucun signal exploitable detecte.
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,typesProdDepots,s02aq01_2a,"""pas de durée """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,typesProdDepots,s02aq01_2a,"""pas de """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,typesProdDepots,s02aq01_2a,"""pas de durée """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+06b2569a3c234f18b182866619db78c4,54-87-19-89,typesProdDepots,s02aq01_2a,"""pas de durée """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+810cadc0b94a475faeca4f898f05317c,21-17-01-62,typesProdDepots,s02aq01_2a,"""il n'y a pas une durée """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+884a387a912b44e5ae06b6695f01483a,31-85-57-62,typesProdDepots,s02aq01_2a,"""pas de durée fixe """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+b8a4765bcbf8453592c303940dd66b34,21-39-49-29,typesProdDepots,s02aq01_2a,pas de duree,noise,,0.5,ignore,Aucun signal exploitable detecte.
+b8a4765bcbf8453592c303940dd66b34,21-39-49-29,typesProdDepots,s02aq01_2a,pas de duree,noise,,0.5,ignore,Aucun signal exploitable detecte.
+b8a4765bcbf8453592c303940dd66b34,21-39-49-29,typesProdDepots,s02aq01_2a,pas de duree,noise,,0.5,ignore,Aucun signal exploitable detecte.
+0042999ada5d4078a288d77c67f5f926,98-93-20-87,typesProdDepots,s02aq01_2a,pas ee duree,noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,typesProdDepots,s02aq01_2a,"""pas de durée """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+a5370cc0263849da896f5539d2dcf916,95-00-35-47,typesProdDepots,s02aq01_2a,"""pas de durée """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+fbbbbf76aea946838f51bfb678242b83,05-20-76-60,typesProdDepots,s02aq01_2a,pas de duree,noise,,0.5,ignore,Aucun signal exploitable detecte.
+18b697738b32409ead4ad8df3f3c682a,42-37-18-71,typesProdDepots,s02aq01_2a,pas de duree,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e13cd67b11904b8a8f5eacfab3a3d7d2,85-77-71-31,typesProdDepots,s02aq01_2a,Pas de duree,noise,,0.5,ignore,Aucun signal exploitable detecte.
+600715124e3947bea7b509554a53341e,70-39-03-60,typesProdDepots,s02aq01_2a,"""pas fixe """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+600715124e3947bea7b509554a53341e,70-39-03-60,typesProdDepots,s02aq01_2a,"""pas fixe """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+600715124e3947bea7b509554a53341e,70-39-03-60,typesProdDepots,s02aq01_2a,"""pas fixe """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+600715124e3947bea7b509554a53341e,70-39-03-60,typesProdDepots,s02aq01_2a,"""pas fixe """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+6841faa99d2c4ecc9ce4f264fff687d5,36-85-54-63,typesProdDepots,s02aq01_2a,"""pas de durée """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+6841faa99d2c4ecc9ce4f264fff687d5,36-85-54-63,typesProdDepots,s02aq01_2a,"""pas de durée """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+6841faa99d2c4ecc9ce4f264fff687d5,36-85-54-63,typesProdDepots,s02aq01_2a,"""pas de durée """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+6841faa99d2c4ecc9ce4f264fff687d5,36-85-54-63,typesProdDepots,s02aq01_2a,"""pas de durée """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+6841faa99d2c4ecc9ce4f264fff687d5,36-85-54-63,typesProdDepots,s02aq01_2a,"""pas de durée """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,typesProdDepots,s02aq01_2a,pas de durée pour le dep,noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,typesProdDepots,s02aq01_2a,pas d,noise,,0.5,ignore,Aucun signal exploitable detecte.
+3f6c61dfc0954b57b182ba44b3862429,94-51-90-88,typesProdDepots,s02aq01_2a,"""pas de durée """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,typesProdDepots,s02aq01_2a,"""pas de durée """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,typesProdDepots,s02aq01_2a,pas de durée,noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,typesProdDepots,s02aq01_2a,pas de durée,noise,,0.5,ignore,Aucun signal exploitable detecte.
+a33a0dbbe2d64ed1890bec7f24ce13e6,45-70-58-93,typesProdDepots,s02aq01_2b,"3,5",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a33a0dbbe2d64ed1890bec7f24ce13e6,45-70-58-93,typesProdDepots,s02aq01_2b,"3,5",noise,,0.5,ignore,Aucun signal exploitable detecte.
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,typesProdDepots,s02aq01_2b,non reumerre,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,typesProdDepots,s02aq01_2b,non remunere,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,typesProdDepots,s02aq01_2b,non remunere,noise,,0.5,ignore,Aucun signal exploitable detecte.
+6328446f308e46a09dede380220b4ba5,33-54-58-37,typesProdDepots,s02aq01_2b,"""non renumere """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+78c3fdf77b56468aab75e52ac0947c9a,45-75-75-84,typesProdDepots,s02aq01_2b,il n peut etre determine,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,typesProdDepots,s02aq01_2b,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,typesProdDepots,s02aq01_2b,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+0547355f1948487abe40aab01ee4f1cf,04-77-25-66,typesProdDepots,s02aq01_2b,non renumere,noise,,0.5,ignore,Aucun signal exploitable detecte.
+0547355f1948487abe40aab01ee4f1cf,04-77-25-66,typesProdDepots,s02aq01_2b,non renumerre,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e13cd67b11904b8a8f5eacfab3a3d7d2,85-77-71-31,typesProdDepots,s02aq01_2b,pas de taux dninteret,noise,,0.5,ignore,Aucun signal exploitable detecte.
+a33a0dbbe2d64ed1890bec7f24ce13e6,45-70-58-93,typesProdDepots,s02aq01_3a,"3,5",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a33a0dbbe2d64ed1890bec7f24ce13e6,45-70-58-93,typesProdDepots,s02aq01_3a,"""3,5 """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+a33a0dbbe2d64ed1890bec7f24ce13e6,45-70-58-93,typesProdDepots,s02aq01_3a,"3,5",noise,,0.5,ignore,Aucun signal exploitable detecte.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,typesProdDepots,s02aq01_3a,"""néant """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,typesProdDepots,s02aq01_3a,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+a33a0dbbe2d64ed1890bec7f24ce13e6,45-70-58-93,typesProdDepots,s02aq01_3b,"3,5 a partir de 10 millons",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a33a0dbbe2d64ed1890bec7f24ce13e6,45-70-58-93,typesProdDepots,s02aq01_3b,"3,5",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a33a0dbbe2d64ed1890bec7f24ce13e6,45-70-58-93,typesProdDepots,s02aq01_3b,"3,5",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a33a0dbbe2d64ed1890bec7f24ce13e6,45-70-58-93,typesProdDepots,s02aq01_3c,"3,5",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a33a0dbbe2d64ed1890bec7f24ce13e6,45-70-58-93,typesProdDepots,s02aq01_3c,"3,5",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a33a0dbbe2d64ed1890bec7f24ce13e6,45-70-58-93,typesProdDepots,s02aq01_3c,"3,5",noise,,0.5,ignore,Aucun signal exploitable detecte.
+3f6c61dfc0954b57b182ba44b3862429,94-51-90-88,,s02aq02_1a,"""millions """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+884a387a912b44e5ae06b6695f01483a,31-85-57-62,,s02aq02_1f,M XOF,noise,,0.5,ignore,Aucun signal exploitable detecte.
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,s02aq02_2,s02aq02_2a,"""ABIDJAN """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,s02aq02_2,s02aq02_2a,"""NIAMEY """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,s02aq02_2,s02aq02_2a,"""DAKAR """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+884a387a912b44e5ae06b6695f01483a,31-85-57-62,s02aq02_2,s02aq02_2a,M XOF,noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s02aq02_2,s02aq02_2a,"""Dakar """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s02aq02_2,s02aq02_2a,"""Thies """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s02aq02_2,s02aq02_2a,"""Diourbel """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+884a387a912b44e5ae06b6695f01483a,31-85-57-62,s02aq02_2,s02aq02_2a,"""Dakar """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,s02aq02_2,s02aq02_2d,Non defini par le systéme,noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,s02aq02_2,s02aq02_2d,Non defini par le systéme,noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,s02aq02_2,s02aq02_2e,Non defini par le systeme,noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,s02aq02_2,s02aq02_2e,Non defini par le système,noise,,0.5,ignore,Aucun signal exploitable detecte.
+06b2569a3c234f18b182866619db78c4,54-87-19-89,s02aq03_01,s02aq03_01a,"""Marge """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_01,s02aq03_01a,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_01,s02aq03_01a,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_01,s02aq03_01a,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_01,s02aq03_01a,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02aq03_01,s02aq03_01a,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02aq03_01,s02aq03_01a,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02aq03_01,s02aq03_01a,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+884a387a912b44e5ae06b6695f01483a,31-85-57-62,s02aq03_01,s02aq03_01a,7à9%,noise,,0.5,ignore,Aucun signal exploitable detecte.
+600715124e3947bea7b509554a53341e,70-39-03-60,s02aq03_01,s02aq03_01a,"""Particuliers """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+600715124e3947bea7b509554a53341e,70-39-03-60,s02aq03_01,s02aq03_01a,Sociétés,noise,,0.5,ignore,Aucun signal exploitable detecte.
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s02aq03_01,s02aq03_01b,"""ça """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+78c3fdf77b56468aab75e52ac0947c9a,45-75-75-84,s02aq03_01,s02aq03_01b,nn disponible,noise,,0.5,ignore,Aucun signal exploitable detecte.
+884a387a912b44e5ae06b6695f01483a,31-85-57-62,s02aq03_01,s02aq03_01b,12à14%,noise,,0.5,ignore,Aucun signal exploitable detecte.
+884a387a912b44e5ae06b6695f01483a,31-85-57-62,s02aq03_01,s02aq03_01b,12à14%,noise,,0.5,ignore,Aucun signal exploitable detecte.
+884a387a912b44e5ae06b6695f01483a,31-85-57-62,s02aq03_01,s02aq03_01b,12à14%,noise,,0.5,ignore,Aucun signal exploitable detecte.
+884a387a912b44e5ae06b6695f01483a,31-85-57-62,s02aq03_01,s02aq03_01b,12à14%,noise,,0.5,ignore,Aucun signal exploitable detecte.
+884a387a912b44e5ae06b6695f01483a,31-85-57-62,s02aq03_01,s02aq03_01b,12à14%,noise,,0.5,ignore,Aucun signal exploitable detecte.
+13a080cc300d4ef29c992ed1b5f2fdb8,87-72-23-84,,s02aq03_01c,c’est pour le personnel,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,,s02aq03_01d,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+06b2569a3c234f18b182866619db78c4,54-87-19-89,,s02aq03_0c,pour les particuliers et PME,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d7f94e063fdc4be095e990a94dce3c95,28-57-87-70,,s02aq03_10,néant,noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,,s02aq03_10,non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+113989b30e2c465f95ac5ee8282f61d6,44-14-24-79,,s02aq03_10,"""pas de durée """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+7a7f48cf49fb46b185f4faac2a4ed608,00-86-34-91,,s02aq03_10,"""pas de durée """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+1bd7a80a86f54f4483957d40dd86e98a,88-41-07-59,,s02aq03_10,"""pas de durée """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+884a387a912b44e5ae06b6695f01483a,31-85-57-62,,s02aq03_10,"""pas de durée """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+600715124e3947bea7b509554a53341e,70-39-03-60,,s02aq03_10,et 6 à 12 mois,noise,,0.5,ignore,Aucun signal exploitable detecte.
+fbbbbf76aea946838f51bfb678242b83,05-20-76-60,,s02aq03_10,non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,,s02aq03_10,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+6841faa99d2c4ecc9ce4f264fff687d5,36-85-54-63,,s02aq03_10,"""pas de durée fixe """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+3f6c61dfc0954b57b182ba44b3862429,94-51-90-88,,s02aq03_10,"""et plus de 36 mois """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+78c3fdf77b56468aab75e52ac0947c9a,45-75-75-84,,s02aq03_12a,pas de plancher,noise,,0.5,ignore,Aucun signal exploitable detecte.
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,,s02aq03_12a,"""pas défini """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,,s02aq03_12a,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+7ea8bfed949b41818f07d725fcebee8e,09-92-95-52,,s02aq03_12a,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+a5370cc0263849da896f5539d2dcf916,95-00-35-47,,s02aq03_12a,"""pas de plancher """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+fbbbbf76aea946838f51bfb678242b83,05-20-76-60,,s02aq03_12a,pas de montabt defini,noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,,s02aq03_12a,pas défini pour cettepartie,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,,s02aq03_12b,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,,s02aq03_12d,"""pas défini """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,,s02aq03_12d,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,,s02aq03_12e,"""pas défini """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,,s02aq03_12e,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,,s02aq03_12f,"""pas défini """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,,s02aq03_12f,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+78c3fdf77b56468aab75e52ac0947c9a,45-75-75-84,,s02aq03_13a,pas de plafond,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,,s02aq03_13a,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+7ea8bfed949b41818f07d725fcebee8e,09-92-95-52,,s02aq03_13a,non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+fbbbbf76aea946838f51bfb678242b83,05-20-76-60,,s02aq03_13a,pas de montant defini,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,,s02aq03_13b,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+8ce8af1d7afc4f98a000efd6a7863799,62-66-81-01,,s02aq03_13b,"""on ne fait de crédit """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,,s02aq03_13b,pas de plafond,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,,s02aq03_13c,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,,s02aq03_13e,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,,s02aq03_13f,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+c22d2ce4578847e39e0b311b6dd5fe2b,55-67-05-68,,s02aq03_15a,Les réponses c’est en mois,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,,s02aq03_15a,6 a 12 mois,noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,,s02aq03_15a,mois,noise,,0.5,ignore,Aucun signal exploitable detecte.
+78c3fdf77b56468aab75e52ac0947c9a,45-75-75-84,,s02aq03_15a,12 mois,noise,,0.5,ignore,Aucun signal exploitable detecte.
+7a7f48cf49fb46b185f4faac2a4ed608,00-86-34-91,,s02aq03_15b,"""crédit équipement agricole """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+7a7f48cf49fb46b185f4faac2a4ed608,00-86-34-91,,s02aq03_15b,18mois,noise,,0.5,ignore,Aucun signal exploitable detecte.
+78c3fdf77b56468aab75e52ac0947c9a,45-75-75-84,,s02aq03_15b,12 mois,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,,s02aq03_15b,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,,s02aq03_15c,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+8e9d7e70d11342fdb70b5da387d205c1,83-63-78-98,,s02aq03_15c,warantage,noise,,0.5,ignore,Aucun signal exploitable detecte.
+fbbbbf76aea946838f51bfb678242b83,05-20-76-60,,s02aq03_15c,Equipement agricole,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,,s02aq03_15d,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+8e9d7e70d11342fdb70b5da387d205c1,83-63-78-98,,s02aq03_15d,"""credit élevage """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,,s02aq03_15e,6 a 24 mois,noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,,s02aq03_15e,mois,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,,s02aq03_15e,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+8e9d7e70d11342fdb70b5da387d205c1,83-63-78-98,,s02aq03_15e,"""credit équipement agricole """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,,s02aq03_15f,6 a 12 mois,noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,,s02aq03_15f,mois,noise,,0.5,ignore,Aucun signal exploitable detecte.
+78c3fdf77b56468aab75e52ac0947c9a,45-75-75-84,,s02aq03_15f,equipement agricole 60 mois,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,,s02aq03_17a,pas de plancher,noise,,0.5,ignore,Aucun signal exploitable detecte.
+78c3fdf77b56468aab75e52ac0947c9a,45-75-75-84,,s02aq03_17a,pas de plancher,noise,,0.5,ignore,Aucun signal exploitable detecte.
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,,s02aq03_17a,"""pas défini """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,,s02aq03_17a,pas defini,noise,,0.5,ignore,Aucun signal exploitable detecte.
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,,s02aq03_17c,"""pas défini """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,,s02aq03_17c,75000 à 100000,noise,,0.5,ignore,Aucun signal exploitable detecte.
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,,s02aq03_17d,"""pas défini """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,,s02aq03_18a,pas de plafond,noise,,0.5,ignore,Aucun signal exploitable detecte.
+78c3fdf77b56468aab75e52ac0947c9a,45-75-75-84,,s02aq03_18a,pas deplafond,noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,,s02aq03_18b,pas de credit pour pme,noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,,s02aq03_18c,par personne,noise,,0.5,ignore,Aucun signal exploitable detecte.
+dd722e99ca674075afd5665edfdb3321,40-40-63-48,,s02aq03_19,non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,,s02aq03_20a,6 a 12 mois,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,,s02aq03_20a,6 a 24 mois,noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,,s02aq03_20a,mois,noise,,0.5,ignore,Aucun signal exploitable detecte.
+78c3fdf77b56468aab75e52ac0947c9a,45-75-75-84,,s02aq03_20a,36 mois,noise,,0.5,ignore,Aucun signal exploitable detecte.
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,,s02aq03_20b,12 mois,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,,s02aq03_20b,6 amois,noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,,s02aq03_20b,mois,noise,,0.5,ignore,Aucun signal exploitable detecte.
+dd722e99ca674075afd5665edfdb3321,40-40-63-48,,s02aq03_20b,12 a 60,noise,,0.5,ignore,Aucun signal exploitable detecte.
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,,s02aq03_20c,6 a 12 mois,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,,s02aq03_20c,6 a 244,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,,s02aq03_20c,6 a 24 mois,noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,,s02aq03_20c,mois,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,,s02aq03_20d,6 a 24 mois,noise,,0.5,ignore,Aucun signal exploitable detecte.
+dd722e99ca674075afd5665edfdb3321,40-40-63-48,,s02aq03_20d,12 a 60,noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,,s02aq03_22a,pas défini pour cette partie,noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,,s02aq03_25a,6à1,noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,,s02aq03_25a,6à12mois,noise,,0.5,ignore,Aucun signal exploitable detecte.
+1bd7a80a86f54f4483957d40dd86e98a,88-41-07-59,,s02aq03_27,"""pas de durée fixe """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+06b2569a3c234f18b182866619db78c4,54-87-19-89,,s02aq03_28,marge,noise,,0.5,ignore,Aucun signal exploitable detecte.
+fdb251ca222c4de9b29925f7d6dd2543,75-76-03-10,,s02aq03_28,"""Marge """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,,s02aq03_30,non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,,s02aq03_31a,non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,,s02aq03_31b,non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,,s02aq03_31c,applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,,s02aq03_31d,non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+dd722e99ca674075afd5665edfdb3321,40-40-63-48,,s02aq03_4a,non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,,s02aq03_4b,non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+dd722e99ca674075afd5665edfdb3321,40-40-63-48,,s02aq03_4b,non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+1bd7a80a86f54f4483957d40dd86e98a,88-41-07-59,,s02aq03_4b,"""néant """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+fbbbbf76aea946838f51bfb678242b83,05-20-76-60,,s02aq03_4b,non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+600715124e3947bea7b509554a53341e,70-39-03-60,,s02aq03_4b,fixe,noise,,0.5,ignore,Aucun signal exploitable detecte.
+35ff854be01e44e785451213ff8c45ab,57-61-88-56,,s02aq03_4b,De un à cinq ans,noise,,0.5,ignore,Aucun signal exploitable detecte.
+6841faa99d2c4ecc9ce4f264fff687d5,36-85-54-63,,s02aq03_4b,"""pas de durée fixe """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+3f6c61dfc0954b57b182ba44b3862429,94-51-90-88,,s02aq03_4b,"""pas de durée """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+884a387a912b44e5ae06b6695f01483a,31-85-57-62,,s02aq03_5a,7à9%,noise,,0.5,ignore,Aucun signal exploitable detecte.
+06b2569a3c234f18b182866619db78c4,54-87-19-89,,s02aq03_5b,taux de marge,noise,,0.5,ignore,Aucun signal exploitable detecte.
+884a387a912b44e5ae06b6695f01483a,31-85-57-62,,s02aq03_5b,7à9%,noise,,0.5,ignore,Aucun signal exploitable detecte.
+884a387a912b44e5ae06b6695f01483a,31-85-57-62,,s02aq03_5c,7à9%,noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,,s02aq03_8,non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,,s02aq03_8,"""ça dépend besoin du client """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+1bd7a80a86f54f4483957d40dd86e98a,88-41-07-59,,s02aq03_8,pas de durée fixe,noise,,0.5,ignore,Aucun signal exploitable detecte.
+884a387a912b44e5ae06b6695f01483a,31-85-57-62,,s02aq03_8,"""pas précisé """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+600715124e3947bea7b509554a53341e,70-39-03-60,,s02aq03_8,"""pas fixe """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+6841faa99d2c4ecc9ce4f264fff687d5,36-85-54-63,,s02aq03_8,"""pas de durée fixe """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+3f6c61dfc0954b57b182ba44b3862429,94-51-90-88,,s02aq03_8,"""néant """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s02aq03_9_R,s02aq03_9a,"77,304",noise,,0.5,ignore,Aucun signal exploitable detecte.
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s02aq03_9_R,s02aq03_9a,millard,noise,,0.5,ignore,Aucun signal exploitable detecte.
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s02aq03_9_R,s02aq03_9a,"2,769",noise,,0.5,ignore,Aucun signal exploitable detecte.
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s02aq03_9_R,s02aq03_9a,2’milliadrs,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s02aq03_9_R,s02aq03_9a,11253734842 milkiards,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02aq03_9_R,s02aq03_9a,Le montant pour l’année 2023:,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02aq03_9_R,s02aq03_9a,Montant valable : 10379230314,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02aq03_9_R,s02aq03_9a,Montant valable : 2159742110,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02aq03_9_R,s02aq03_9a,Montant net: 10465694584,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02aq03_9_R,s02aq03_9a,Montant net: 45906087029,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02aq03_9_R,s02aq03_9a,Montant net: 1426992246,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02aq03_9_R,s02aq03_9a,Montant net: 3957540779,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02aq03_9_R,s02aq03_9a,Montant net : 9586253894,noise,,0.5,ignore,Aucun signal exploitable detecte.
+b6b24e155fe7435dacb78ca080abb493,98-70-02-77,s02aq03_9_R,s02aq03_9a,3 099b432 804,noise,,0.5,ignore,Aucun signal exploitable detecte.
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s02aq03_9_R,s02aq03_9b,"1,9",noise,,0.5,ignore,Aucun signal exploitable detecte.
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s02aq03_9_R,s02aq03_9b,175,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s02aq03_9_R,s02aq03_9b,milliards,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s02aq03_9_R,s02aq03_9b,2693890756 lilliards,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s02aq03_9_R,s02aq03_9b,19098071015 milliatds,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d687f27ac2624d5f8304f07a241f63f2,05-92-64-57,s02aq03_9_R,s02aq03_9b,7411999425 milliats,noise,,0.5,ignore,Aucun signal exploitable detecte.
+6328446f308e46a09dede380220b4ba5,33-54-58-37,s02aq03_9_R,s02aq03_9b,7822,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02aq03_9_R,s02aq03_9b,Montant valable : 6213028560,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02aq03_9_R,s02aq03_9b,montant valable : 1546880574,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02aq03_9_R,s02aq03_9b,Montant net: 8154375470,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02aq03_9_R,s02aq03_9b,Montant net: 33561424869,noise,,0.5,ignore,Aucun signal exploitable detecte.
+b0e347ebe8df4ab3ac831ae6af6963ba,62-21-08-39,,s02aq05ac,non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,,s02aq05ac,non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+35ff854be01e44e785451213ff8c45ab,57-61-88-56,,s02aq05ac,non précisé,noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s02bq01a,s02bq01ab,non précisé,noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s02bq01b,s02bq01bb,non précisé,noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,s02bq01c,s02bq01ca,Non défini,noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,s02bq01c,s02bq01ca,non défini par lesystème,noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s02bq01c,s02bq01cb,non précisé,noise,,0.5,ignore,Aucun signal exploitable detecte.
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s02bq02,s02bq02a,Region de Dakar,noise,,0.5,ignore,Aucun signal exploitable detecte.
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s02bq02,s02bq02a,region dakar,noise,,0.5,ignore,Aucun signal exploitable detecte.
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s02bq02,s02bq02a,region thies,noise,,0.5,ignore,Aucun signal exploitable detecte.
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s02bq02,s02bq02a,Region de Thies,noise,,0.5,ignore,Aucun signal exploitable detecte.
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s02bq02,s02bq02a,Region de Ziguinchor,noise,,0.5,ignore,Aucun signal exploitable detecte.
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s02bq02,s02bq02a,region de ziguinchor,noise,,0.5,ignore,Aucun signal exploitable detecte.
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s02bq02,s02bq02a,Region de Diourbel,noise,,0.5,ignore,Aucun signal exploitable detecte.
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s02bq02,s02bq02a,"""au lieu de ziguinchor cnest """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s02bq02,s02bq02a,la region de diourbel,noise,,0.5,ignore,Aucun signal exploitable detecte.
+13a080cc300d4ef29c992ed1b5f2fdb8,87-72-23-84,s02bq02,s02bq02a,"""Dakar """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s02bq02,s02bq02a,"""il n'ont pas ces détails """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d7f94e063fdc4be095e990a94dce3c95,28-57-87-70,s02bq02,s02bq02a,"""niveaux """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+b8a4765bcbf8453592c303940dd66b34,21-39-49-29,s02bq02,s02bq02a,region diourbel,noise,,0.5,ignore,Aucun signal exploitable detecte.
+6328446f308e46a09dede380220b4ba5,33-54-58-37,s02bq02,s02bq02a,"""Dakar """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+6328446f308e46a09dede380220b4ba5,33-54-58-37,s02bq02,s02bq02a,Thies,noise,,0.5,ignore,Aucun signal exploitable detecte.
+6841faa99d2c4ecc9ce4f264fff687d5,36-85-54-63,s02bq02,s02bq02b,"""en millions """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,s02bq04a,s02bq04aa,non défini,noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,s02bq04a,s02bq04aa,non défini,noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s02bq04a,s02bq04ac,non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s02bq04a,s02bq04ac,non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s02bq04a,s02bq04ac,non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,s02bq04a,s02bq04ac,non défini,noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s02bq04a,s02bq04ad,non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s02bq04a,s02bq04ad,non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s02bq04a,s02bq04ad,non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s02bq04a,s02bq04ad,non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s02bq04a,s02bq04ad,non précisé,noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,s02bq04a,s02bq04ad,non défini,noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s02bq04b,s02bq04bc,non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,s02bq04b,s02bq04bc,non défini,noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,s02bq04b,s02bq04bc,non défini,noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,s02bq04b,s02bq04bc,non défini,noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s02bq04b,s02bq04bd,non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s02bq04d,s02bq04db,non précisé,noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s02bq04d,s02bq04db,non précisé,noise,,0.5,ignore,Aucun signal exploitable detecte.
+b8a4765bcbf8453592c303940dd66b34,21-39-49-29,s02cq02a,s02cq02aa,region de Dakar,noise,,0.5,ignore,Aucun signal exploitable detecte.
+b8a4765bcbf8453592c303940dd66b34,21-39-49-29,s02cq02a,s02cq02aa,region de Diourbel,noise,,0.5,ignore,Aucun signal exploitable detecte.
+b8a4765bcbf8453592c303940dd66b34,21-39-49-29,s02cq02a,s02cq02aa,region de Thies,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e13cd67b11904b8a8f5eacfab3a3d7d2,85-77-71-31,s02cq02a,s02cq02aa,Region Dakar,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e13cd67b11904b8a8f5eacfab3a3d7d2,85-77-71-31,s02cq02a,s02cq02aa,Thies,noise,,0.5,ignore,Aucun signal exploitable detecte.
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s02dq05,s02dq05b,pour les categories,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02dq05,s02dq05c,"""Non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02dq05,s02dq05c,"""Non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02dq05,s02dq05c,"""Non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02dq05,s02dq05c,"""Non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02dq05,s02dq05c,"""Non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02dq05,s02dq05c,"""Non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02dq05,s02dq05c,"""Non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02dq05,s02dq05d,"""Non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s02dq05,s02dq05e,"""Non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+eb20d8af794348e3a66c3f65dd5050e7,07-03-64-93,s03aq01_1,s03aq01_1g,il nr,noise,,0.5,ignore,Aucun signal exploitable detecte.
+eb20d8af794348e3a66c3f65dd5050e7,07-03-64-93,s03aq01_1,s03aq01_1g,Risques divers,noise,,0.5,ignore,Aucun signal exploitable detecte.
+eb20d8af794348e3a66c3f65dd5050e7,07-03-64-93,s03aq02a,s03aq02b,Risques Divers,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d7d28200019e4200871ef819b83a077a,76-25-61-29,s03aq03,s03aq03b,"""néant """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d7d28200019e4200871ef819b83a077a,76-25-61-29,s03aq04,s03aq04a,N/ A,noise,,0.5,ignore,Aucun signal exploitable detecte.
+9c89fc50a03e4515987b9158caff1d0f,26-18-90-04,s03aq05a,s03aq05ab,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+9c89fc50a03e4515987b9158caff1d0f,26-18-90-04,s03aq05a,s03aq05ad,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+99aec1f18e6846bb9d51003bb1b78fe1,24-46-24-39,,s03bq01_3,non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+b32054a0c45f416ba791c34d128934d0,31-89-67-46,,s03bq01_3,non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+9da0d452b89e4db683e59e0033432db2,05-56-02-19,,s03bq01_3,non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+99aec1f18e6846bb9d51003bb1b78fe1,24-46-24-39,s03cq01a,s03cq01aa,Non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e21b0d0949ae4cf1988476bf5524a438,09-99-16-11,s03eq01a,s03dq01ea,toute segmentation confondue,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e21b0d0949ae4cf1988476bf5524a438,09-99-16-11,s04aq01,s04aq01d,"""total """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e21b0d0949ae4cf1988476bf5524a438,09-99-16-11,s04aq01,s04aq01d,"""total """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e21b0d0949ae4cf1988476bf5524a438,09-99-16-11,s04aq01,s04aq01d,"""total """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e21b0d0949ae4cf1988476bf5524a438,09-99-16-11,s04aq01,s04aq01d,"""total """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e21b0d0949ae4cf1988476bf5524a438,09-99-16-11,s04aq02,s04aq02d,"""total """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e21b0d0949ae4cf1988476bf5524a438,09-99-16-11,s04aq02,s04aq02d,"""total """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e21b0d0949ae4cf1988476bf5524a438,09-99-16-11,s04aq02,s04aq02d,"""total """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e21b0d0949ae4cf1988476bf5524a438,09-99-16-11,s04aq02,s04aq02d,"""total """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s04aq06c,s04aq06cb,valeurs en 2023 41997715,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d5c01f0936254b70b498671ca0b65a65,78-61-29-26,s04cq01,s04cq01a,gratuit,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d5c01f0936254b70b498671ca0b65a65,78-61-29-26,s04cq01,s04cq01b,"1,5",noise,,0.5,ignore,Aucun signal exploitable detecte.
+dd01cbd6f1e241deae143121ab10cb0c,94-98-19-35,s04cq01,s04cq01b,"0,7",noise,,0.5,ignore,Aucun signal exploitable detecte.
+d5c01f0936254b70b498671ca0b65a65,78-61-29-26,s04cq01,s04cq01c,gratuit,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d5c01f0936254b70b498671ca0b65a65,78-61-29-26,s04cq01,s04cq01d,gratuit,noise,,0.5,ignore,Aucun signal exploitable detecte.
+0aaafa7cbab74b2c833ad7c09e3ba13d,75-76-57-91,s04cq01,s04cq01e,marchand,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d5c01f0936254b70b498671ca0b65a65,78-61-29-26,s04cq01,s04cq01e,"0,5",noise,,0.5,ignore,Aucun signal exploitable detecte.
+0aaafa7cbab74b2c833ad7c09e3ba13d,75-76-57-91,s04cq01,s04cq01f,factures,noise,,0.5,ignore,Aucun signal exploitable detecte.
+35ff854be01e44e785451213ff8c45ab,57-61-88-56,,s05aq01a,non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+7000620ac80640d8a90bc8c12829d9a5,28-58-76-93,,s05aq01ba,+1mois,noise,,0.5,ignore,Aucun signal exploitable detecte.
+0547355f1948487abe40aab01ee4f1cf,04-77-25-66,,s05aq01ba,30 a 60 jours,noise,,0.5,ignore,Aucun signal exploitable detecte.
+600715124e3947bea7b509554a53341e,70-39-03-60,,s05aq01ba,"""une à 2 semaine """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+0547355f1948487abe40aab01ee4f1cf,04-77-25-66,,s05aq01bb,30 a 60 jours,noise,,0.5,ignore,Aucun signal exploitable detecte.
+35ff854be01e44e785451213ff8c45ab,57-61-88-56,,s05aq02a,non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+1bd7a80a86f54f4483957d40dd86e98a,88-41-07-59,,s05aq02ba,"""pas de durée fixe """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+b8a4765bcbf8453592c303940dd66b34,21-39-49-29,,s05aq02ba,"5,1",noise,,0.5,ignore,Aucun signal exploitable detecte.
+b8a4765bcbf8453592c303940dd66b34,21-39-49-29,,s05aq02bc,"5,1",noise,,0.5,ignore,Aucun signal exploitable detecte.
+600715124e3947bea7b509554a53341e,70-39-03-60,,s05aq06,"""ne peut pas répondre """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+1bd7a80a86f54f4483957d40dd86e98a,88-41-07-59,,s05aq07,dollars,noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,,s05aq07,non précisé,noise,,0.5,ignore,Aucun signal exploitable detecte.
+dd722e99ca674075afd5665edfdb3321,40-40-63-48,,s05aq09a,non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+dd722e99ca674075afd5665edfdb3321,40-40-63-48,,s05aq09b,non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_1a,s05bq01_1aa,"17,30",noise,,0.5,ignore,Aucun signal exploitable detecte.
+d7f94e063fdc4be095e990a94dce3c95,28-57-87-70,s05bq01_1a,s05bq01_1aa,"30,19",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_1a,s05bq01_1aa,"13,86",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_1a,s05bq01_1aa,"8,07",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_1a,s05bq01_1aa,"8,41",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_1a,s05bq01_1aa,"12,16",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_1a,s05bq01_1aa,"11,59",noise,,0.5,ignore,Aucun signal exploitable detecte.
+fba6c960d9434f4e83d7a6d760c032ba,04-95-58-01,s05bq01_1a,s05bq01_1aa,10 .8,noise,,0.5,ignore,Aucun signal exploitable detecte.
+fba6c960d9434f4e83d7a6d760c032ba,04-95-58-01,s05bq01_1a,s05bq01_1aa,4.6,noise,,0.5,ignore,Aucun signal exploitable detecte.
+fba6c960d9434f4e83d7a6d760c032ba,04-95-58-01,s05bq01_1a,s05bq01_1aa,22.6,noise,,0.5,ignore,Aucun signal exploitable detecte.
+b0e347ebe8df4ab3ac831ae6af6963ba,62-21-08-39,s05bq01_1a,s05bq01_1aa,"26,44",noise,,0.5,ignore,Aucun signal exploitable detecte.
+b0e347ebe8df4ab3ac831ae6af6963ba,62-21-08-39,s05bq01_1a,s05bq01_1aa,"32,53",noise,,0.5,ignore,Aucun signal exploitable detecte.
+b0e347ebe8df4ab3ac831ae6af6963ba,62-21-08-39,s05bq01_1a,s05bq01_1aa,"65,56",noise,,0.5,ignore,Aucun signal exploitable detecte.
+6328446f308e46a09dede380220b4ba5,33-54-58-37,s05bq01_1a,s05bq01_1aa,"0,70",noise,,0.5,ignore,Aucun signal exploitable detecte.
+6328446f308e46a09dede380220b4ba5,33-54-58-37,s05bq01_1a,s05bq01_1aa,"9,95",noise,,0.5,ignore,Aucun signal exploitable detecte.
+6328446f308e46a09dede380220b4ba5,33-54-58-37,s05bq01_1a,s05bq01_1aa,"10,65",noise,,0.5,ignore,Aucun signal exploitable detecte.
+06b2569a3c234f18b182866619db78c4,54-87-19-89,s05bq01_1a,s05bq01_1aa,"6,17",noise,,0.5,ignore,Aucun signal exploitable detecte.
+06b2569a3c234f18b182866619db78c4,54-87-19-89,s05bq01_1a,s05bq01_1aa,"6,17",noise,,0.5,ignore,Aucun signal exploitable detecte.
+abf217cf2a9c4ef09d66a995adf316a8,49-53-60-81,s05bq01_1a,s05bq01_1aa,"1,9",noise,,0.5,ignore,Aucun signal exploitable detecte.
+abf217cf2a9c4ef09d66a995adf316a8,49-53-60-81,s05bq01_1a,s05bq01_1aa,"1,9",noise,,0.5,ignore,Aucun signal exploitable detecte.
+810cadc0b94a475faeca4f898f05317c,21-17-01-62,s05bq01_1a,s05bq01_1aa,18.05,noise,,0.5,ignore,Aucun signal exploitable detecte.
+810cadc0b94a475faeca4f898f05317c,21-17-01-62,s05bq01_1a,s05bq01_1aa,18.05,noise,,0.5,ignore,Aucun signal exploitable detecte.
+18b697738b32409ead4ad8df3f3c682a,42-37-18-71,s05bq01_1a,s05bq01_1aa,"6,41",noise,,0.5,ignore,Aucun signal exploitable detecte.
+18b697738b32409ead4ad8df3f3c682a,42-37-18-71,s05bq01_1a,s05bq01_1aa,"6,41",noise,,0.5,ignore,Aucun signal exploitable detecte.
+18b697738b32409ead4ad8df3f3c682a,42-37-18-71,s05bq01_1a,s05bq01_1aa,"12,82",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_1a,s05bq01_1aa,"2,63",noise,,0.5,ignore,Aucun signal exploitable detecte.
+bcfcff5fc6d14cea825289e3245b3e6d,85-34-71-88,s05bq01_1a,s05bq01_1aa,"0,38",noise,,0.5,ignore,Aucun signal exploitable detecte.
+bcfcff5fc6d14cea825289e3245b3e6d,85-34-71-88,s05bq01_1a,s05bq01_1aa,"10,63",noise,,0.5,ignore,Aucun signal exploitable detecte.
+bcfcff5fc6d14cea825289e3245b3e6d,85-34-71-88,s05bq01_1a,s05bq01_1aa,"10,25",noise,,0.5,ignore,Aucun signal exploitable detecte.
+e13cd67b11904b8a8f5eacfab3a3d7d2,85-77-71-31,s05bq01_1a,s05bq01_1aa,"14,91",noise,,0.5,ignore,Aucun signal exploitable detecte.
+e13cd67b11904b8a8f5eacfab3a3d7d2,85-77-71-31,s05bq01_1a,s05bq01_1aa,"14,91",noise,,0.5,ignore,Aucun signal exploitable detecte.
+0042999ada5d4078a288d77c67f5f926,98-93-20-87,s05bq01_1a,s05bq01_1aa,"3,7",noise,,0.5,ignore,Aucun signal exploitable detecte.
+0042999ada5d4078a288d77c67f5f926,98-93-20-87,s05bq01_1a,s05bq01_1aa,"3,7",noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,s05bq01_1a,s05bq01_1aa,"14,66",noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,s05bq01_1a,s05bq01_1aa,"14,66",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_1a,s05bq01_1aa,"0,33",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_1a,s05bq01_1aa,"2,13",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_1a,s05bq01_1aa,"0,52",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_1a,s05bq01_1aa,"2,13",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_1a,s05bq01_1aa,"2,98",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_1a,s05bq01_1aa,"0,12",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_1a,s05bq01_1aa,"9,94",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_1a,s05bq01_1aa,"10,06",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_1a,s05bq01_1aa,"20,76",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_1a,s05bq01_1aa,la même pourcentage quelePME,noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_1a,s05bq01_1aa,"20,76",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c22d2ce4578847e39e0b311b6dd5fe2b,55-67-05-68,s05bq01_1a,s05bq01_1aa,"11,30",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c22d2ce4578847e39e0b311b6dd5fe2b,55-67-05-68,s05bq01_1a,s05bq01_1aa,"9,0,04",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c22d2ce4578847e39e0b311b6dd5fe2b,55-67-05-68,s05bq01_1a,s05bq01_1aa,"2,26",noise,,0.5,ignore,Aucun signal exploitable detecte.
+d7f94e063fdc4be095e990a94dce3c95,28-57-87-70,s05bq01_1a,s05bq01_1aa,"30,19",noise,,0.5,ignore,Aucun signal exploitable detecte.
+d7f94e063fdc4be095e990a94dce3c95,28-57-87-70,s05bq01_1a,s05bq01_1ab,"15,29",noise,,0.5,ignore,Aucun signal exploitable detecte.
+810cadc0b94a475faeca4f898f05317c,21-17-01-62,s05bq01_1a,s05bq01_1ab,16.5,noise,,0.5,ignore,Aucun signal exploitable detecte.
+810cadc0b94a475faeca4f898f05317c,21-17-01-62,s05bq01_1a,s05bq01_1ab,"16,05",noise,,0.5,ignore,Aucun signal exploitable detecte.
+0042999ada5d4078a288d77c67f5f926,98-93-20-87,s05bq01_1a,s05bq01_1ab,"1,9",noise,,0.5,ignore,Aucun signal exploitable detecte.
+d7f94e063fdc4be095e990a94dce3c95,28-57-87-70,s05bq01_1a,s05bq01_1ab,"15,29",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c22d2ce4578847e39e0b311b6dd5fe2b,55-67-05-68,s05bq01_1a,s05bq01_1ac,"2,12",noise,,0.5,ignore,Aucun signal exploitable detecte.
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_1a,s05bq01_1ac,"57,02",noise,,0.5,ignore,Aucun signal exploitable detecte.
+d7f94e063fdc4be095e990a94dce3c95,28-57-87-70,s05bq01_1a,s05bq01_1ac,"13,69",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_1a,s05bq01_1ac,"7,33",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_1a,s05bq01_1ac,"5,97",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_1a,s05bq01_1ac,"3,10",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_1a,s05bq01_1ac,"6,82",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_1a,s05bq01_1ac,"5,84",noise,,0.5,ignore,Aucun signal exploitable detecte.
+fba6c960d9434f4e83d7a6d760c032ba,04-95-58-01,s05bq01_1a,s05bq01_1ac,5.43,noise,,0.5,ignore,Aucun signal exploitable detecte.
+fba6c960d9434f4e83d7a6d760c032ba,04-95-58-01,s05bq01_1a,s05bq01_1ac,36.7,noise,,0.5,ignore,Aucun signal exploitable detecte.
+fba6c960d9434f4e83d7a6d760c032ba,04-95-58-01,s05bq01_1a,s05bq01_1ac,14.9,noise,,0.5,ignore,Aucun signal exploitable detecte.
+fba6c960d9434f4e83d7a6d760c032ba,04-95-58-01,s05bq01_1a,s05bq01_1ac,57.03,noise,,0.5,ignore,Aucun signal exploitable detecte.
+b0e347ebe8df4ab3ac831ae6af6963ba,62-21-08-39,s05bq01_1a,s05bq01_1ac,"9,13",noise,,0.5,ignore,Aucun signal exploitable detecte.
+b0e347ebe8df4ab3ac831ae6af6963ba,62-21-08-39,s05bq01_1a,s05bq01_1ac,"29,16",noise,,0.5,ignore,Aucun signal exploitable detecte.
+b0e347ebe8df4ab3ac831ae6af6963ba,62-21-08-39,s05bq01_1a,s05bq01_1ac,"40,76",noise,,0.5,ignore,Aucun signal exploitable detecte.
+6328446f308e46a09dede380220b4ba5,33-54-58-37,s05bq01_1a,s05bq01_1ac,"0,56",noise,,0.5,ignore,Aucun signal exploitable detecte.
+6328446f308e46a09dede380220b4ba5,33-54-58-37,s05bq01_1a,s05bq01_1ac,"6,70",noise,,0.5,ignore,Aucun signal exploitable detecte.
+6328446f308e46a09dede380220b4ba5,33-54-58-37,s05bq01_1a,s05bq01_1ac,"7,27",noise,,0.5,ignore,Aucun signal exploitable detecte.
+06b2569a3c234f18b182866619db78c4,54-87-19-89,s05bq01_1a,s05bq01_1ac,"17,68",noise,,0.5,ignore,Aucun signal exploitable detecte.
+06b2569a3c234f18b182866619db78c4,54-87-19-89,s05bq01_1a,s05bq01_1ac,"17,68",noise,,0.5,ignore,Aucun signal exploitable detecte.
+abf217cf2a9c4ef09d66a995adf316a8,49-53-60-81,s05bq01_1a,s05bq01_1ac,"1,5",noise,,0.5,ignore,Aucun signal exploitable detecte.
+abf217cf2a9c4ef09d66a995adf316a8,49-53-60-81,s05bq01_1a,s05bq01_1ac,"1,5",noise,,0.5,ignore,Aucun signal exploitable detecte.
+810cadc0b94a475faeca4f898f05317c,21-17-01-62,s05bq01_1a,s05bq01_1ac,13.44,noise,,0.5,ignore,Aucun signal exploitable detecte.
+810cadc0b94a475faeca4f898f05317c,21-17-01-62,s05bq01_1a,s05bq01_1ac,"13,45",noise,,0.5,ignore,Aucun signal exploitable detecte.
+18b697738b32409ead4ad8df3f3c682a,42-37-18-71,s05bq01_1a,s05bq01_1ac,"2,49",noise,,0.5,ignore,Aucun signal exploitable detecte.
+18b697738b32409ead4ad8df3f3c682a,42-37-18-71,s05bq01_1a,s05bq01_1ac,"2,49",noise,,0.5,ignore,Aucun signal exploitable detecte.
+18b697738b32409ead4ad8df3f3c682a,42-37-18-71,s05bq01_1a,s05bq01_1ac,"4,98",noise,,0.5,ignore,Aucun signal exploitable detecte.
+bcfcff5fc6d14cea825289e3245b3e6d,85-34-71-88,s05bq01_1a,s05bq01_1ac,"0,5",noise,,0.5,ignore,Aucun signal exploitable detecte.
+bcfcff5fc6d14cea825289e3245b3e6d,85-34-71-88,s05bq01_1a,s05bq01_1ac,"7,11",noise,,0.5,ignore,Aucun signal exploitable detecte.
+bcfcff5fc6d14cea825289e3245b3e6d,85-34-71-88,s05bq01_1a,s05bq01_1ac,"7,60",noise,,0.5,ignore,Aucun signal exploitable detecte.
+e13cd67b11904b8a8f5eacfab3a3d7d2,85-77-71-31,s05bq01_1a,s05bq01_1ac,"8,02",noise,,0.5,ignore,Aucun signal exploitable detecte.
+0042999ada5d4078a288d77c67f5f926,98-93-20-87,s05bq01_1a,s05bq01_1ac,"1,3",noise,,0.5,ignore,Aucun signal exploitable detecte.
+0042999ada5d4078a288d77c67f5f926,98-93-20-87,s05bq01_1a,s05bq01_1ac,"1,3",noise,,0.5,ignore,Aucun signal exploitable detecte.
+0042999ada5d4078a288d77c67f5f926,98-93-20-87,s05bq01_1a,s05bq01_1ac,"1,3",noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,s05bq01_1a,s05bq01_1ac,"8,15",noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,s05bq01_1a,s05bq01_1ac,"8,15",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_1a,s05bq01_1ac,"0,13",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_1a,s05bq01_1ac,"0,81",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_1a,s05bq01_1ac,"0,25",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_1a,s05bq01_1ac,"0,81",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_1a,s05bq01_1ac,"1,19",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_1a,s05bq01_1ac,"0,12",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_1a,s05bq01_1ac,"6,04",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_1a,s05bq01_1ac,"6,16",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_1a,s05bq01_1ac,"13,89",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_1a,s05bq01_1ac,"13,89",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c22d2ce4578847e39e0b311b6dd5fe2b,55-67-05-68,s05bq01_1a,s05bq01_1ac,"0,42",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c22d2ce4578847e39e0b311b6dd5fe2b,55-67-05-68,s05bq01_1a,s05bq01_1ac,"2,42",noise,,0.5,ignore,Aucun signal exploitable detecte.
+d7f94e063fdc4be095e990a94dce3c95,28-57-87-70,s05bq01_1a,s05bq01_1ac,"13,69",noise,,0.5,ignore,Aucun signal exploitable detecte.
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_1b,s05bq01_1ba,"63,77",noise,,0.5,ignore,Aucun signal exploitable detecte.
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_1b,s05bq01_1ba,"100,59",noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s05bq01_1b,s05bq01_1ba,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+13a080cc300d4ef29c992ed1b5f2fdb8,87-72-23-84,s05bq01_1b,s05bq01_1ba,c’est 22 344 026805,noise,,0.5,ignore,Aucun signal exploitable detecte.
+13a080cc300d4ef29c992ed1b5f2fdb8,87-72-23-84,s05bq01_1b,s05bq01_1ba,c’est 24 547 971 835,noise,,0.5,ignore,Aucun signal exploitable detecte.
+884a387a912b44e5ae06b6695f01483a,31-85-57-62,s05bq01_1b,s05bq01_1ba,"""en milliards """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s05bq01_1b,s05bq01_1bb,"38,7",noise,,0.5,ignore,Aucun signal exploitable detecte.
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_1b,s05bq01_1bb,Particuliers 2782899888,noise,,0.5,ignore,Aucun signal exploitable detecte.
+13a080cc300d4ef29c992ed1b5f2fdb8,87-72-23-84,s05bq01_1b,s05bq01_1bc,c’est 1 156 354 918,noise,,0.5,ignore,Aucun signal exploitable detecte.
+600715124e3947bea7b509554a53341e,70-39-03-60,s05bq01_1b,s05bq01_1bc,Particuliers 5214369762,noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_2a,s05bq01_2aa,"11,97",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_2a,s05bq01_2aa,"11,98",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_2a,s05bq01_2aa,"11,97",noise,,0.5,ignore,Aucun signal exploitable detecte.
+fba6c960d9434f4e83d7a6d760c032ba,04-95-58-01,s05bq01_2a,s05bq01_2aa,13.47,noise,,0.5,ignore,Aucun signal exploitable detecte.
+fba6c960d9434f4e83d7a6d760c032ba,04-95-58-01,s05bq01_2a,s05bq01_2aa,10.8,noise,,0.5,ignore,Aucun signal exploitable detecte.
+fba6c960d9434f4e83d7a6d760c032ba,04-95-58-01,s05bq01_2a,s05bq01_2aa,24.27,noise,,0.5,ignore,Aucun signal exploitable detecte.
+b0e347ebe8df4ab3ac831ae6af6963ba,62-21-08-39,s05bq01_2a,s05bq01_2aa,"20,12",noise,,0.5,ignore,Aucun signal exploitable detecte.
+b0e347ebe8df4ab3ac831ae6af6963ba,62-21-08-39,s05bq01_2a,s05bq01_2aa,"56,43",noise,,0.5,ignore,Aucun signal exploitable detecte.
+b0e347ebe8df4ab3ac831ae6af6963ba,62-21-08-39,s05bq01_2a,s05bq01_2aa,"76,55",noise,,0.5,ignore,Aucun signal exploitable detecte.
+6328446f308e46a09dede380220b4ba5,33-54-58-37,s05bq01_2a,s05bq01_2aa,"65,88",noise,,0.5,ignore,Aucun signal exploitable detecte.
+6328446f308e46a09dede380220b4ba5,33-54-58-37,s05bq01_2a,s05bq01_2aa,"27,52",noise,,0.5,ignore,Aucun signal exploitable detecte.
+6328446f308e46a09dede380220b4ba5,33-54-58-37,s05bq01_2a,s05bq01_2aa,"93,40",noise,,0.5,ignore,Aucun signal exploitable detecte.
+18b697738b32409ead4ad8df3f3c682a,42-37-18-71,s05bq01_2a,s05bq01_2aa,"6,41",noise,,0.5,ignore,Aucun signal exploitable detecte.
+18b697738b32409ead4ad8df3f3c682a,42-37-18-71,s05bq01_2a,s05bq01_2aa,"6,41",noise,,0.5,ignore,Aucun signal exploitable detecte.
+18b697738b32409ead4ad8df3f3c682a,42-37-18-71,s05bq01_2a,s05bq01_2aa,"12,82",noise,,0.5,ignore,Aucun signal exploitable detecte.
+0042999ada5d4078a288d77c67f5f926,98-93-20-87,s05bq01_2a,s05bq01_2aa,"3,7",noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,s05bq01_2a,s05bq01_2aa,"19,34",noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,s05bq01_2a,s05bq01_2aa,"19,31",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_2a,s05bq01_2aa,"0,52",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_2a,s05bq01_2aa,"1,82",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_2a,s05bq01_2aa,"0,31",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_2a,s05bq01_2aa,"2,13",noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,s05bq01_2a,s05bq01_2aa,"14,94",noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,s05bq01_2a,s05bq01_2aa,"15,82",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_2a,s05bq01_2aa,"8,23",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_2a,s05bq01_2aa,"14,54",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_2a,s05bq01_2aa,"22,76",noise,,0.5,ignore,Aucun signal exploitable detecte.
+0042999ada5d4078a288d77c67f5f926,98-93-20-87,s05bq01_2a,s05bq01_2ab,"1,9",noise,,0.5,ignore,Aucun signal exploitable detecte.
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_2a,s05bq01_2ac,"28,86",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_2a,s05bq01_2ac,"7,05",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_2a,s05bq01_2ac,"5,71",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_2a,s05bq01_2ac,"6,80",noise,,0.5,ignore,Aucun signal exploitable detecte.
+fba6c960d9434f4e83d7a6d760c032ba,04-95-58-01,s05bq01_2a,s05bq01_2ac,6.22,noise,,0.5,ignore,Aucun signal exploitable detecte.
+fba6c960d9434f4e83d7a6d760c032ba,04-95-58-01,s05bq01_2a,s05bq01_2ac,5.43,noise,,0.5,ignore,Aucun signal exploitable detecte.
+fba6c960d9434f4e83d7a6d760c032ba,04-95-58-01,s05bq01_2a,s05bq01_2ac,11.65,noise,,0.5,ignore,Aucun signal exploitable detecte.
+b0e347ebe8df4ab3ac831ae6af6963ba,62-21-08-39,s05bq01_2a,s05bq01_2ac,"16,37",noise,,0.5,ignore,Aucun signal exploitable detecte.
+b0e347ebe8df4ab3ac831ae6af6963ba,62-21-08-39,s05bq01_2a,s05bq01_2ac,"51,53",noise,,0.5,ignore,Aucun signal exploitable detecte.
+b0e347ebe8df4ab3ac831ae6af6963ba,62-21-08-39,s05bq01_2a,s05bq01_2ac,"67,90",noise,,0.5,ignore,Aucun signal exploitable detecte.
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_2a,s05bq01_2ac,"1,75",noise,,0.5,ignore,Aucun signal exploitable detecte.
+6328446f308e46a09dede380220b4ba5,33-54-58-37,s05bq01_2a,s05bq01_2ac,"63,64",noise,,0.5,ignore,Aucun signal exploitable detecte.
+6328446f308e46a09dede380220b4ba5,33-54-58-37,s05bq01_2a,s05bq01_2ac,"28,63",noise,,0.5,ignore,Aucun signal exploitable detecte.
+6328446f308e46a09dede380220b4ba5,33-54-58-37,s05bq01_2a,s05bq01_2ac,"92,25",noise,,0.5,ignore,Aucun signal exploitable detecte.
+18b697738b32409ead4ad8df3f3c682a,42-37-18-71,s05bq01_2a,s05bq01_2ac,"2,49",noise,,0.5,ignore,Aucun signal exploitable detecte.
+18b697738b32409ead4ad8df3f3c682a,42-37-18-71,s05bq01_2a,s05bq01_2ac,"2,49",noise,,0.5,ignore,Aucun signal exploitable detecte.
+18b697738b32409ead4ad8df3f3c682a,42-37-18-71,s05bq01_2a,s05bq01_2ac,"4,98",noise,,0.5,ignore,Aucun signal exploitable detecte.
+0042999ada5d4078a288d77c67f5f926,98-93-20-87,s05bq01_2a,s05bq01_2ac,"1,3",noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,s05bq01_2a,s05bq01_2ac,"12,97",noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,s05bq01_2a,s05bq01_2ac,"12,85",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_2a,s05bq01_2ac,"0,7",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_2a,s05bq01_2ac,"0,11",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_2a,s05bq01_2ac,"0,81",noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,s05bq01_2a,s05bq01_2ac,"8,03",noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,s05bq01_2a,s05bq01_2ac,"8,25",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_2a,s05bq01_2ac,"5,40",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_2a,s05bq01_2ac,"6,41",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_2a,s05bq01_2ac,"11,81",noise,,0.5,ignore,Aucun signal exploitable detecte.
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_2b,s05bq01_2ba,"78,5",noise,,0.5,ignore,Aucun signal exploitable detecte.
+7ea8bfed949b41818f07d725fcebee8e,09-92-95-52,s05bq01_2b,s05bq01_2ba,P et on,noise,,0.5,ignore,Aucun signal exploitable detecte.
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_2b,s05bq01_2bb,"0,22",noise,,0.5,ignore,Aucun signal exploitable detecte.
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_3a,s05bq01_3aa,"14,90",noise,,0.5,ignore,Aucun signal exploitable detecte.
+fba6c960d9434f4e83d7a6d760c032ba,04-95-58-01,s05bq01_3a,s05bq01_3aa,17.14,noise,,0.5,ignore,Aucun signal exploitable detecte.
+fba6c960d9434f4e83d7a6d760c032ba,04-95-58-01,s05bq01_3a,s05bq01_3aa,17.14,noise,,0.5,ignore,Aucun signal exploitable detecte.
+fba6c960d9434f4e83d7a6d760c032ba,04-95-58-01,s05bq01_3a,s05bq01_3aa,34.28,noise,,0.5,ignore,Aucun signal exploitable detecte.
+b0e347ebe8df4ab3ac831ae6af6963ba,62-21-08-39,s05bq01_3a,s05bq01_3aa,"44,34",noise,,0.5,ignore,Aucun signal exploitable detecte.
+b0e347ebe8df4ab3ac831ae6af6963ba,62-21-08-39,s05bq01_3a,s05bq01_3aa,"30,61",noise,,0.5,ignore,Aucun signal exploitable detecte.
+b0e347ebe8df4ab3ac831ae6af6963ba,62-21-08-39,s05bq01_3a,s05bq01_3aa,"74,95",noise,,0.5,ignore,Aucun signal exploitable detecte.
+bcfcff5fc6d14cea825289e3245b3e6d,85-34-71-88,s05bq01_3a,s05bq01_3aa,"9,5",noise,,0.5,ignore,Aucun signal exploitable detecte.
+bcfcff5fc6d14cea825289e3245b3e6d,85-34-71-88,s05bq01_3a,s05bq01_3aa,"7,5",noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,s05bq01_3a,s05bq01_3aa,Non defini par le système,noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_3a,s05bq01_3aa,"1,57",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_3a,s05bq01_3aa,"1,04",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_3a,s05bq01_3aa,"0,52",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_3a,s05bq01_3aa,"11,56",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_3a,s05bq01_3aa,"8,66",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_3a,s05bq01_3aa,"20,22",noise,,0.5,ignore,Aucun signal exploitable detecte.
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_3a,s05bq01_3ac,"11,17",noise,,0.5,ignore,Aucun signal exploitable detecte.
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_3a,s05bq01_3ac,"11,17",noise,,0.5,ignore,Aucun signal exploitable detecte.
+fba6c960d9434f4e83d7a6d760c032ba,04-95-58-01,s05bq01_3a,s05bq01_3ac,10.71,noise,,0.5,ignore,Aucun signal exploitable detecte.
+fba6c960d9434f4e83d7a6d760c032ba,04-95-58-01,s05bq01_3a,s05bq01_3ac,10.71,noise,,0.5,ignore,Aucun signal exploitable detecte.
+fba6c960d9434f4e83d7a6d760c032ba,04-95-58-01,s05bq01_3a,s05bq01_3ac,21.42,noise,,0.5,ignore,Aucun signal exploitable detecte.
+b0e347ebe8df4ab3ac831ae6af6963ba,62-21-08-39,s05bq01_3a,s05bq01_3ac,"38,83",noise,,0.5,ignore,Aucun signal exploitable detecte.
+b0e347ebe8df4ab3ac831ae6af6963ba,62-21-08-39,s05bq01_3a,s05bq01_3ac,"26,77",noise,,0.5,ignore,Aucun signal exploitable detecte.
+b0e347ebe8df4ab3ac831ae6af6963ba,62-21-08-39,s05bq01_3a,s05bq01_3ac,"65,60",noise,,0.5,ignore,Aucun signal exploitable detecte.
+bcfcff5fc6d14cea825289e3245b3e6d,85-34-71-88,s05bq01_3a,s05bq01_3ac,"8,3",noise,,0.5,ignore,Aucun signal exploitable detecte.
+bcfcff5fc6d14cea825289e3245b3e6d,85-34-71-88,s05bq01_3a,s05bq01_3ac,"4,4",noise,,0.5,ignore,Aucun signal exploitable detecte.
+bcfcff5fc6d14cea825289e3245b3e6d,85-34-71-88,s05bq01_3a,s05bq01_3ac,"12,8",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_3a,s05bq01_3ac,"0,03",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_3a,s05bq01_3ac,"0,02",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_3a,s05bq01_3ac,"0,02",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_3a,s05bq01_3ac,"7,15",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_3a,s05bq01_3ac,"5,23",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_3a,s05bq01_3ac,"12,38",noise,,0.5,ignore,Aucun signal exploitable detecte.
+7ea8bfed949b41818f07d725fcebee8e,09-92-95-52,s05bq01_3b,s05bq01_3ba,problème 4,noise,,0.5,ignore,Aucun signal exploitable detecte.
+6841faa99d2c4ecc9ce4f264fff687d5,36-85-54-63,s05bq01_3b,s05bq01_3ba,"""non applicable """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_3b,s05bq01_3bc,"11,96",noise,,0.5,ignore,Aucun signal exploitable detecte.
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_3b,s05bq01_3bc,"45,77",noise,,0.5,ignore,Aucun signal exploitable detecte.
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_4a,s05bq01_4aa,"17,99",noise,,0.5,ignore,Aucun signal exploitable detecte.
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_4a,s05bq01_4aa,"7,79",noise,,0.5,ignore,Aucun signal exploitable detecte.
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_4a,s05bq01_4aa,"40,37",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_4a,s05bq01_4aa,"12,70",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_4a,s05bq01_4aa,"8,19",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_4a,s05bq01_4aa,"8,19",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_4a,s05bq01_4aa,"9,84",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_4a,s05bq01_4aa,"11,59",noise,,0.5,ignore,Aucun signal exploitable detecte.
+fba6c960d9434f4e83d7a6d760c032ba,04-95-58-01,s05bq01_4a,s05bq01_4aa,17.85,noise,,0.5,ignore,Aucun signal exploitable detecte.
+fba6c960d9434f4e83d7a6d760c032ba,04-95-58-01,s05bq01_4a,s05bq01_4aa,10.8,noise,,0.5,ignore,Aucun signal exploitable detecte.
+fba6c960d9434f4e83d7a6d760c032ba,04-95-58-01,s05bq01_4a,s05bq01_4aa,2865,noise,,0.5,ignore,Aucun signal exploitable detecte.
+fba6c960d9434f4e83d7a6d760c032ba,04-95-58-01,s05bq01_4a,s05bq01_4aa,28.65,noise,,0.5,ignore,Aucun signal exploitable detecte.
+b0e347ebe8df4ab3ac831ae6af6963ba,62-21-08-39,s05bq01_4a,s05bq01_4aa,"33,79",noise,,0.5,ignore,Aucun signal exploitable detecte.
+b0e347ebe8df4ab3ac831ae6af6963ba,62-21-08-39,s05bq01_4a,s05bq01_4aa,"3,17",noise,,0.5,ignore,Aucun signal exploitable detecte.
+b0e347ebe8df4ab3ac831ae6af6963ba,62-21-08-39,s05bq01_4a,s05bq01_4aa,"1,34",noise,,0.5,ignore,Aucun signal exploitable detecte.
+b0e347ebe8df4ab3ac831ae6af6963ba,62-21-08-39,s05bq01_4a,s05bq01_4aa,"38,30",noise,,0.5,ignore,Aucun signal exploitable detecte.
+7f5fcd074fd24d50a7692e26234ce39c,20-23-52-05,s05bq01_4a,s05bq01_4aa,"21,25",noise,,0.5,ignore,Aucun signal exploitable detecte.
+6328446f308e46a09dede380220b4ba5,33-54-58-37,s05bq01_4a,s05bq01_4aa,"43,17",noise,,0.5,ignore,Aucun signal exploitable detecte.
+6328446f308e46a09dede380220b4ba5,33-54-58-37,s05bq01_4a,s05bq01_4aa,"19,90",noise,,0.5,ignore,Aucun signal exploitable detecte.
+06b2569a3c234f18b182866619db78c4,54-87-19-89,s05bq01_4a,s05bq01_4aa,"2,55",noise,,0.5,ignore,Aucun signal exploitable detecte.
+06b2569a3c234f18b182866619db78c4,54-87-19-89,s05bq01_4a,s05bq01_4aa,"3,21",noise,,0.5,ignore,Aucun signal exploitable detecte.
+06b2569a3c234f18b182866619db78c4,54-87-19-89,s05bq01_4a,s05bq01_4aa,"0,41",noise,,0.5,ignore,Aucun signal exploitable detecte.
+06b2569a3c234f18b182866619db78c4,54-87-19-89,s05bq01_4a,s05bq01_4aa,"6,17",noise,,0.5,ignore,Aucun signal exploitable detecte.
+abf217cf2a9c4ef09d66a995adf316a8,49-53-60-81,s05bq01_4a,s05bq01_4aa,"2,5",noise,,0.5,ignore,Aucun signal exploitable detecte.
+abf217cf2a9c4ef09d66a995adf316a8,49-53-60-81,s05bq01_4a,s05bq01_4aa,"0,2",noise,,0.5,ignore,Aucun signal exploitable detecte.
+abf217cf2a9c4ef09d66a995adf316a8,49-53-60-81,s05bq01_4a,s05bq01_4aa,"0,2",noise,,0.5,ignore,Aucun signal exploitable detecte.
+abf217cf2a9c4ef09d66a995adf316a8,49-53-60-81,s05bq01_4a,s05bq01_4aa,"2,9",noise,,0.5,ignore,Aucun signal exploitable detecte.
+abf217cf2a9c4ef09d66a995adf316a8,49-53-60-81,s05bq01_4a,s05bq01_4aa,"2,7",noise,,0.5,ignore,Aucun signal exploitable detecte.
+6328446f308e46a09dede380220b4ba5,33-54-58-37,s05bq01_4a,s05bq01_4aa,"8,45",noise,,0.5,ignore,Aucun signal exploitable detecte.
+6328446f308e46a09dede380220b4ba5,33-54-58-37,s05bq01_4a,s05bq01_4aa,"71,52",noise,,0.5,ignore,Aucun signal exploitable detecte.
+18b697738b32409ead4ad8df3f3c682a,42-37-18-71,s05bq01_4a,s05bq01_4aa,"6,41",noise,,0.5,ignore,Aucun signal exploitable detecte.
+18b697738b32409ead4ad8df3f3c682a,42-37-18-71,s05bq01_4a,s05bq01_4aa,"6,41",noise,,0.5,ignore,Aucun signal exploitable detecte.
+bcfcff5fc6d14cea825289e3245b3e6d,85-34-71-88,s05bq01_4a,s05bq01_4aa,"7,55",noise,,0.5,ignore,Aucun signal exploitable detecte.
+e13cd67b11904b8a8f5eacfab3a3d7d2,85-77-71-31,s05bq01_4a,s05bq01_4aa,"4,25",noise,,0.5,ignore,Aucun signal exploitable detecte.
+e13cd67b11904b8a8f5eacfab3a3d7d2,85-77-71-31,s05bq01_4a,s05bq01_4aa,"1,09",noise,,0.5,ignore,Aucun signal exploitable detecte.
+e13cd67b11904b8a8f5eacfab3a3d7d2,85-77-71-31,s05bq01_4a,s05bq01_4aa,"5,92",noise,,0.5,ignore,Aucun signal exploitable detecte.
+e13cd67b11904b8a8f5eacfab3a3d7d2,85-77-71-31,s05bq01_4a,s05bq01_4aa,Region de Diourbel,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e13cd67b11904b8a8f5eacfab3a3d7d2,85-77-71-31,s05bq01_4a,s05bq01_4aa,region de Dakar,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e13cd67b11904b8a8f5eacfab3a3d7d2,85-77-71-31,s05bq01_4a,s05bq01_4aa,"0,58",noise,,0.5,ignore,Aucun signal exploitable detecte.
+e13cd67b11904b8a8f5eacfab3a3d7d2,85-77-71-31,s05bq01_4a,s05bq01_4aa,region de thies,noise,,0.5,ignore,Aucun signal exploitable detecte.
+0042999ada5d4078a288d77c67f5f926,98-93-20-87,s05bq01_4a,s05bq01_4aa,"3,7",noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,s05bq01_4a,s05bq01_4aa,"16,06",noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,s05bq01_4a,s05bq01_4aa,"12,96",noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,s05bq01_4a,s05bq01_4aa,"29,02",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_4a,s05bq01_4aa,"1,25",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_4a,s05bq01_4aa,"""Région Dakar """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_4a,s05bq01_4aa,"0,25",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_4a,s05bq01_4aa,Région thies,noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_4a,s05bq01_4aa,"0,37",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_4a,s05bq01_4aa,"""Région Diourbel """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_4a,s05bq01_4aa,"1,87",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_4a,s05bq01_4aa,"10,44",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_4a,s05bq01_4aa,"2,87",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_4a,s05bq01_4aa,"6,80",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_4a,s05bq01_4aa,"20,11",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_4a,s05bq01_4aa,"7,68",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_4a,s05bq01_4aa,"36,61",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_4a,s05bq01_4aa,"9,39",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_4a,s05bq01_4aa,"8,56",noise,,0.5,ignore,Aucun signal exploitable detecte.
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_4a,s05bq01_4ac,"7,10",noise,,0.5,ignore,Aucun signal exploitable detecte.
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_4a,s05bq01_4ac,"12,12",noise,,0.5,ignore,Aucun signal exploitable detecte.
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_4a,s05bq01_4ac,"6,07",noise,,0.5,ignore,Aucun signal exploitable detecte.
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_4a,s05bq01_4ac,"25,29",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_4a,s05bq01_4ac,"6,34",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_4a,s05bq01_4ac,"3,26",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_4a,s05bq01_4ac,"6,87",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_4a,s05bq01_4ac,"5,84",noise,,0.5,ignore,Aucun signal exploitable detecte.
+fba6c960d9434f4e83d7a6d760c032ba,04-95-58-01,s05bq01_4a,s05bq01_4ac,5.43,noise,,0.5,ignore,Aucun signal exploitable detecte.
+fba6c960d9434f4e83d7a6d760c032ba,04-95-58-01,s05bq01_4a,s05bq01_4ac,5.43,noise,,0.5,ignore,Aucun signal exploitable detecte.
+fba6c960d9434f4e83d7a6d760c032ba,04-95-58-01,s05bq01_4a,s05bq01_4ac,10.97,noise,,0.5,ignore,Aucun signal exploitable detecte.
+b0e347ebe8df4ab3ac831ae6af6963ba,62-21-08-39,s05bq01_4a,s05bq01_4ac,"19,02",noise,,0.5,ignore,Aucun signal exploitable detecte.
+b0e347ebe8df4ab3ac831ae6af6963ba,62-21-08-39,s05bq01_4a,s05bq01_4ac,"0,33",noise,,0.5,ignore,Aucun signal exploitable detecte.
+b0e347ebe8df4ab3ac831ae6af6963ba,62-21-08-39,s05bq01_4a,s05bq01_4ac,"19,35",noise,,0.5,ignore,Aucun signal exploitable detecte.
+6328446f308e46a09dede380220b4ba5,33-54-58-37,s05bq01_4a,s05bq01_4ac,"43,56",noise,,0.5,ignore,Aucun signal exploitable detecte.
+6328446f308e46a09dede380220b4ba5,33-54-58-37,s05bq01_4a,s05bq01_4ac,"22,62",noise,,0.5,ignore,Aucun signal exploitable detecte.
+06b2569a3c234f18b182866619db78c4,54-87-19-89,s05bq01_4a,s05bq01_4ac,"17,55",noise,,0.5,ignore,Aucun signal exploitable detecte.
+06b2569a3c234f18b182866619db78c4,54-87-19-89,s05bq01_4a,s05bq01_4ac,"13,65",noise,,0.5,ignore,Aucun signal exploitable detecte.
+06b2569a3c234f18b182866619db78c4,54-87-19-89,s05bq01_4a,s05bq01_4ac,"0,87",noise,,0.5,ignore,Aucun signal exploitable detecte.
+06b2569a3c234f18b182866619db78c4,54-87-19-89,s05bq01_4a,s05bq01_4ac,"17,68",noise,,0.5,ignore,Aucun signal exploitable detecte.
+abf217cf2a9c4ef09d66a995adf316a8,49-53-60-81,s05bq01_4a,s05bq01_4ac,"1,4",noise,,0.5,ignore,Aucun signal exploitable detecte.
+abf217cf2a9c4ef09d66a995adf316a8,49-53-60-81,s05bq01_4a,s05bq01_4ac,"0,8",noise,,0.5,ignore,Aucun signal exploitable detecte.
+abf217cf2a9c4ef09d66a995adf316a8,49-53-60-81,s05bq01_4a,s05bq01_4ac,"0,6",noise,,0.5,ignore,Aucun signal exploitable detecte.
+abf217cf2a9c4ef09d66a995adf316a8,49-53-60-81,s05bq01_4a,s05bq01_4ac,"3,8",noise,,0.5,ignore,Aucun signal exploitable detecte.
+abf217cf2a9c4ef09d66a995adf316a8,49-53-60-81,s05bq01_4a,s05bq01_4ac,"6,3",noise,,0.5,ignore,Aucun signal exploitable detecte.
+6328446f308e46a09dede380220b4ba5,33-54-58-37,s05bq01_4a,s05bq01_4ac,"8,25",noise,,0.5,ignore,Aucun signal exploitable detecte.
+6328446f308e46a09dede380220b4ba5,33-54-58-37,s05bq01_4a,s05bq01_4ac,"74,43",noise,,0.5,ignore,Aucun signal exploitable detecte.
+18b697738b32409ead4ad8df3f3c682a,42-37-18-71,s05bq01_4a,s05bq01_4ac,"2,49",noise,,0.5,ignore,Aucun signal exploitable detecte.
+18b697738b32409ead4ad8df3f3c682a,42-37-18-71,s05bq01_4a,s05bq01_4ac,"2,49",noise,,0.5,ignore,Aucun signal exploitable detecte.
+bcfcff5fc6d14cea825289e3245b3e6d,85-34-71-88,s05bq01_4a,s05bq01_4ac,"4,12",noise,,0.5,ignore,Aucun signal exploitable detecte.
+bcfcff5fc6d14cea825289e3245b3e6d,85-34-71-88,s05bq01_4a,s05bq01_4ac,"10,05",noise,,0.5,ignore,Aucun signal exploitable detecte.
+bcfcff5fc6d14cea825289e3245b3e6d,85-34-71-88,s05bq01_4a,s05bq01_4ac,"1,27",noise,,0.5,ignore,Aucun signal exploitable detecte.
+bcfcff5fc6d14cea825289e3245b3e6d,85-34-71-88,s05bq01_4a,s05bq01_4ac,"15,32",noise,,0.5,ignore,Aucun signal exploitable detecte.
+e13cd67b11904b8a8f5eacfab3a3d7d2,85-77-71-31,s05bq01_4a,s05bq01_4ac,"17,29",noise,,0.5,ignore,Aucun signal exploitable detecte.
+e13cd67b11904b8a8f5eacfab3a3d7d2,85-77-71-31,s05bq01_4a,s05bq01_4ac,"17,26",noise,,0.5,ignore,Aucun signal exploitable detecte.
+e13cd67b11904b8a8f5eacfab3a3d7d2,85-77-71-31,s05bq01_4a,s05bq01_4ac,"0,26",noise,,0.5,ignore,Aucun signal exploitable detecte.
+0042999ada5d4078a288d77c67f5f926,98-93-20-87,s05bq01_4a,s05bq01_4ac,"1,3",noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,s05bq01_4a,s05bq01_4ac,"10,59",noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,s05bq01_4a,s05bq01_4ac,"6,06",noise,,0.5,ignore,Aucun signal exploitable detecte.
+260914b7f2e243138e761905d051c27c,06-67-58-48,s05bq01_4a,s05bq01_4ac,"16,65",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_4a,s05bq01_4ac,"0,55",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_4a,s05bq01_4ac,"0,07",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_4a,s05bq01_4ac,"0,18",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_4a,s05bq01_4ac,"0,8",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_4a,s05bq01_4ac,"6,15",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_4a,s05bq01_4ac,"1,63",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_4a,s05bq01_4ac,"5,29",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_4a,s05bq01_4ac,"13,07",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_4a,s05bq01_4ac,"0,207",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_4a,s05bq01_4ac,"0,033",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_4a,s05bq01_4ac,"0,037",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_4a,s05bq01_4ac,"5,18",noise,,0.5,ignore,Aucun signal exploitable detecte.
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,s05bq01_4ba,"73,9",noise,,0.5,ignore,Aucun signal exploitable detecte.
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_4b,s05bq01_4ba,"97,97",noise,,0.5,ignore,Aucun signal exploitable detecte.
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_4b,s05bq01_4ba,"0,30",noise,,0.5,ignore,Aucun signal exploitable detecte.
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_4b,s05bq01_4ba,"0,63",noise,,0.5,ignore,Aucun signal exploitable detecte.
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_4b,s05bq01_4ba,"0,42",noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s05bq01_4b,s05bq01_4ba,"0,16",noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s05bq01_4b,s05bq01_4ba,"0,64",noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s05bq01_4b,s05bq01_4ba,"0,4",noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s05bq01_4b,s05bq01_4ba,"0,17 arrondi",noise,,0.5,ignore,Aucun signal exploitable detecte.
+13a080cc300d4ef29c992ed1b5f2fdb8,87-72-23-84,s05bq01_4b,s05bq01_4ba,c’est 24 547 081 507,noise,,0.5,ignore,Aucun signal exploitable detecte.
+13a080cc300d4ef29c992ed1b5f2fdb8,87-72-23-84,s05bq01_4b,s05bq01_4ba,c’est 24 547 081 507,noise,,0.5,ignore,Aucun signal exploitable detecte.
+884a387a912b44e5ae06b6695f01483a,31-85-57-62,s05bq01_4b,s05bq01_4ba,"""en milliards """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_4b,s05bq01_4bb,"3,9",noise,,0.5,ignore,Aucun signal exploitable detecte.
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,s05bq01_4bb,"0,03",noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s05bq01_4b,s05bq01_4bb,"0,22",noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s05bq01_4b,s05bq01_4bb,"0,63",noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s05bq01_4b,s05bq01_4bb,"0,76",noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s05bq01_4b,s05bq01_4bb,"0,11 arrondi",noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s05bq01_4b,s05bq01_4bb,"0,38",noise,,0.5,ignore,Aucun signal exploitable detecte.
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_4b,s05bq01_4bc,"98,92",noise,,0.5,ignore,Aucun signal exploitable detecte.
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,s05bq01_4bc,"85,52",noise,,0.5,ignore,Aucun signal exploitable detecte.
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,s05bq01_4bc,"1,23",noise,,0.5,ignore,Aucun signal exploitable detecte.
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,s05bq01_4bc,"1,08",noise,,0.5,ignore,Aucun signal exploitable detecte.
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,s05bq01_4bc,1 32,noise,,0.5,ignore,Aucun signal exploitable detecte.
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,s05bq01_4bc,"5,31",noise,,0.5,ignore,Aucun signal exploitable detecte.
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,s05bq01_4bc,"5,54",noise,,0.5,ignore,Aucun signal exploitable detecte.
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_4b,s05bq01_4bc,"98,92",noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s05bq01_4b,s05bq01_4bc,"0,07",noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s05bq01_4b,s05bq01_4bc,"1,44",noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s05bq01_4b,s05bq01_4bc,"0,59  arrondi",noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s05bq01_4b,s05bq01_4bc,"0,37 arrondi",noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s05bq01_4b,s05bq01_4bc,"0,02 arrondi",noise,,0.5,ignore,Aucun signal exploitable detecte.
+13a080cc300d4ef29c992ed1b5f2fdb8,87-72-23-84,s05bq01_4b,s05bq01_4bc,c’est 1 156 354 918,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d7f94e063fdc4be095e990a94dce3c95,28-57-87-70,s05bq01_5a_R,s05bq01_5aa,"30,19",noise,,0.5,ignore,Aucun signal exploitable detecte.
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_5a_R,s05bq01_5aa,"17,30",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_5a_R,s05bq01_5aa,"6,54",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_5a_R,s05bq01_5aa,"2,16",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_5a_R,s05bq01_5aa,"9,80",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_5a_R,s05bq01_5aa,"3,03",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_5a_R,s05bq01_5aa,"13,96",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_5a_R,s05bq01_5aa,"10,52",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_5a_R,s05bq01_5aa,"0,28",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_5a_R,s05bq01_5aa,"10,52",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_5a_R,s05bq01_5aa,"8,44",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_5a_R,s05bq01_5aa,"3,19",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_5a_R,s05bq01_5aa,"16,42",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_5a_R,s05bq01_5aa,"9,68",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_5a_R,s05bq01_5aa,"10,58",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_5a_R,s05bq01_5aa,"8,42",noise,,0.5,ignore,Aucun signal exploitable detecte.
+6328446f308e46a09dede380220b4ba5,33-54-58-37,s05bq01_5a_R,s05bq01_5aa,"1,25",noise,,0.5,ignore,Aucun signal exploitable detecte.
+6328446f308e46a09dede380220b4ba5,33-54-58-37,s05bq01_5a_R,s05bq01_5aa,"1,19",noise,,0.5,ignore,Aucun signal exploitable detecte.
+6328446f308e46a09dede380220b4ba5,33-54-58-37,s05bq01_5a_R,s05bq01_5aa,"1,11",noise,,0.5,ignore,Aucun signal exploitable detecte.
+6328446f308e46a09dede380220b4ba5,33-54-58-37,s05bq01_5a_R,s05bq01_5aa,"7,11",noise,,0.5,ignore,Aucun signal exploitable detecte.
+fdb251ca222c4de9b29925f7d6dd2543,75-76-03-10,s05bq01_5a_R,s05bq01_5aa,non pratiqué en 2024,noise,,0.5,ignore,Aucun signal exploitable detecte.
+abf217cf2a9c4ef09d66a995adf316a8,49-53-60-81,s05bq01_5a_R,s05bq01_5aa,"1,76",noise,,0.5,ignore,Aucun signal exploitable detecte.
+810cadc0b94a475faeca4f898f05317c,21-17-01-62,s05bq01_5a_R,s05bq01_5aa,18.05,noise,,0.5,ignore,Aucun signal exploitable detecte.
+18b697738b32409ead4ad8df3f3c682a,42-37-18-71,s05bq01_5a_R,s05bq01_5aa,"6,41",noise,,0.5,ignore,Aucun signal exploitable detecte.
+18b697738b32409ead4ad8df3f3c682a,42-37-18-71,s05bq01_5a_R,s05bq01_5aa,"6,41",noise,,0.5,ignore,Aucun signal exploitable detecte.
+18b697738b32409ead4ad8df3f3c682a,42-37-18-71,s05bq01_5a_R,s05bq01_5aa,"6,41",noise,,0.5,ignore,Aucun signal exploitable detecte.
+18b697738b32409ead4ad8df3f3c682a,42-37-18-71,s05bq01_5a_R,s05bq01_5aa,"6,41",noise,,0.5,ignore,Aucun signal exploitable detecte.
+18b697738b32409ead4ad8df3f3c682a,42-37-18-71,s05bq01_5a_R,s05bq01_5aa,"6,41",noise,,0.5,ignore,Aucun signal exploitable detecte.
+18b697738b32409ead4ad8df3f3c682a,42-37-18-71,s05bq01_5a_R,s05bq01_5aa,"6,41",noise,,0.5,ignore,Aucun signal exploitable detecte.
+0042999ada5d4078a288d77c67f5f926,98-93-20-87,s05bq01_5a_R,s05bq01_5aa,"3,7",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_5a_R,s05bq01_5aa,"0,24",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_5a_R,s05bq01_5aa,"0,24",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_5a_R,s05bq01_5aa,"1,96",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_5a_R,s05bq01_5aa,"0,03",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_5a_R,s05bq01_5aa,"0,05",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_5a_R,s05bq01_5aa,"0,13",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_5a_R,s05bq01_5aa,"14,63",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_5a_R,s05bq01_5aa,"8,97",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_5a_R,s05bq01_5aa,"9,74",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_5a_R,s05bq01_5aa,"10,13",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_5a_R,s05bq01_5aa,"23,10",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_5a_R,s05bq01_5aa,"12,72",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_5a_R,s05bq01_5aa,"4,67",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_5a_R,s05bq01_5aa,"0,78",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_5a_R,s05bq01_5aa,"10,08",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_5a_R,s05bq01_5aa,"2,20",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_5a_R,s05bq01_5aa,"63,54",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_5a_R,s05bq01_5aa,"0,72",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_5a_R,s05bq01_5aa,"0,60",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_5a_R,s05bq01_5aa,"8,64",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_5a_R,s05bq01_5aa,"6,57",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_5a_R,s05bq01_5aa,"10,63",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_5a_R,s05bq01_5aa,"2,79",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_5a_R,s05bq01_5aa,"8,26",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_5a_R,s05bq01_5aa,"2,48",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_5a_R,s05bq01_5aa,"9,41",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_5a_R,s05bq01_5aa,"8,88",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_5a_R,s05bq01_5aa,"16,57",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_5a_R,s05bq01_5aa,"64,61",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_5a_R,s05bq01_5aa,"8,24",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_5a_R,s05bq01_5aa,"24,80",noise,,0.5,ignore,Aucun signal exploitable detecte.
+d7f94e063fdc4be095e990a94dce3c95,28-57-87-70,s05bq01_5a_R,s05bq01_5ab,"15,29",noise,,0.5,ignore,Aucun signal exploitable detecte.
+810cadc0b94a475faeca4f898f05317c,21-17-01-62,s05bq01_5a_R,s05bq01_5ab,16.50,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d7f94e063fdc4be095e990a94dce3c95,28-57-87-70,s05bq01_5a_R,s05bq01_5ac,"13,69",noise,,0.5,ignore,Aucun signal exploitable detecte.
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_5a_R,s05bq01_5ac,"5,90",noise,,0.5,ignore,Aucun signal exploitable detecte.
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_5a_R,s05bq01_5ac,"2,22",noise,,0.5,ignore,Aucun signal exploitable detecte.
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_5a_R,s05bq01_5ac,"15,29",noise,,0.5,ignore,Aucun signal exploitable detecte.
+7bf5850faca14ddb9600aef0095544a5,10-67-43-00,s05bq01_5a_R,s05bq01_5ac,"85,25",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_5a_R,s05bq01_5ac,"4,80",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_5a_R,s05bq01_5ac,"5,92",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_5a_R,s05bq01_5ac,"1,14",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_5a_R,s05bq01_5ac,"7,61",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_5a_R,s05bq01_5ac,"4,87",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_5a_R,s05bq01_5ac,"4,87",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_5a_R,s05bq01_5ac,"3,08",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_5a_R,s05bq01_5ac,"0,64",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_5a_R,s05bq01_5ac,"5,25",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_5a_R,s05bq01_5ac,"3,91",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_5a_R,s05bq01_5ac,"5,30",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s05bq01_5a_R,s05bq01_5ac,"8,09",noise,,0.5,ignore,Aucun signal exploitable detecte.
+6328446f308e46a09dede380220b4ba5,33-54-58-37,s05bq01_5a_R,s05bq01_5ac,"0,91",noise,,0.5,ignore,Aucun signal exploitable detecte.
+6328446f308e46a09dede380220b4ba5,33-54-58-37,s05bq01_5a_R,s05bq01_5ac,"0,64",noise,,0.5,ignore,Aucun signal exploitable detecte.
+6328446f308e46a09dede380220b4ba5,33-54-58-37,s05bq01_5a_R,s05bq01_5ac,"0,65",noise,,0.5,ignore,Aucun signal exploitable detecte.
+6328446f308e46a09dede380220b4ba5,33-54-58-37,s05bq01_5a_R,s05bq01_5ac,"5,07",noise,,0.5,ignore,Aucun signal exploitable detecte.
+abf217cf2a9c4ef09d66a995adf316a8,49-53-60-81,s05bq01_5a_R,s05bq01_5ac,"1,54",noise,,0.5,ignore,Aucun signal exploitable detecte.
+abf217cf2a9c4ef09d66a995adf316a8,49-53-60-81,s05bq01_5a_R,s05bq01_5ac,"0,9",noise,,0.5,ignore,Aucun signal exploitable detecte.
+810cadc0b94a475faeca4f898f05317c,21-17-01-62,s05bq01_5a_R,s05bq01_5ac,13.4,noise,,0.5,ignore,Aucun signal exploitable detecte.
+18b697738b32409ead4ad8df3f3c682a,42-37-18-71,s05bq01_5a_R,s05bq01_5ac,"2,49",noise,,0.5,ignore,Aucun signal exploitable detecte.
+18b697738b32409ead4ad8df3f3c682a,42-37-18-71,s05bq01_5a_R,s05bq01_5ac,"2,49",noise,,0.5,ignore,Aucun signal exploitable detecte.
+18b697738b32409ead4ad8df3f3c682a,42-37-18-71,s05bq01_5a_R,s05bq01_5ac,"2,49",noise,,0.5,ignore,Aucun signal exploitable detecte.
+18b697738b32409ead4ad8df3f3c682a,42-37-18-71,s05bq01_5a_R,s05bq01_5ac,"2,49",noise,,0.5,ignore,Aucun signal exploitable detecte.
+18b697738b32409ead4ad8df3f3c682a,42-37-18-71,s05bq01_5a_R,s05bq01_5ac,"2,49",noise,,0.5,ignore,Aucun signal exploitable detecte.
+18b697738b32409ead4ad8df3f3c682a,42-37-18-71,s05bq01_5a_R,s05bq01_5ac,"2,49",noise,,0.5,ignore,Aucun signal exploitable detecte.
+18b697738b32409ead4ad8df3f3c682a,42-37-18-71,s05bq01_5a_R,s05bq01_5ac,"2,49",noise,,0.5,ignore,Aucun signal exploitable detecte.
+0042999ada5d4078a288d77c67f5f926,98-93-20-87,s05bq01_5a_R,s05bq01_5ac,"1,3",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_5a_R,s05bq01_5ac,"0,11",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_5a_R,s05bq01_5ac,"0,11",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_5a_R,s05bq01_5ac,"0,8",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_5a_R,s05bq01_5ac,"0,02",noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,s05bq01_5a_R,s05bq01_5ac,"0,03",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_5a_R,s05bq01_5ac,"11,73",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_5a_R,s05bq01_5ac,"8,97",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_5a_R,s05bq01_5ac,"5,90",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_5a_R,s05bq01_5ac,"5,54",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_5a_R,s05bq01_5ac,"7,36",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_5a_R,s05bq01_5ac,"9,75",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_5a_R,s05bq01_5ac,"4,67",noise,,0.5,ignore,Aucun signal exploitable detecte.
+c746ea250b01487381532b0cdba96594,34-67-28-75,s05bq01_5a_R,s05bq01_5ac,"0,15",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_5a_R,s05bq01_5ac,"1,71",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_5a_R,s05bq01_5ac,"22,69",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_5a_R,s05bq01_5ac,"0,4",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_5a_R,s05bq01_5ac,"2,95",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_5a_R,s05bq01_5ac,"2,94",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_5a_R,s05bq01_5ac,"5,90",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_5a_R,s05bq01_5ac,"1,17",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_5a_R,s05bq01_5ac,"5,56",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_5a_R,s05bq01_5ac,"0,96",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_5a_R,s05bq01_5ac,"4,92",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_5a_R,s05bq01_5ac,"8,02",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_5a_R,s05bq01_5ac,"7,91",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_5a_R,s05bq01_5ac,"35,92",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_5a_R,s05bq01_5ac,"3,09",noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05bq01_5a_R,s05bq01_5ac,"4,61",noise,,0.5,ignore,Aucun signal exploitable detecte.
+35ff854be01e44e785451213ff8c45ab,57-61-88-56,,s05bq01_5b,non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,s05bq01_5ba,"0,3",noise,,0.5,ignore,Aucun signal exploitable detecte.
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,s05bq01_5ba,"2,3",noise,,0.5,ignore,Aucun signal exploitable detecte.
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s05bq01_5b_R,s05bq01_5ba,"11,9",noise,,0.5,ignore,Aucun signal exploitable detecte.
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,s05bq01_5ba,"64,02",noise,,0.5,ignore,Aucun signal exploitable detecte.
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_5b_R,s05bq01_5ba,"5,84",noise,,0.5,ignore,Aucun signal exploitable detecte.
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_5b_R,s05bq01_5ba,"9,9",noise,,0.5,ignore,Aucun signal exploitable detecte.
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s05bq01_5b_R,s05bq01_5ba,"0,43",noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s05bq01_5b_R,s05bq01_5ba,"0,19",noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s05bq01_5b_R,s05bq01_5ba,"0,38",noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s05bq01_5b_R,s05bq01_5ba,"0,03",noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s05bq01_5b_R,s05bq01_5ba,"0,07",noise,,0.5,ignore,Aucun signal exploitable detecte.
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s05bq01_5b_R,s05bq01_5ba,"2,39",noise,,0.5,ignore,Aucun signal exploitable detecte.
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s05bq01_5b_R,s05bq01_5ba,"32,61",noise,,0.5,ignore,Aucun signal exploitable detecte.
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s05bq01_5b_R,s05bq01_5ba,"4,43",noise,,0.5,ignore,Aucun signal exploitable detecte.
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s05bq01_5b_R,s05bq01_5ba,"2,44",noise,,0.5,ignore,Aucun signal exploitable detecte.
+6841faa99d2c4ecc9ce4f264fff687d5,36-85-54-63,s05bq01_5b_R,s05bq01_5ba,en millions XOF,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s05bq01_5b_R,s05bq01_5bb,"""0,12 """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s05bq01_5b_R,s05bq01_5bb,"0,5",noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s05bq01_5b_R,s05bq01_5bb,"0,04",noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s05bq01_5b_R,s05bq01_5bb,"0,07",noise,,0.5,ignore,Aucun signal exploitable detecte.
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s05bq01_5b_R,s05bq01_5bb,"90,53",noise,,0.5,ignore,Aucun signal exploitable detecte.
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s05bq01_5b_R,s05bq01_5bb,"0,37",noise,,0.5,ignore,Aucun signal exploitable detecte.
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s05bq01_5b_R,s05bq01_5bb,"0,01",noise,,0.5,ignore,Aucun signal exploitable detecte.
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,s05bq01_5bc,"0,27",noise,,0.5,ignore,Aucun signal exploitable detecte.
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,s05bq01_5bc,"7,28",noise,,0.5,ignore,Aucun signal exploitable detecte.
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,s05bq01_5bc,"32,93",noise,,0.5,ignore,Aucun signal exploitable detecte.
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,s05bq01_5bc,"16,85",noise,,0.5,ignore,Aucun signal exploitable detecte.
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,s05bq01_5bc,"0,45",noise,,0.5,ignore,Aucun signal exploitable detecte.
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,s05bq01_5bc,"4,08",noise,,0.5,ignore,Aucun signal exploitable detecte.
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,s05bq01_5bc,"5,4",noise,,0.5,ignore,Aucun signal exploitable detecte.
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,s05bq01_5bc,"0,64",noise,,0.5,ignore,Aucun signal exploitable detecte.
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,s05bq01_5bc,"0,03",noise,,0.5,ignore,Aucun signal exploitable detecte.
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,s05bq01_5bc,"0,29",noise,,0.5,ignore,Aucun signal exploitable detecte.
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s05bq01_5b_R,s05bq01_5bc,"67,95",noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s05bq01_5b_R,s05bq01_5bc,"0,5 arrondi",noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s05bq01_5b_R,s05bq01_5bc,"""0,05 """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s05bq01_5b_R,s05bq01_5bc,"0,06",noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s05bq01_5b_R,s05bq01_5bc,"0,15",noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s05bq01_5b_R,s05bq01_5bc,"0,01",noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s05bq01_5b_R,s05bq01_5bc,"0,17",noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s05bq01_5b_R,s05bq01_5bc,"0,13",noise,,0.5,ignore,Aucun signal exploitable detecte.
+e9776f2d8cec4dccb0838f217534497e,68-67-62-51,s05bq01_5b_R,s05bq01_5bc,"0,06",noise,,0.5,ignore,Aucun signal exploitable detecte.
+13a080cc300d4ef29c992ed1b5f2fdb8,87-72-23-84,s05bq01_5b_R,s05bq01_5bc,c’est 275 345 447,noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s05cq02_4,s05cq02_4a,aucune,noise,,0.5,ignore,Aucun signal exploitable detecte.
+abf217cf2a9c4ef09d66a995adf316a8,49-53-60-81,,s06q03,"""et Banque """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+fba6c960d9434f4e83d7a6d760c032ba,04-95-58-01,,s06q04,Pas d’emprunt bancaire,noise,,0.5,ignore,Aucun signal exploitable detecte.
+fba6c960d9434f4e83d7a6d760c032ba,04-95-58-01,,s06q05,Non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+18b697738b32409ead4ad8df3f3c682a,42-37-18-71,,s06q07,non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+18b697738b32409ead4ad8df3f3c682a,42-37-18-71,,s06q08,non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+e13cd67b11904b8a8f5eacfab3a3d7d2,85-77-71-31,,s06q08,non applicable,noise,,0.5,ignore,Aucun signal exploitable detecte.
+c2cf058e76d647cd84b0eb23fc951244,40-44-00-99,s07aq01a,s07aq01aa,non précisé,noise,,0.5,ignore,Aucun signal exploitable detecte.
+678a0bd89c404435919bfade3cc313e5,11-44-01-82,s07bq02b,s07bq02ba,small word,noise,,0.5,ignore,Aucun signal exploitable detecte.
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s07bq02b,s07bq02ba,"""CASH MINUTES """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s07bq02b,s07bq02ba,KORI -Nombre = 1124750241,noise,,0.5,ignore,Aucun signal exploitable detecte.
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s07bq02b,s07bq02ba,KORI -NOMBRE=1414,noise,,0.5,ignore,Aucun signal exploitable detecte.
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s07bq02b,s07bq02ba,"""MORE PAYMENT """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d7f94e063fdc4be095e990a94dce3c95,28-57-87-70,s07bq02b,s07bq02ba,wave,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s07bq02c,s07bq02ca,small wold,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d5e955e891cf42f19f6ac0071b70a2d8,32-98-46-31,s07bq02c,s07bq02ca,smallwold,noise,,0.5,ignore,Aucun signal exploitable detecte.
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s07bq02c,s07bq02ca,Kori,noise,,0.5,ignore,Aucun signal exploitable detecte.
+dba55b5c5a0a4c5487fa327dab6037c3,50-13-41-44,s07bq02c,s07bq02ca,"""MORE PAYMENT """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+6841faa99d2c4ecc9ce4f264fff687d5,36-85-54-63,s07bq02c,s07bq02ca,Montant 44666213231,noise,,0.5,ignore,Aucun signal exploitable detecte.
+6841faa99d2c4ecc9ce4f264fff687d5,36-85-54-63,s07bq02c,s07bq02ca,"""Montant """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+6841faa99d2c4ecc9ce4f264fff687d5,36-85-54-63,s07bq02c,s07bq02ca,Montant 41752547053,noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s07bq02c,s07bq02ca,wave,noise,,0.5,ignore,Aucun signal exploitable detecte.
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,s07bq02c,s07bq02ca,orang,noise,,0.5,ignore,Aucun signal exploitable detecte.
+eb9d19444311487c809c5276dba0a382,08-84-79-60,s07bq02c,s07bq02cc,donneés disponible,noise,,0.5,ignore,Aucun signal exploitable detecte.
+8973001ec3754edbb481a324d0571bb9,73-80-80-97,s08aq06a,s08aq06aa,"""En 2023 on n’en a pas """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+896707e399e04b4eafe874d62eeea502,12-76-84-68,s08aq07,s08aq07a,"49,93",noise,,0.5,ignore,Aucun signal exploitable detecte.
+896707e399e04b4eafe874d62eeea502,12-76-84-68,s08aq07,s08aq07b,"40,82",noise,,0.5,ignore,Aucun signal exploitable detecte.
+bffcd4a565ef48bdb8102ddb44438d1f,06-41-42-67,s08bq07,s08bq07d,3ans,noise,,0.5,ignore,Aucun signal exploitable detecte.
+bffcd4a565ef48bdb8102ddb44438d1f,06-41-42-67,,s09q02a,"""338897171/poste 29 """,noise,,0.5,ignore,Aucun signal exploitable detecte.
+47bd7c9257dd46c19a98d4756b34e559,93-34-88-78,,s09q02a,33815,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,,s09q02a,NUMÉRO TÉLÉPHONE 1:  784597983,noise,,0.5,ignore,Aucun signal exploitable detecte.
+8ce8af1d7afc4f98a000efd6a7863799,62-66-81-01,,s09q02a,NUMÉRO TÉLÉPHONE : 775577655,noise,,0.5,ignore,Aucun signal exploitable detecte.
+7ea8bfed949b41818f07d725fcebee8e,09-92-95-52,,s09q02a,TEL: 766444673,noise,,0.5,ignore,Aucun signal exploitable detecte.
+8aabc743d849436c803d4814559c8bf4,43-73-81-14,,s09q02a,ABDOULAYE DIÉNE 77 268 76 29,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d7d28200019e4200871ef819b83a077a,76-25-61-29,,s09q02a,NUMÉRO BUREAU : 338647370,noise,,0.5,ignore,Aucun signal exploitable detecte.
+996fe494a5a649148d796f5c7bacb6cc,40-86-60-02,,s09q02a,33869,noise,,0.5,ignore,Aucun signal exploitable detecte.
+9da0d452b89e4db683e59e0033432db2,05-56-02-19,,s09q02a,Fatima DGA 78 498 35 49,noise,,0.5,ignore,Aucun signal exploitable detecte.
+6841faa99d2c4ecc9ce4f264fff687d5,36-85-54-63,,s09q02b,777217720 / 338499850,noise,,0.5,ignore,Aucun signal exploitable detecte.
+bffcd4a565ef48bdb8102ddb44438d1f,06-41-42-67,,s09q02b,338897171 poste 29,noise,,0.5,ignore,Aucun signal exploitable detecte.
+0ef3c26535b9480d9fdd15d575bab128,35-97-80-18,,s09q02b,seynabou Ndiaye 773339936,noise,,0.5,ignore,Aucun signal exploitable detecte.
+bffcd4a565ef48bdb8102ddb44438d1f,06-41-42-67,,s09q02b,338897171/poste 22,noise,,0.5,ignore,Aucun signal exploitable detecte.
+0c9a3f6c451f48509914e8f37c5a9759,64-86-43-84,,s09q02b,MAKAME KA 771160185,noise,,0.5,ignore,Aucun signal exploitable detecte.
+0c9a3f6c451f48509914e8f37c5a9759,64-86-43-84,,s09q02b,MAKANE DIA,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,,s09q02b,NUMÉRO TÉLÉPHONE 2: 786396405,noise,,0.5,ignore,Aucun signal exploitable detecte.
+7ea8bfed949b41818f07d725fcebee8e,09-92-95-52,,s09q02b,TEL:  338233737,noise,,0.5,ignore,Aucun signal exploitable detecte.
+d7d28200019e4200871ef819b83a077a,76-25-61-29,,s09q02b,TEL PORTABLE : 782926920,noise,,0.5,ignore,Aucun signal exploitable detecte.
+a4b4fb062a044355a5e8392f13cd33af,13-92-30-16,,s09q02b,MAKAME DIA 77 116 01 85,noise,,0.5,ignore,Aucun signal exploitable detecte.

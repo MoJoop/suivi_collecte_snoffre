@@ -1,0 +1,28 @@
+interview__id,interview_key,roster,variable,comment,semantic_category,redirected_to,action_suggested,confidence,reasoning
+a2d03387eeff4b91ad933d82e741b7f3,68-49-83-79,categoriesComptes,s01bq03ab,pas d’extraction,technical_issue,,flag_for_recall,0.85,Probleme technique : 'extraction'.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s01bq04,s01bq04ab,""" problèmes extraction """,technical_issue,,flag_for_recall,0.85,Probleme technique : 'extraction'.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s01bq04,s01bq04ab,"""Problème extraction """,technical_issue,,flag_for_recall,0.85,Probleme technique : 'extraction'.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s01bq04,s01bq04bb,"""problème extraction """,technical_issue,,flag_for_recall,0.85,Probleme technique : 'extraction'.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s01bq04,s01bq04ca,"""problème extraction """,technical_issue,,flag_for_recall,0.85,Probleme technique : 'extraction'.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s01bq04,s01bq04ca,"""problème extraction """,technical_issue,,flag_for_recall,0.85,Probleme technique : 'extraction'.
+8973001ec3754edbb481a324d0571bb9,73-80-80-97,s01bq04,s01bq04cb,Problème extraction d’âge,technical_issue,,flag_for_recall,0.85,Probleme technique : 'extraction'.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02cq01b,s02cq01ba,"""Problème extraction """,technical_issue,,flag_for_recall,0.85,Probleme technique : 'extraction'.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02cq01c,s02cq01ca,"""Problème extraction """,technical_issue,,flag_for_recall,0.85,Probleme technique : 'extraction'.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02cq01c,s02cq01ca,"""Problème extraction """,technical_issue,,flag_for_recall,0.85,Probleme technique : 'extraction'.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02cq01c,s02cq01ca,"""Problème extraction """,technical_issue,,flag_for_recall,0.85,Probleme technique : 'extraction'.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02cq03b,s02cq03ba,"""Problème extraction """,technical_issue,,flag_for_recall,0.85,Probleme technique : 'extraction'.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02cq03b,s02cq03ba,"""Problème extraction """,technical_issue,,flag_for_recall,0.85,Probleme technique : 'extraction'.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02cq03b,s02cq03ba,"""Problème extraction """,technical_issue,,flag_for_recall,0.85,Probleme technique : 'extraction'.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02cq03c,s02cq03ca,"""Problème extraction """,technical_issue,,flag_for_recall,0.85,Probleme technique : 'extraction'.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02cq03c,s02cq03ca,"""Problème extraction """,technical_issue,,flag_for_recall,0.85,Probleme technique : 'extraction'.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s02cq03c,s02cq03ca,"""Problème extraction """,technical_issue,,flag_for_recall,0.85,Probleme technique : 'extraction'.
+d7d28200019e4200871ef819b83a077a,76-25-61-29,s03aq01_1,s03aq01_1a,"""Problème extraction """,technical_issue,,flag_for_recall,0.85,Probleme technique : 'extraction'.
+7ea8bfed949b41818f07d725fcebee8e,09-92-95-52,s05bq01_2b,s05bq01_2ba,"""problème extraction """,technical_issue,,flag_for_recall,0.85,Probleme technique : 'extraction'.
+7ea8bfed949b41818f07d725fcebee8e,09-92-95-52,s05bq01_2b,s05bq01_2ba,"""problème extraction """,technical_issue,,flag_for_recall,0.85,Probleme technique : 'extraction'.
+7ea8bfed949b41818f07d725fcebee8e,09-92-95-52,s05bq01_2b,s05bq01_2ba,"""Problème extraction """,technical_issue,,flag_for_recall,0.85,Probleme technique : 'extraction'.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s05bq01_3b,s05bq01_3ba,"""Problème extraction """,technical_issue,,flag_for_recall,0.85,Probleme technique : 'extraction'.
+d06b34e4ba72463a920c3b43c9d775b4,98-16-00-06,s05bq01_3b,s05bq01_3ba,"""Problème extraction """,technical_issue,,flag_for_recall,0.85,Probleme technique : 'extraction'.
+7ea8bfed949b41818f07d725fcebee8e,09-92-95-52,s05bq01_3b,s05bq01_3ba,"""Problème extraction """,technical_issue,,flag_for_recall,0.85,Probleme technique : 'extraction'.
+7ea8bfed949b41818f07d725fcebee8e,09-92-95-52,s05bq01_3b,s05bq01_3ba,"""Problème extraction """,technical_issue,,flag_for_recall,0.85,Probleme technique : 'extraction'.
+7ea8bfed949b41818f07d725fcebee8e,09-92-95-52,s05bq01_3b,s05bq01_3ba,"""Problème extraction """,technical_issue,,flag_for_recall,0.85,Probleme technique : 'extraction'.
+8973001ec3754edbb481a324d0571bb9,73-80-80-97,s08aq02,s08aq02d,Pas moyen extraction,technical_issue,,flag_for_recall,0.85,Probleme technique : 'extraction'.

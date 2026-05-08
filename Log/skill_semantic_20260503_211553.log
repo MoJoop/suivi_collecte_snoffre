@@ -1,0 +1,28 @@
+# Skill semantic-comment-extraction — 2026-05-03T21:15:53.103494
+Source     : D:\gdi_traitement__\.claude\skills\semantic-comment-extraction\data\_results.jsonl
+Output CSV : D:\gdi_traitement__\tools\semantic_extractions.csv
+Total rows : 1188
+Invalid    : 0
+
+## Distribution par categorie
+  noise                : 1028
+  business_context     :   98
+  technical_issue      :   27
+  redirect             :   27
+  not_collected        :    8
+
+## Distribution par confidence
+  >= 0.85 (auto)    : 48
+  0.70-0.84 (revue) : 5
+  < 0.70 (manuel)   : 1135
+
+## Top 10 cibles de redirection
+  GROUPE                         : 6
+  ORANGE MONEY                   : 6
+  WAVE                           : 5
+  RIA                            : 3
+  SIEGE                          : 2
+  SMALL WORLD                    : 2
+  BOA                            : 1
+  WESTERN UNION                  : 1
+  MONEYGRAM                      : 1

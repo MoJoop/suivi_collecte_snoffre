@@ -1,0 +1,9 @@
+# Skill semantic apply -- 2026-05-03T21:17:07.440556
+Target : D:\gdi_traitement__\DonneesProvisoires__
+Applique : 2  |  NoMatch : 0
+Source : D:/gdi_traitement__/tools/semantic_extractions.csv
+Conf threshold : 0.85
+
+  ! roster vide (1 cas) — skip
+  OK [typesProdDepots] s02aq01_2a iid=678a0bd8 id1= id2= old=[3, 2, 4, nan, 4] -> NaN (mark_missing_b) conf=0.85 cat=not_collected
+  OK [typesProdDepots] s02aq01_2a iid=678a0bd8 id1= id2= old=[nan, nan, nan, nan, nan] -> NaN (mark_missing_b) conf=0.85 cat=not_collected

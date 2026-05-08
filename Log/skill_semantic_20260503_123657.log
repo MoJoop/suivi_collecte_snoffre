@@ -1,0 +1,19 @@
+# Skill semantic-comment-extraction — 2026-05-03T12:36:57.393737
+Source     : C:\Users\MoJop\AppData\Local\Temp\test_classifs.jsonl
+Output CSV : D:\gdi_traitement__\tools\semantic_extractions_TEST.csv
+Total rows : 4
+Invalid    : 0
+
+## Distribution par categorie
+  noise                :    1
+  not_collected        :    1
+  redirect             :    1
+  partial_segment      :    1
+
+## Distribution par confidence
+  >= 0.85 (auto)    : 3
+  0.70-0.84 (revue) : 1
+  < 0.70 (manuel)   : 0
+
+## Top 10 cibles de redirection
+  Small World                    : 1

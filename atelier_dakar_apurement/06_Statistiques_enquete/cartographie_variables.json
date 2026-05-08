@@ -1,0 +1,6584 @@
+{
+  "fichiers": {
+    "assignment__actions.dta": {
+      "lignes": 84,
+      "colonnes": 11
+    },
+    "categoriesClients.dta": {
+      "lignes": 678,
+      "colonnes": 6
+    },
+    "categoriesComptes.dta": {
+      "lignes": 678,
+      "colonnes": 6
+    },
+    "interview__actions.dta": {
+      "lignes": 944,
+      "colonnes": 9
+    },
+    "interview__comments.dta": {
+      "lignes": 2293,
+      "colonnes": 12
+    },
+    "interview__diagnostics.dta": {
+      "lignes": 113,
+      "colonnes": 11
+    },
+    "interview__errors.dta": {
+      "lignes": 64,
+      "colonnes": 9
+    },
+    "localites.dta": {
+      "lignes": 512,
+      "colonnes": 17
+    },
+    "OffreServiceFinSN2.dta": {
+      "lignes": 113,
+      "colonnes": 773
+    },
+    "s01aq27a.dta": {
+      "lignes": 452,
+      "colonnes": 6
+    },
+    "s01bq01.dta": {
+      "lignes": 460,
+      "colonnes": 123
+    },
+    "s01bq04.dta": {
+      "lignes": 1695,
+      "colonnes": 22
+    },
+    "s02aq02_2.dta": {
+      "lignes": 220,
+      "colonnes": 8
+    },
+    "s02aq03_01.dta": {
+      "lignes": 440,
+      "colonnes": 6
+    },
+    "s02aq03_9_R.dta": {
+      "lignes": 486,
+      "colonnes": 5
+    },
+    "s02bq01a.dta": {
+      "lignes": 385,
+      "colonnes": 6
+    },
+    "s02bq01b.dta": {
+      "lignes": 165,
+      "colonnes": 5
+    },
+    "s02bq01c.dta": {
+      "lignes": 165,
+      "colonnes": 5
+    },
+    "s02bq02.dta": {
+      "lignes": 220,
+      "colonnes": 5
+    },
+    "s02bq03.dta": {
+      "lignes": 110,
+      "colonnes": 5
+    },
+    "s02bq04a.dta": {
+      "lignes": 275,
+      "colonnes": 8
+    },
+    "s02bq04b.dta": {
+      "lignes": 165,
+      "colonnes": 7
+    },
+    "s02bq04c.dta": {
+      "lignes": 165,
+      "colonnes": 7
+    },
+    "s02bq04d.dta": {
+      "lignes": 825,
+      "colonnes": 7
+    },
+    "s02cq01a.dta": {
+      "lignes": 275,
+      "colonnes": 6
+    },
+    "s02cq01b.dta": {
+      "lignes": 165,
+      "colonnes": 5
+    },
+    "s02cq01c.dta": {
+      "lignes": 165,
+      "colonnes": 5
+    },
+    "s02cq02a.dta": {
+      "lignes": 165,
+      "colonnes": 5
+    },
+    "s02cq03a.dta": {
+      "lignes": 275,
+      "colonnes": 8
+    },
+    "s02cq03b.dta": {
+      "lignes": 165,
+      "colonnes": 7
+    },
+    "s02cq03c.dta": {
+      "lignes": 165,
+      "colonnes": 7
+    },
+    "s02cq03d.dta": {
+      "lignes": 825,
+      "colonnes": 7
+    },
+    "s02dq05.dta": {
+      "lignes": 550,
+      "colonnes": 12
+    },
+    "s02dq06a.dta": {
+      "lignes": 330,
+      "colonnes": 8
+    },
+    "s03aq01_1.dta": {
+      "lignes": 465,
+      "colonnes": 12
+    },
+    "s03aq02.dta": {
+      "lignes": 465,
+      "colonnes": 3
+    },
+    "s03aq02a.dta": {
+      "lignes": 6045,
+      "colonnes": 6
+    },
+    "s03aq03.dta": {
+      "lignes": 155,
+      "colonnes": 6
+    },
+    "s03aq04.dta": {
+      "lignes": 434,
+      "colonnes": 12
+    },
+    "s03aq05a.dta": {
+      "lignes": 155,
+      "colonnes": 8
+    },
+    "s03aq05b.dta": {
+      "lignes": 93,
+      "colonnes": 7
+    },
+    "s03aq05c.dta": {
+      "lignes": 93,
+      "colonnes": 7
+    },
+    "s03aq05d.dta": {
+      "lignes": 124,
+      "colonnes": 7
+    },
+    "s03cq01a.dta": {
+      "lignes": 403,
+      "colonnes": 5
+    },
+    "s03cq01b.dta": {
+      "lignes": 248,
+      "colonnes": 5
+    },
+    "s03dq01a.dta": {
+      "lignes": 217,
+      "colonnes": 7
+    },
+    "s03dq01b.dta": {
+      "lignes": 124,
+      "colonnes": 7
+    },
+    "s03eq01a.dta": {
+      "lignes": 35,
+      "colonnes": 7
+    },
+    "s03eq01b.dta": {
+      "lignes": 28,
+      "colonnes": 7
+    },
+    "s04aq01.dta": {
+      "lignes": 42,
+      "colonnes": 8
+    },
+    "s04aq02.dta": {
+      "lignes": 42,
+      "colonnes": 8
+    },
+    "s04aq06b.dta": {
+      "lignes": 330,
+      "colonnes": 8
+    },
+    "s04aq06c.dta": {
+      "lignes": 385,
+      "colonnes": 8
+    },
+    "s04bq01a.dta": {
+      "lignes": 49,
+      "colonnes": 8
+    },
+    "s04bq01b.dta": {
+      "lignes": 49,
+      "colonnes": 8
+    },
+    "s04cq01.dta": {
+      "lignes": 28,
+      "colonnes": 10
+    },
+    "s04cq02.dta": {
+      "lignes": 21,
+      "colonnes": 6
+    },
+    "s05bq01_1a.dta": {
+      "lignes": 120,
+      "colonnes": 7
+    },
+    "s05bq01_1b.dta": {
+      "lignes": 155,
+      "colonnes": 7
+    },
+    "s05bq01_2a.dta": {
+      "lignes": 72,
+      "colonnes": 6
+    },
+    "s05bq01_2b.dta": {
+      "lignes": 93,
+      "colonnes": 6
+    },
+    "s05bq01_3a.dta": {
+      "lignes": 72,
+      "colonnes": 6
+    },
+    "s05bq01_3b.dta": {
+      "lignes": 93,
+      "colonnes": 6
+    },
+    "s05bq01_4a.dta": {
+      "lignes": 96,
+      "colonnes": 6
+    },
+    "s05bq01_4b.dta": {
+      "lignes": 465,
+      "colonnes": 6
+    },
+    "s05bq01_5a_R.dta": {
+      "lignes": 121,
+      "colonnes": 6
+    },
+    "s05bq01_5b_R.dta": {
+      "lignes": 243,
+      "colonnes": 6
+    },
+    "s05cq02_4.dta": {
+      "lignes": 385,
+      "colonnes": 7
+    },
+    "s05cq02_5.dta": {
+      "lignes": 220,
+      "colonnes": 7
+    },
+    "s07aq01a.dta": {
+      "lignes": 220,
+      "colonnes": 7
+    },
+    "s07aq01b.dta": {
+      "lignes": 275,
+      "colonnes": 8
+    },
+    "s07aq01c.dta": {
+      "lignes": 275,
+      "colonnes": 8
+    },
+    "s07aq01d.dta": {
+      "lignes": 275,
+      "colonnes": 8
+    },
+    "s07bq01a.dta": {
+      "lignes": 220,
+      "colonnes": 14
+    },
+    "s07bq02a.dta": {
+      "lignes": 220,
+      "colonnes": 14
+    },
+    "s07bq02b.dta": {
+      "lignes": 330,
+      "colonnes": 7
+    },
+    "s07bq02c.dta": {
+      "lignes": 330,
+      "colonnes": 6
+    },
+    "s08aq02.dta": {
+      "lignes": 112,
+      "colonnes": 8
+    },
+    "s08aq03.dta": {
+      "lignes": 24,
+      "colonnes": 8
+    },
+    "s08aq04.dta": {
+      "lignes": 120,
+      "colonnes": 5
+    },
+    "s08aq05.dta": {
+      "lignes": 48,
+      "colonnes": 6
+    },
+    "s08aq06a.dta": {
+      "lignes": 96,
+      "colonnes": 5
+    },
+    "s08aq06b.dta": {
+      "lignes": 40,
+      "colonnes": 9
+    },
+    "s08aq07.dta": {
+      "lignes": 48,
+      "colonnes": 5
+    },
+    "s08bq05_R.dta": {
+      "lignes": 3,
+      "colonnes": 6
+    },
+    "s08bq06.dta": {
+      "lignes": 12,
+      "colonnes": 8
+    },
+    "s08bq07.dta": {
+      "lignes": 15,
+      "colonnes": 6
+    },
+    "s08cq05_R.dta": {
+      "lignes": 0,
+      "colonnes": 5
+    },
+    "s08cq06.dta": {
+      "lignes": 0,
+      "colonnes": 8
+    },
+    "s08cq07.dta": {
+      "lignes": 0,
+      "colonnes": 7
+    },
+    "s08dq01.dta": {
+      "lignes": 36,
+      "colonnes": 6
+    },
+    "s08dq02.dta": {
+      "lignes": 24,
+      "colonnes": 8
+    },
+    "s08eq01.dta": {
+      "lignes": 5,
+      "colonnes": 10
+    },
+    "s08eq02.dta": {
+      "lignes": 7,
+      "colonnes": 10
+    },
+    "s08eq03.dta": {
+      "lignes": 7,
+      "colonnes": 7
+    },
+    "typesProdDepots.dta": {
+      "lignes": 181,
+      "colonnes": 10
+    }
+  },
+  "fichier_vers_variables": {
+    "assignment__actions.dta": [
+      "assignment__id",
+      "date",
+      "time",
+      "action",
+      "originator",
+      "role",
+      "responsible__name",
+      "responsible__role",
+      "old__value",
+      "new__value",
+      "comment"
+    ],
+    "categoriesClients.dta": [
+      "interview__key",
+      "interview__id",
+      "categoriesClients__id",
+      "s01bq03aa",
+      "s01bq03ba",
+      "s01bq03ca"
+    ],
+    "categoriesComptes.dta": [
+      "interview__key",
+      "interview__id",
+      "categoriesComptes__id",
+      "s01bq03ab",
+      "s01bq03bb",
+      "s01bq03cb"
+    ],
+    "interview__actions.dta": [
+      "interview__key",
+      "interview__id",
+      "date",
+      "time",
+      "action",
+      "originator",
+      "role",
+      "responsible__name",
+      "responsible__role"
+    ],
+    "interview__comments.dta": [
+      "interview__key",
+      "interview__id",
+      "roster",
+      "id1",
+      "id2",
+      "variable",
+      "order",
+      "date",
+      "time",
+      "originator",
+      "role",
+      "comment"
+    ],
+    "interview__diagnostics.dta": [
+      "interview__key",
+      "interview__id",
+      "interview__status",
+      "responsible",
+      "interviewers",
+      "rejections__sup",
+      "rejections__hq",
+      "entities__errors",
+      "questions__comments",
+      "interview__duration",
+      "n_questions_unanswered"
+    ],
+    "interview__errors.dta": [
+      "interview__key",
+      "interview__id",
+      "roster",
+      "id1",
+      "id2",
+      "variable",
+      "type",
+      "message__number",
+      "message"
+    ],
+    "localites.dta": [
+      "interview__key",
+      "interview__id",
+      "s01bq01__id",
+      "localites__id",
+      "s01bq01a",
+      "s01bq01b",
+      "s01bq01c",
+      "s01bq01d",
+      "s01bq01e",
+      "s01bq01f",
+      "s01bq01g",
+      "s01bq01h",
+      "s01bq01i",
+      "s01bq01j",
+      "s01bq01k",
+      "s01bq01l",
+      "s01bq01l_autre"
+    ],
+    "OffreServiceFinSN2.dta": [
+      "interview__key",
+      "interview__id",
+      "nombreRegionsPays",
+      "nombreLocalitesPays",
+      "s01aq01",
+      "s01aq02",
+      "s01aq17",
+      "s01aq03",
+      "s01aq04",
+      "s01aq05",
+      "s01aq06",
+      "s01aq07",
+      "s01aq08",
+      "s01aq09__1",
+      "s01aq09__2",
+      "s01aq10",
+      "s01aq11",
+      "s01aq12",
+      "s01aq13",
+      "s01aq14__1",
+      "s01aq14__2",
+      "s01aq14__3",
+      "s01aq14__4",
+      "s01aq14__5",
+      "s01aq14__6",
+      "s01aq14__7",
+      "s01aq14__99",
+      "s01aq14_autre",
+      "s01aq15",
+      "s01aq16",
+      "s01aq18",
+      "s01aq19",
+      "s01aq20",
+      "s01aq21",
+      "s01aq21_autre",
+      "s01aq22",
+      "s01aq22_oui",
+      "s01aq23",
+      "s01aq23_oui",
+      "s01aq24",
+      "s01aq24_oui",
+      "s01aq25",
+      "s01aq26a",
+      "s01aq26b",
+      "s01aq26c",
+      "s01aq26d",
+      "s01aq26e",
+      "s01aq27ba",
+      "s01aq27bb",
+      "s01bq01_region__1",
+      "s01bq01_region__2",
+      "s01bq01_region__3",
+      "s01bq01_region__4",
+      "s01bq01_region__5",
+      "s01bq01_region__6",
+      "s01bq01_region__7",
+      "s01bq01_region__8",
+      "s01bq01_region__9",
+      "s01bq01_region__10",
+      "s01bq01_region__11",
+      "s01bq01_region__12",
+      "s01bq01_region__13",
+      "s01bq01_region__14",
+      "s01bq02_1__1",
+      "s01bq02_1__2",
+      "s01bq02_1__3",
+      "s01bq02_1__4",
+      "s01bq02_1__5",
+      "s01bq02_1__99",
+      "s01bq02_1_autre",
+      "s01bq02_2__1",
+      "s01bq02_2__2",
+      "s01bq02_2__3",
+      "s01bq02_2__4",
+      "s01bq02_2__99",
+      "s01bq02_2_autre",
+      "s01bq02_3",
+      "s01bq02_4__1",
+      "s01bq02_4__2",
+      "s01bq02_4__3",
+      "s01bq02_4__4",
+      "s01bq02_4__5",
+      "s01bq02_4__6",
+      "s01bq02_4__7",
+      "s01bq02_4__8",
+      "s01bq02_4__99",
+      "s01bq02_4_autre",
+      "s02aq01_1__1",
+      "s02aq01_1__2",
+      "s02aq01_1__3",
+      "s02aq01_1__4",
+      "s02aq01_1__5",
+      "s02aq01_1__99",
+      "s02aq01_1_autre",
+      "s02aq01_4__1",
+      "s02aq01_4__2",
+      "s02aq01_4__3",
+      "s02aq01_4__4",
+      "s02aq01_4__99",
+      "s02aq01_4_autre",
+      "s02aq01_5",
+      "s02aq01_6__1",
+      "s02aq01_6__2",
+      "s02aq01_6__3",
+      "s02aq01_6__4",
+      "s02aq01_6__5",
+      "s02aq01_6__6",
+      "s02aq01_6__7",
+      "s02aq01_6__8",
+      "s02aq01_6_autre",
+      "s02aq02_1a",
+      "s02aq02_1b",
+      "s02aq02_1c",
+      "s02aq02_1d",
+      "s02aq02_1e",
+      "s02aq02_1e_autre",
+      "s02aq02_1f",
+      "s02aq03_0",
+      "s02aq03_0a",
+      "s02aq03_0b",
+      "s02aq03_0c",
+      "s02aq03_01c",
+      "s02aq03_01d",
+      "s02aq03_01e",
+      "s02aq03_01f",
+      "s02aq03_01g",
+      "s02aq03_01h",
+      "s02aq03_01h_autre",
+      "s02aq03_1__1",
+      "s02aq03_1__2",
+      "s02aq03_1__3",
+      "s02aq03_1__4",
+      "s02aq03_1__5",
+      "s02aq03_1__6",
+      "s02aq03_1__99",
+      "s02aq03_1_autre",
+      "s02aq03_2",
+      "s02aq03_3__1",
+      "s02aq03_3__2",
+      "s02aq03_3__3",
+      "s02aq03_3__4",
+      "s02aq03_3__99",
+      "s02aq03_3_autre",
+      "s02aq03_4a",
+      "s02aq03_4b",
+      "s02aq03_5a",
+      "s02aq03_5b",
+      "s02aq03_5c",
+      "s02aq03_5d",
+      "s02aq03_5d_autre",
+      "s02aq03_6",
+      "s02aq03_7__1",
+      "s02aq03_7__2",
+      "s02aq03_7__3",
+      "s02aq03_7__99",
+      "s02aq03_7_autre",
+      "s02aq03_8",
+      "s02aq03_9__1",
+      "s02aq03_9__2",
+      "s02aq03_9__3",
+      "s02aq03_9__4",
+      "s02aq03_9__5",
+      "s02aq03_9__6",
+      "s02aq03_9__7",
+      "s02aq03_9__8",
+      "s02aq03_9__9",
+      "s02aq03_9__10",
+      "s02aq03_9__11",
+      "s02aq03_9__12",
+      "s02aq03_9__13",
+      "s02aq03_9__14",
+      "s02aq03_9__15",
+      "s02aq03_9__16",
+      "s02aq03_9__17",
+      "s02aq03_9__18",
+      "s02aq03_9__19",
+      "s02aq03_9__20",
+      "s02aq03_9__21",
+      "s02aq03_10",
+      "creditSpecifique__1",
+      "creditSpecifique__2",
+      "creditSpecifique__3",
+      "creditSpecifique__4",
+      "s02aq03_11__1",
+      "s02aq03_11__2",
+      "s02aq03_11__3",
+      "s02aq03_11__4",
+      "s02aq03_11__5",
+      "s02aq03_11__6",
+      "s02aq03_11__99",
+      "s02aq03_11_autre",
+      "s02aq03_12a",
+      "s02aq03_12b",
+      "s02aq03_12c",
+      "s02aq03_12d",
+      "s02aq03_12e",
+      "s02aq03_12f",
+      "s02aq03_13a",
+      "s02aq03_13b",
+      "s02aq03_13c",
+      "s02aq03_13d",
+      "s02aq03_13e",
+      "s02aq03_13f",
+      "s02aq03_14__1",
+      "s02aq03_14__2",
+      "s02aq03_14__3",
+      "s02aq03_14__4",
+      "s02aq03_14__99",
+      "s02aq03_14_autre",
+      "s02aq03_15a",
+      "s02aq03_15b",
+      "s02aq03_15c",
+      "s02aq03_15d",
+      "s02aq03_15e",
+      "s02aq03_15f",
+      "s02aq03_16__1",
+      "s02aq03_16__2",
+      "s02aq03_16__3",
+      "s02aq03_16__4",
+      "s02aq03_16__99",
+      "s02aq03_16_autre",
+      "s02aq03_17a",
+      "s02aq03_17b",
+      "s02aq03_17c",
+      "s02aq03_17d",
+      "s02aq03_18a",
+      "s02aq03_18b",
+      "s02aq03_18c",
+      "s02aq03_18d",
+      "s02aq03_19__1",
+      "s02aq03_19__2",
+      "s02aq03_19__3",
+      "s02aq03_19__4",
+      "s02aq03_19__99",
+      "s02aq03_19_autre",
+      "s02aq03_20a",
+      "s02aq03_20b",
+      "s02aq03_20c",
+      "s02aq03_20d",
+      "s02aq03_21__1",
+      "s02aq03_21__2",
+      "s02aq03_21__3",
+      "s02aq03_21__4",
+      "s02aq03_21__99",
+      "s02aq03_21_autre",
+      "s02aq03_22a",
+      "s02aq03_22b",
+      "s02aq03_22c",
+      "s02aq03_22d",
+      "s02aq03_23a",
+      "s02aq03_23b",
+      "s02aq03_23c",
+      "s02aq03_23d",
+      "s02aq03_24__1",
+      "s02aq03_24__2",
+      "s02aq03_24__3",
+      "s02aq03_24__4",
+      "s02aq03_24__99",
+      "s02aq03_24_autre",
+      "s02aq03_25a",
+      "s02aq03_25b",
+      "s02aq03_25c",
+      "s02aq03_25d",
+      "s02aq03_26__1",
+      "s02aq03_26__2",
+      "s02aq03_26__3",
+      "s02aq03_26__4",
+      "s02aq03_26__99",
+      "s02aq03_26_autre",
+      "s02aq03_27",
+      "s02aq03_28",
+      "s02aq03_29__1",
+      "s02aq03_29__2",
+      "s02aq03_29__3",
+      "s02aq03_29__4",
+      "s02aq03_29__99",
+      "s02aq03_29_autre",
+      "s02aq03_30",
+      "s02aq03_31a",
+      "s02aq03_31b",
+      "s02aq03_31c",
+      "s02aq03_31d",
+      "s02aq05aa__1",
+      "s02aq05aa__2",
+      "s02aq05aa__3",
+      "s02aq05aa__4",
+      "s02aq05aa__5",
+      "s02aq05aa__6",
+      "s02aq05aa__7",
+      "s02aq05aa__8",
+      "s02aq05aa__9",
+      "s02aq05aa__10",
+      "s02aq05aa__99",
+      "s02aq05aa_autre",
+      "s02aq05ab__1",
+      "s02aq05ab__2",
+      "s02aq05ab__3",
+      "s02aq05ab__4",
+      "s02aq05ab__5",
+      "s02aq05ab__6",
+      "s02aq05ab__7",
+      "s02aq05ab__8",
+      "s02aq05ab__9",
+      "s02aq05ab__10",
+      "s02aq05ab__11",
+      "s02aq05ab__99",
+      "s02aq05ab_autre",
+      "s02aq05ac__1",
+      "s02aq05ac__2",
+      "s02aq05ac__3",
+      "s02aq05ac__4",
+      "s02aq05ac__5",
+      "s02aq05ac__6",
+      "s02aq05ac__7",
+      "s02aq05ac__8",
+      "s02aq05ac__9",
+      "s02aq05ac__10",
+      "s02aq05ac__11",
+      "s02aq05ac__99",
+      "s02aq05ac_autre",
+      "s02aq05ba__1",
+      "s02aq05ba__2",
+      "s02aq05ba__3",
+      "s02aq05ba__4",
+      "s02aq05ba__5",
+      "s02aq05ba__6",
+      "s02aq05ba__7",
+      "s02aq05ba__8",
+      "s02aq05ba__9",
+      "s02aq05ba__10",
+      "s02aq05ba__99",
+      "s02aq05ba_autre",
+      "s02aq05bb__1",
+      "s02aq05bb__2",
+      "s02aq05bb__3",
+      "s02aq05bb__4",
+      "s02aq05bb__5",
+      "s02aq05bb__6",
+      "s02aq05bb__7",
+      "s02aq05bb__8",
+      "s02aq05bb__9",
+      "s02aq05bb__10",
+      "s02aq05bb__11",
+      "s02aq05bb__12",
+      "s02aq05bb__13",
+      "s02aq05bb__99",
+      "s02aq05bb_autre",
+      "s02aq05bc__1",
+      "s02aq05bc__2",
+      "s02aq05bc__3",
+      "s02aq05bc__4",
+      "s02aq05bc__5",
+      "s02aq05bc__6",
+      "s02aq05bc__7",
+      "s02aq05bc__8",
+      "s02aq05bc__9",
+      "s02aq05bc__10",
+      "s02aq05bc__11",
+      "s02aq05bc__12",
+      "s02aq05bc__13",
+      "s02aq05bc__99",
+      "s02aq05bc_autre",
+      "s02dq01",
+      "s02dq02__1",
+      "s02dq02__2",
+      "s02dq02__3",
+      "s02dq02__4",
+      "s02dq02__5",
+      "s02dq02__99",
+      "s02dq02_autre",
+      "s02dq03",
+      "s02dq04__1",
+      "s02dq04__2",
+      "s02dq04__3",
+      "s02dq04__4",
+      "s02dq04__5",
+      "s02dq04__6",
+      "s02dq04__7",
+      "s02dq04_autre",
+      "s03aq06a_1__1",
+      "s03aq06a_1__2",
+      "s03aq06a_1__3",
+      "s03aq06a_1__4",
+      "s03aq06a_1__5",
+      "s03aq06a_1__6",
+      "s03aq06a_1__99",
+      "s03aq06a_1_autre",
+      "s03aq06a_2__1",
+      "s03aq06a_2__2",
+      "s03aq06a_2__3",
+      "s03aq06a_2__4",
+      "s03aq06a_2__5",
+      "s03aq06a_2__6",
+      "s03aq06a_2__99",
+      "s03aq06a_2_autre",
+      "s03aq06a_3__1",
+      "s03aq06a_3__2",
+      "s03aq06a_3__3",
+      "s03aq06a_3__4",
+      "s03aq06a_3__5",
+      "s03aq06a_3__6",
+      "s03aq06a_3__99",
+      "s03aq06a_3_autre",
+      "s03aq06b_1__1",
+      "s03aq06b_1__2",
+      "s03aq06b_1__3",
+      "s03aq06b_1__4",
+      "s03aq06b_1__99",
+      "s03aq06b_1_autre",
+      "s03aq06b_2__1",
+      "s03aq06b_2__2",
+      "s03aq06b_2__3",
+      "s03aq06b_2__4",
+      "s03aq06b_2__99",
+      "s03aq06b_2_autre",
+      "s03aq06b_3__1",
+      "s03aq06b_3__2",
+      "s03aq06b_3__3",
+      "s03aq06b_3__4",
+      "s03aq06b_3__99",
+      "s03aq06b_3_autre",
+      "s03aq06c_1__1",
+      "s03aq06c_1__2",
+      "s03aq06c_1__3",
+      "s03aq06c_1__4",
+      "s03aq06c_1__5",
+      "s03aq06c_1__6",
+      "s03aq06c_1__7",
+      "s03aq06c_1__8",
+      "s03aq06c_1__9",
+      "s03aq06c_1__10",
+      "s03aq06c_1__99",
+      "s03aq06c_1_autre",
+      "s03aq06c_2__1",
+      "s03aq06c_2__2",
+      "s03aq06c_2__3",
+      "s03aq06c_2__4",
+      "s03aq06c_2__5",
+      "s03aq06c_2__6",
+      "s03aq06c_2__7",
+      "s03aq06c_2__8",
+      "s03aq06c_2__9",
+      "s03aq06c_2__10",
+      "s03aq06c_2__99",
+      "s03aq06c_2_autre",
+      "s03aq06c_3__1",
+      "s03aq06c_3__2",
+      "s03aq06c_3__3",
+      "s03aq06c_3__4",
+      "s03aq06c_3__5",
+      "s03aq06c_3__6",
+      "s03aq06c_3__7",
+      "s03aq06c_3__8",
+      "s03aq06c_3__9",
+      "s03aq06c_3__10",
+      "s03aq06c_3__99",
+      "s03aq06c_3_autre",
+      "s03bq01_1",
+      "s03bq01_2__1",
+      "s03bq01_2__2",
+      "s03bq01_2__3",
+      "s03bq01_2__4",
+      "s03bq01_2__5",
+      "s03bq01_2__99",
+      "s03bq01_2_autre",
+      "s03bq01_3",
+      "s03bq02_1__1",
+      "s03bq02_1__2",
+      "s03bq02_1__3",
+      "s03bq02_1__4",
+      "s03bq02_1__5",
+      "s03bq02_1__6",
+      "s03bq02_1__99",
+      "s03bq02_1_autre",
+      "s04dq01__1",
+      "s04dq01__2",
+      "s04dq01__3",
+      "s04dq01__4",
+      "s04dq01__5",
+      "s04dq01__6",
+      "s04dq01__7",
+      "s04dq01__8",
+      "s04dq01__99",
+      "s04dq01_autre",
+      "s05aq01a",
+      "s05aq01a_autre",
+      "s05aq01ba",
+      "s05aq01bb",
+      "s05aq01bc",
+      "s05aq01bd",
+      "s05aq01be",
+      "s05aq01be_autre",
+      "s05aq02a",
+      "s05aq02a_autre",
+      "s05aq02ba",
+      "s05aq02bb",
+      "s05aq02bc",
+      "s05aq02bd",
+      "s05aq03",
+      "s05aq04",
+      "s05aq05__1",
+      "s05aq05__2",
+      "s05aq05__3",
+      "s05aq05__4",
+      "s05aq05_autre",
+      "s05aq06",
+      "s05aq07",
+      "s05aq08",
+      "s05aq09a",
+      "s05aq09b",
+      "s05aq10__1",
+      "s05aq10__2",
+      "s05aq10__3",
+      "s05aq10__4",
+      "s05aq10__5",
+      "s05aq10__6",
+      "s05aq10__99",
+      "s05aq10_autre",
+      "s05aq11",
+      "s05aq12",
+      "s05bq01_5a__1",
+      "s05bq01_5a__2",
+      "s05bq01_5a__3",
+      "s05bq01_5a__4",
+      "s05bq01_5a__5",
+      "s05bq01_5a__6",
+      "s05bq01_5a__7",
+      "s05bq01_5a__8",
+      "s05bq01_5a__9",
+      "s05bq01_5a__10",
+      "s05bq01_5a__11",
+      "s05bq01_5a__12",
+      "s05bq01_5a__13",
+      "s05bq01_5a__14",
+      "s05bq01_5a__15",
+      "s05bq01_5a__16",
+      "s05bq01_5a__17",
+      "s05bq01_5a__18",
+      "s05bq01_5a__19",
+      "s05bq01_5a__20",
+      "s05bq01_5a__21",
+      "s05bq01_5a__99",
+      "s05bq01_5b__1",
+      "s05bq01_5b__2",
+      "s05bq01_5b__3",
+      "s05bq01_5b__4",
+      "s05bq01_5b__5",
+      "s05bq01_5b__6",
+      "s05bq01_5b__7",
+      "s05bq01_5b__8",
+      "s05bq01_5b__9",
+      "s05bq01_5b__10",
+      "s05bq01_5b__11",
+      "s05bq01_5b__12",
+      "s05bq01_5b__13",
+      "s05bq01_5b__14",
+      "s05bq01_5b__15",
+      "s05bq01_5b__16",
+      "s05bq01_5b__17",
+      "s05bq01_5b__18",
+      "s05bq01_5b__19",
+      "s05bq01_5b__20",
+      "s05bq01_5b__21",
+      "s05bq01_5b__99",
+      "s05cq01_1",
+      "s05cq01_2",
+      "s05cq02_1__1",
+      "s05cq02_1__2",
+      "s05cq02_1__3",
+      "s05cq02_1__4",
+      "s05cq02_1__5",
+      "s05cq02_1_autre",
+      "s05cq02_2__1",
+      "s05cq02_2__2",
+      "s05cq02_2__3",
+      "s05cq02_2__4",
+      "s05cq02_2__5",
+      "s05cq02_2__6",
+      "s05cq02_2__7",
+      "s05cq02_2__99",
+      "s05cq02_2_autre",
+      "s05cq02_3__1",
+      "s05cq02_3__2",
+      "s05cq02_3__3",
+      "s05cq02_3__4",
+      "s05cq02_3__99",
+      "s05cq02_3_autre",
+      "s06q01__1",
+      "s06q01__2",
+      "s06q01__3",
+      "s06q01__4",
+      "s06q01__99",
+      "s06q01_autre",
+      "s06q02",
+      "s06q03",
+      "s06q03_autre",
+      "s06q04",
+      "s06q05",
+      "s06q06",
+      "s06q06_autre",
+      "s06q07",
+      "s06q08",
+      "s08aq01",
+      "s08aq06ca",
+      "s08aq06cb",
+      "s08aq06cc",
+      "s08aq06cd",
+      "s08bq01",
+      "s08bq02__1",
+      "s08bq02__2",
+      "s08bq02__3",
+      "s08bq02__4",
+      "s08bq02__5",
+      "s08bq02__6",
+      "s08bq02_autre",
+      "s08bq03",
+      "s08bq04__1",
+      "s08bq04__2",
+      "s08bq04__3",
+      "s08bq04__4",
+      "s08bq04__5",
+      "s08bq04__6",
+      "s08bq04__7",
+      "s08bq04__8",
+      "s08bq04__9",
+      "s08bq04__10",
+      "s08bq04__11",
+      "s08bq04_autre",
+      "s08bq05__1",
+      "s08bq05__2",
+      "s08bq05__3",
+      "s08bq05__4",
+      "s08bq05__5",
+      "s08bq05__6",
+      "s08bq05__7",
+      "s08bq05__8",
+      "s08bq05__9",
+      "s08bq05__10",
+      "s08bq05__11",
+      "s08bq05__12",
+      "s08bq05__99",
+      "s08bq08a",
+      "s08bq08b",
+      "s08bq08c",
+      "s08bq08d",
+      "s08cq01",
+      "s08cq02__1",
+      "s08cq02__2",
+      "s08cq02__3",
+      "s08cq02__4",
+      "s08cq02__5",
+      "s08cq02__6",
+      "s08cq02_autre",
+      "s08cq03",
+      "s08cq04__1",
+      "s08cq04__2",
+      "s08cq04__3",
+      "s08cq04__4",
+      "s08cq04__5",
+      "s08cq04__6",
+      "s08cq04__7",
+      "s08cq04__8",
+      "s08cq04__9",
+      "s08cq04__10",
+      "s08cq04__11",
+      "s08cq04_autre",
+      "s08cq05__1",
+      "s08cq05__2",
+      "s08cq05__3",
+      "s08cq05__4",
+      "s08cq05__5",
+      "s08cq05__6",
+      "s08cq05__7",
+      "s08cq05__8",
+      "s08cq05__9",
+      "s08cq05__10",
+      "s08cq05__11",
+      "s08cq05__12",
+      "s08cq05__13",
+      "s08cq05__14",
+      "s08cq05__15",
+      "s08cq05__16",
+      "s08cq05__17",
+      "s08cq05__18",
+      "s08cq05__19",
+      "s08cq05__20",
+      "s08cq05__21",
+      "s08cq08a",
+      "s08cq08b",
+      "s08cq08c",
+      "s08cq08d",
+      "s08dq03a",
+      "s08dq03b",
+      "s08dq03c",
+      "s08dq03d",
+      "s08fq01",
+      "s08fq02",
+      "s08fq03a",
+      "s08fq03b",
+      "s08fq04a",
+      "s08fq04b",
+      "s08fq05a",
+      "s08fq5b",
+      "s08fq06a",
+      "s08fq06b",
+      "s08fq07__1",
+      "s08fq07__2",
+      "s08fq07__3",
+      "s08fq07__4",
+      "s08fq07_autre",
+      "s08fq08",
+      "s08fq09a",
+      "s08fq09b",
+      "s08fq09c",
+      "s08fq10",
+      "s08fq11",
+      "s08fq12",
+      "s08fq13a",
+      "s08fq13b",
+      "s08fq14a",
+      "s08fq14b",
+      "s08fq14c",
+      "s08fq14d",
+      "s08fq14e",
+      "s08fq14f",
+      "s08fq14f_autre",
+      "s08fq15",
+      "s08fq16",
+      "s08gq01a__1",
+      "s08gq01a__2",
+      "s08gq01a__3",
+      "s08gq01a__4",
+      "s08gq01a__5",
+      "s08gq01a__6",
+      "s08gq01a__7",
+      "s08gq01a__8",
+      "s08gq01a__9",
+      "s08gq01a__10",
+      "s08gq01a__99",
+      "s08gq01a_autre",
+      "s08gq01b__1",
+      "s08gq01b__2",
+      "s08gq01b__3",
+      "s08gq01b__4",
+      "s08gq01b__5",
+      "s08gq01b__6",
+      "s08gq01b__7",
+      "s08gq01b__8",
+      "s08gq01b__9",
+      "s08gq01b__10",
+      "s08gq01b__99",
+      "s08gq01b_autre",
+      "s08gq01c__1",
+      "s08gq01c__2",
+      "s08gq01c__3",
+      "s08gq01c__4",
+      "s08gq01c__5",
+      "s08gq01c__6",
+      "s08gq01c__7",
+      "s08gq01c__8",
+      "s08gq01c__9",
+      "s08gq01c__10",
+      "s08gq01c__99",
+      "s08gq01c_autre",
+      "s09q01",
+      "s09q02a",
+      "s09q02b",
+      "s09q02c",
+      "s09q02d",
+      "sssys_irnd",
+      "has__errors",
+      "interview__status",
+      "assignment__id"
+    ],
+    "s01aq27a.dta": [
+      "interview__key",
+      "interview__id",
+      "s01aq27a__id",
+      "s01aq27aa",
+      "s01aq27ab",
+      "s01aq27ac"
+    ],
+    "s01bq01.dta": [
+      "interview__key",
+      "interview__id",
+      "s01bq01__id",
+      "s01bq01a__0",
+      "s01bq01a__0c",
+      "s01bq01a__1",
+      "s01bq01a__1c",
+      "s01bq01a__2",
+      "s01bq01a__2c",
+      "s01bq01a__3",
+      "s01bq01a__3c",
+      "s01bq01a__4",
+      "s01bq01a__4c",
+      "s01bq01a__5",
+      "s01bq01a__5c",
+      "s01bq01a__6",
+      "s01bq01a__6c",
+      "s01bq01a__7",
+      "s01bq01a__7c",
+      "s01bq01a__8",
+      "s01bq01a__8c",
+      "s01bq01a__9",
+      "s01bq01a__9c",
+      "s01bq01a__10",
+      "s01bq01a__10c",
+      "s01bq01a__11",
+      "s01bq01a__11c",
+      "s01bq01a__12",
+      "s01bq01a__12c",
+      "s01bq01a__13",
+      "s01bq01a__13c",
+      "s01bq01a__14",
+      "s01bq01a__14c",
+      "s01bq01a__15",
+      "s01bq01a__15c",
+      "s01bq01a__16",
+      "s01bq01a__16c",
+      "s01bq01a__17",
+      "s01bq01a__17c",
+      "s01bq01a__18",
+      "s01bq01a__18c",
+      "s01bq01a__19",
+      "s01bq01a__19c",
+      "s01bq01a__20",
+      "s01bq01a__20c",
+      "s01bq01a__21",
+      "s01bq01a__21c",
+      "s01bq01a__22",
+      "s01bq01a__22c",
+      "s01bq01a__23",
+      "s01bq01a__23c",
+      "s01bq01a__24",
+      "s01bq01a__24c",
+      "s01bq01a__25",
+      "s01bq01a__25c",
+      "s01bq01a__26",
+      "s01bq01a__26c",
+      "s01bq01a__27",
+      "s01bq01a__27c",
+      "s01bq01a__28",
+      "s01bq01a__28c",
+      "s01bq01a__29",
+      "s01bq01a__29c",
+      "s01bq01a__30",
+      "s01bq01a__30c",
+      "s01bq01a__31",
+      "s01bq01a__31c",
+      "s01bq01a__32",
+      "s01bq01a__32c",
+      "s01bq01a__33",
+      "s01bq01a__33c",
+      "s01bq01a__34",
+      "s01bq01a__34c",
+      "s01bq01a__35",
+      "s01bq01a__35c",
+      "s01bq01a__36",
+      "s01bq01a__36c",
+      "s01bq01a__37",
+      "s01bq01a__37c",
+      "s01bq01a__38",
+      "s01bq01a__38c",
+      "s01bq01a__39",
+      "s01bq01a__39c",
+      "s01bq01a__40",
+      "s01bq01a__40c",
+      "s01bq01a__41",
+      "s01bq01a__41c",
+      "s01bq01a__42",
+      "s01bq01a__42c",
+      "s01bq01a__43",
+      "s01bq01a__43c",
+      "s01bq01a__44",
+      "s01bq01a__44c",
+      "s01bq01a__45",
+      "s01bq01a__45c",
+      "s01bq01a__46",
+      "s01bq01a__46c",
+      "s01bq01a__47",
+      "s01bq01a__47c",
+      "s01bq01a__48",
+      "s01bq01a__48c",
+      "s01bq01a__49",
+      "s01bq01a__49c",
+      "s01bq01a__50",
+      "s01bq01a__50c",
+      "s01bq01a__51",
+      "s01bq01a__51c",
+      "s01bq01a__52",
+      "s01bq01a__52c",
+      "s01bq01a__53",
+      "s01bq01a__53c",
+      "s01bq01a__54",
+      "s01bq01a__54c",
+      "s01bq01a__55",
+      "s01bq01a__55c",
+      "s01bq01a__56",
+      "s01bq01a__56c",
+      "s01bq01a__57",
+      "s01bq01a__57c",
+      "s01bq01a__58",
+      "s01bq01a__58c",
+      "s01bq01a__59",
+      "s01bq01a__59c"
+    ],
+    "s01bq04.dta": [
+      "interview__key",
+      "interview__id",
+      "s01bq04__id",
+      "s01bq04aa",
+      "s01bq04ab",
+      "s01bq04ac",
+      "s01bq04ad",
+      "s01bq04ae",
+      "s01bq04af",
+      "s01bq04ba",
+      "s01bq04bb",
+      "s01bq04bc",
+      "s01bq04bd",
+      "s01bq04be",
+      "s01bq04bf",
+      "s01bq04ca",
+      "s01bq04cb",
+      "s01bq04cc",
+      "s01bq04cd",
+      "s01bq04ce",
+      "s01bq04cf",
+      "s01bq04cg"
+    ],
+    "s02aq02_2.dta": [
+      "interview__key",
+      "interview__id",
+      "s02aq02_2__id",
+      "s02aq02_2a",
+      "s02aq02_2b",
+      "s02aq02_2c",
+      "s02aq02_2d",
+      "s02aq02_2e"
+    ],
+    "s02aq03_01.dta": [
+      "interview__key",
+      "interview__id",
+      "s02aq03_01__id",
+      "s02aq03_01_autre",
+      "s02aq03_01a",
+      "s02aq03_01b"
+    ],
+    "s02aq03_9_R.dta": [
+      "interview__key",
+      "interview__id",
+      "s02aq03_9_R__id",
+      "s02aq03_9a",
+      "s02aq03_9b"
+    ],
+    "s02bq01a.dta": [
+      "interview__key",
+      "interview__id",
+      "s02bq01a__id",
+      "s02bq01a_autre",
+      "s02bq01aa",
+      "s02bq01ab"
+    ],
+    "s02bq01b.dta": [
+      "interview__key",
+      "interview__id",
+      "s02bq01b__id",
+      "s02bq01ba",
+      "s02bq01bb"
+    ],
+    "s02bq01c.dta": [
+      "interview__key",
+      "interview__id",
+      "s02bq01c__id",
+      "s02bq01ca",
+      "s02bq01cb"
+    ],
+    "s02bq02.dta": [
+      "interview__key",
+      "interview__id",
+      "s02bq02__id",
+      "s02bq02a",
+      "s02bq02b"
+    ],
+    "s02bq03.dta": [
+      "interview__key",
+      "interview__id",
+      "s02bq03__id",
+      "s02bq03a",
+      "s02bq03b"
+    ],
+    "s02bq04a.dta": [
+      "interview__key",
+      "interview__id",
+      "s02bq04a__id",
+      "s02bq04a_autre",
+      "s02bq04aa",
+      "s02bq04ab",
+      "s02bq04ac",
+      "s02bq04ad"
+    ],
+    "s02bq04b.dta": [
+      "interview__key",
+      "interview__id",
+      "s02bq04b__id",
+      "s02bq04ba",
+      "s02bq04bb",
+      "s02bq04bc",
+      "s02bq04bd"
+    ],
+    "s02bq04c.dta": [
+      "interview__key",
+      "interview__id",
+      "s02bq04c__id",
+      "s02bq04ca",
+      "s02bq04cb",
+      "s02bq04cc",
+      "s02bq04cd"
+    ],
+    "s02bq04d.dta": [
+      "interview__key",
+      "interview__id",
+      "s02bq04d__id",
+      "s02bq04da",
+      "s02bq04db",
+      "s02bq04dc",
+      "s02bq04dd"
+    ],
+    "s02cq01a.dta": [
+      "interview__key",
+      "interview__id",
+      "s02cq01a__id",
+      "s02cq01a_autre",
+      "s02cq01aa",
+      "s02cq01ab"
+    ],
+    "s02cq01b.dta": [
+      "interview__key",
+      "interview__id",
+      "s02cq01b__id",
+      "s02cq01ba",
+      "s02cq01bb"
+    ],
+    "s02cq01c.dta": [
+      "interview__key",
+      "interview__id",
+      "s02cq01c__id",
+      "s02cq01ca",
+      "s02cq01cb"
+    ],
+    "s02cq02a.dta": [
+      "interview__key",
+      "interview__id",
+      "s02cq02a__id",
+      "s02cq02aa",
+      "s02cq02ab"
+    ],
+    "s02cq03a.dta": [
+      "interview__key",
+      "interview__id",
+      "s02cq03a__id",
+      "s02cq03a_autre",
+      "s02cq03aa",
+      "s02cq03ab",
+      "s02cq03ac",
+      "s02cq03ad"
+    ],
+    "s02cq03b.dta": [
+      "interview__key",
+      "interview__id",
+      "s02cq03b__id",
+      "s02cq03ba",
+      "s02cq03bb",
+      "s02cq03bc",
+      "s02cq03bd"
+    ],
+    "s02cq03c.dta": [
+      "interview__key",
+      "interview__id",
+      "s02cq03c__id",
+      "s02cq03ca",
+      "s02cq03cb",
+      "s02cq03cc",
+      "s02cq03cd"
+    ],
+    "s02cq03d.dta": [
+      "interview__key",
+      "interview__id",
+      "s02cq03d__id",
+      "s02cq03da",
+      "s02cq03db",
+      "s02cq03dc",
+      "s02cq03dd"
+    ],
+    "s02dq05.dta": [
+      "interview__key",
+      "interview__id",
+      "s02dq05__id",
+      "s02dq05_autre",
+      "s02dq05a",
+      "s02dq05b",
+      "s02dq05c",
+      "s02dq05d",
+      "s02dq05e",
+      "s02dq05f",
+      "s02dq05g",
+      "s02dq05h"
+    ],
+    "s02dq06a.dta": [
+      "interview__key",
+      "interview__id",
+      "s02dq06a__id",
+      "s02dq06a_autre",
+      "s02dq06aa",
+      "s02dq06ab",
+      "s02dq06ac",
+      "s02dq06ad"
+    ],
+    "s03aq01_1.dta": [
+      "interview__key",
+      "interview__id",
+      "s03aq01_1__id",
+      "s03aq01_1_autre",
+      "s03aq01_1a",
+      "s03aq01_1b",
+      "s03aq01_1c",
+      "s03aq01_1d",
+      "s03aq01_1e",
+      "s03aq01_1f",
+      "s03aq01_1g",
+      "s03aq01_1h"
+    ],
+    "s03aq02.dta": [
+      "interview__key",
+      "interview__id",
+      "s03aq02__id"
+    ],
+    "s03aq02a.dta": [
+      "interview__key",
+      "interview__id",
+      "s03aq02__id",
+      "s03aq02a__id",
+      "s03aq02a_autre",
+      "s03aq02b"
+    ],
+    "s03aq03.dta": [
+      "interview__key",
+      "interview__id",
+      "s03aq03__id",
+      "s03aq03_autre",
+      "s03aq03a",
+      "s03aq03b"
+    ],
+    "s03aq04.dta": [
+      "interview__key",
+      "interview__id",
+      "s03aq04__id",
+      "s03aq04_autre",
+      "s03aq04a",
+      "s03aq04b",
+      "s03aq04c",
+      "s03aq04d",
+      "s03aq04e",
+      "s03aq04f",
+      "s03aq04g",
+      "s03aq04h"
+    ],
+    "s03aq05a.dta": [
+      "interview__key",
+      "interview__id",
+      "s03aq05a__id",
+      "s03aq05a_autre",
+      "s03aq05aa",
+      "s03aq05ab",
+      "s03aq05ac",
+      "s03aq05ad"
+    ],
+    "s03aq05b.dta": [
+      "interview__key",
+      "interview__id",
+      "s03aq05b__id",
+      "s03aq05ba",
+      "s03aq05bb",
+      "s03aq05bc",
+      "s03aq05bd"
+    ],
+    "s03aq05c.dta": [
+      "interview__key",
+      "interview__id",
+      "s03aq05c__id",
+      "s03aq05ca",
+      "s03aq05cb",
+      "s03aq05cc",
+      "s03aq05cd"
+    ],
+    "s03aq05d.dta": [
+      "interview__key",
+      "interview__id",
+      "s03aq05d__id",
+      "s03aq05da",
+      "s03aq05db",
+      "s03aq05dc",
+      "s03aq05dd"
+    ],
+    "s03cq01a.dta": [
+      "interview__key",
+      "interview__id",
+      "s03cq01a__id",
+      "s03cq01a_autre",
+      "s03cq01aa"
+    ],
+    "s03cq01b.dta": [
+      "interview__key",
+      "interview__id",
+      "s03cq01b__id",
+      "s03cq01b_autre",
+      "s03cq01ba"
+    ],
+    "s03dq01a.dta": [
+      "interview__key",
+      "interview__id",
+      "s03dq01a__id",
+      "s03dq01a_autre",
+      "s03dq01aa",
+      "s03dq01ab",
+      "s03dq01ac"
+    ],
+    "s03dq01b.dta": [
+      "interview__key",
+      "interview__id",
+      "s03dq01b__id",
+      "s03dq01b_autre",
+      "s03dq01ba",
+      "s03dq01bb",
+      "s03dq01bc"
+    ],
+    "s03eq01a.dta": [
+      "interview__key",
+      "interview__id",
+      "s03eq01a__id",
+      "s03eq01a_autre",
+      "s03dq01ea",
+      "s03dq01eb",
+      "s03dq01ec"
+    ],
+    "s03eq01b.dta": [
+      "interview__key",
+      "interview__id",
+      "s03eq01b__id",
+      "s03eq01b_autre",
+      "s03eq01ba",
+      "s03eq01bb",
+      "s03eq01bc"
+    ],
+    "s04aq01.dta": [
+      "interview__key",
+      "interview__id",
+      "s04aq01__id",
+      "s04aq01_autre",
+      "s04aq01a",
+      "s04aq01b",
+      "s04aq01c",
+      "s04aq01d"
+    ],
+    "s04aq02.dta": [
+      "interview__key",
+      "interview__id",
+      "s04aq02__id",
+      "s04aq02_autre",
+      "s04aq02a",
+      "s04aq02b",
+      "s04aq02c",
+      "s04aq02d"
+    ],
+    "s04aq06b.dta": [
+      "interview__key",
+      "interview__id",
+      "s04aq06b__id",
+      "s04aq06b_autre",
+      "s04aq06ba",
+      "s04aq06bb",
+      "s04aq06bc",
+      "s04aq06bd"
+    ],
+    "s04aq06c.dta": [
+      "interview__key",
+      "interview__id",
+      "s04aq06c__id",
+      "s04aq06c_autre",
+      "s04aq06ca",
+      "s04aq06cb",
+      "s04aq06cc",
+      "s04aq06cd"
+    ],
+    "s04bq01a.dta": [
+      "interview__key",
+      "interview__id",
+      "s04bq01a__id",
+      "s04bq01a_autre",
+      "s04bq01aa",
+      "s04bq01ab",
+      "s04bq01ac",
+      "s04bq01ad"
+    ],
+    "s04bq01b.dta": [
+      "interview__key",
+      "interview__id",
+      "s04bq01b__id",
+      "s04bq01b_autre",
+      "s04bq01ba",
+      "s04bq01bb",
+      "s04bq01bc",
+      "s04bq01bd"
+    ],
+    "s04cq01.dta": [
+      "interview__key",
+      "interview__id",
+      "s04cq01__id",
+      "s04cq01a",
+      "s04cq01b",
+      "s04cq01c",
+      "s04cq01d",
+      "s04cq01e",
+      "s04cq01f",
+      "s04cq01f_autre"
+    ],
+    "s04cq02.dta": [
+      "interview__key",
+      "interview__id",
+      "s04cq02__id",
+      "s04cq02a",
+      "s04cq02b",
+      "s04cq02c"
+    ],
+    "s05bq01_1a.dta": [
+      "interview__key",
+      "interview__id",
+      "s05bq01_1a__id",
+      "s05bq01_1a_autre",
+      "s05bq01_1aa",
+      "s05bq01_1ab",
+      "s05bq01_1ac"
+    ],
+    "s05bq01_1b.dta": [
+      "interview__key",
+      "interview__id",
+      "s05bq01_1b__id",
+      "s05bq01_1b_autre",
+      "s05bq01_1ba",
+      "s05bq01_1bb",
+      "s05bq01_1bc"
+    ],
+    "s05bq01_2a.dta": [
+      "interview__key",
+      "interview__id",
+      "s05bq01_2a__id",
+      "s05bq01_2aa",
+      "s05bq01_2ab",
+      "s05bq01_2ac"
+    ],
+    "s05bq01_2b.dta": [
+      "interview__key",
+      "interview__id",
+      "s05bq01_2b__id",
+      "s05bq01_2ba",
+      "s05bq01_2bb",
+      "s05bq01_2bc"
+    ],
+    "s05bq01_3a.dta": [
+      "interview__key",
+      "interview__id",
+      "s05bq01_3a__id",
+      "s05bq01_3aa",
+      "s05bq01_3ab",
+      "s05bq01_3ac"
+    ],
+    "s05bq01_3b.dta": [
+      "interview__key",
+      "interview__id",
+      "s05bq01_3b__id",
+      "s05bq01_3ba",
+      "s05bq01_3bb",
+      "s05bq01_3bc"
+    ],
+    "s05bq01_4a.dta": [
+      "interview__key",
+      "interview__id",
+      "s05bq01_4a__id",
+      "s05bq01_4aa",
+      "s05bq01_4ab",
+      "s05bq01_4ac"
+    ],
+    "s05bq01_4b.dta": [
+      "interview__key",
+      "interview__id",
+      "s05bq01_4b__id",
+      "s05bq01_4ba",
+      "s05bq01_4bb",
+      "s05bq01_4bc"
+    ],
+    "s05bq01_5a_R.dta": [
+      "interview__key",
+      "interview__id",
+      "s05bq01_5a_R__id",
+      "s05bq01_5aa",
+      "s05bq01_5ab",
+      "s05bq01_5ac"
+    ],
+    "s05bq01_5b_R.dta": [
+      "interview__key",
+      "interview__id",
+      "s05bq01_5b_R__id",
+      "s05bq01_5ba",
+      "s05bq01_5bb",
+      "s05bq01_5bc"
+    ],
+    "s05cq02_4.dta": [
+      "interview__key",
+      "interview__id",
+      "s05cq02_4__id",
+      "s05cq02_4_autre",
+      "s05cq02_4a",
+      "s05cq02_4b",
+      "s05cq02_4c"
+    ],
+    "s05cq02_5.dta": [
+      "interview__key",
+      "interview__id",
+      "s05cq02_5__id",
+      "s05cq02_5_autre",
+      "s05cq02_5a",
+      "s05cq02_5b",
+      "s05cq02_5c"
+    ],
+    "s07aq01a.dta": [
+      "interview__key",
+      "interview__id",
+      "s07aq01a__id",
+      "s07aq01aa",
+      "s07aq01ab",
+      "s07aq01ac",
+      "s07aq01ad"
+    ],
+    "s07aq01b.dta": [
+      "interview__key",
+      "interview__id",
+      "s07aq01b__id",
+      "s07aq01b_autre",
+      "s07aq01ba",
+      "s07aq01bb",
+      "s07aq01bc",
+      "s07aq01bd"
+    ],
+    "s07aq01c.dta": [
+      "interview__key",
+      "interview__id",
+      "s07aq01c__id",
+      "s07aq01c_autre",
+      "s07aq01ca",
+      "s07aq01cb",
+      "s07aq01cc",
+      "s07aq01cd"
+    ],
+    "s07aq01d.dta": [
+      "interview__key",
+      "interview__id",
+      "s07aq01d__id",
+      "s07aq01d_autre",
+      "s07aq01da",
+      "s07aq01db",
+      "s07aq01dc",
+      "s07aq01dd"
+    ],
+    "s07bq01a.dta": [
+      "interview__key",
+      "interview__id",
+      "s07bq01a__id",
+      "s07bq01a_autre",
+      "s07bq01aa",
+      "s07bq01ab",
+      "s07bq01ac",
+      "s07bq01ad",
+      "s07bq01ae",
+      "s07bq01af",
+      "s07bq01ag",
+      "s07bq01ah",
+      "s07bq01ai",
+      "s07bq01aj"
+    ],
+    "s07bq02a.dta": [
+      "interview__key",
+      "interview__id",
+      "s07bq02a__id",
+      "s07bq02a_autre",
+      "s07bq02aa",
+      "s07bq02ab",
+      "s07bq02ac",
+      "s07bq02ad",
+      "s07bq02ae",
+      "s07bq02af",
+      "s07bq02ag",
+      "s07bq02ah",
+      "s07bq02ai",
+      "s07bq02aj"
+    ],
+    "s07bq02b.dta": [
+      "interview__key",
+      "interview__id",
+      "s07bq02b__id",
+      "s07bq02ba",
+      "s07bq02bb",
+      "s07bq02bc",
+      "s07bq02bd"
+    ],
+    "s07bq02c.dta": [
+      "interview__key",
+      "interview__id",
+      "s07bq02c__id",
+      "s07bq02ca",
+      "s07bq02cb",
+      "s07bq02cc"
+    ],
+    "s08aq02.dta": [
+      "interview__key",
+      "interview__id",
+      "s08aq02__id",
+      "s08aq02a",
+      "s08aq02b",
+      "s08aq02c",
+      "s08aq02d",
+      "s08aq02e"
+    ],
+    "s08aq03.dta": [
+      "interview__key",
+      "interview__id",
+      "s08aq03__id",
+      "s08aq03a",
+      "s08aq03b",
+      "s08aq03c",
+      "s08aq03d",
+      "s08aq03e"
+    ],
+    "s08aq04.dta": [
+      "interview__key",
+      "interview__id",
+      "s08aq04__id",
+      "s08aq04a",
+      "s08aq04b"
+    ],
+    "s08aq05.dta": [
+      "interview__key",
+      "interview__id",
+      "s08aq05__id",
+      "s08aq05_autre",
+      "s08aq05a",
+      "s08aq05b"
+    ],
+    "s08aq06a.dta": [
+      "interview__key",
+      "interview__id",
+      "s08aq06a__id",
+      "s08aq06aa",
+      "s08aq06ab"
+    ],
+    "s08aq06b.dta": [
+      "interview__key",
+      "interview__id",
+      "s08aq06b__id",
+      "s08aq06b_autre",
+      "s08aq06ba",
+      "s08aq06bb",
+      "s08aq06bc",
+      "s08aq06bd",
+      "s08aq06be"
+    ],
+    "s08aq07.dta": [
+      "interview__key",
+      "interview__id",
+      "s08aq07__id",
+      "s08aq07a",
+      "s08aq07b"
+    ],
+    "s08bq05_R.dta": [
+      "interview__key",
+      "interview__id",
+      "s08bq05_R__id",
+      "s08bq05_autre",
+      "s08bq05a",
+      "s08bq05b"
+    ],
+    "s08bq06.dta": [
+      "interview__key",
+      "interview__id",
+      "s08bq06__id",
+      "s08bq06_autre",
+      "s08bq06a",
+      "s08bq06b",
+      "s08bq06c",
+      "s08bq06d"
+    ],
+    "s08bq07.dta": [
+      "interview__key",
+      "interview__id",
+      "s08bq07__id",
+      "s08bq07a",
+      "s08bq07b",
+      "s08bq07d"
+    ],
+    "s08cq05_R.dta": [
+      "interview__key",
+      "interview__id",
+      "s08cq05_R__id",
+      "s08cq05a",
+      "s08cq05b"
+    ],
+    "s08cq06.dta": [
+      "interview__key",
+      "interview__id",
+      "s08cq06__id",
+      "s08cq06_autre",
+      "s08cq06a",
+      "s08cq06b",
+      "s08cq06c",
+      "s08cq06d"
+    ],
+    "s08cq07.dta": [
+      "interview__key",
+      "interview__id",
+      "s08cq07__id",
+      "s08cq07a",
+      "s08cq07b",
+      "s08cq07c",
+      "s08cq07d"
+    ],
+    "s08dq01.dta": [
+      "interview__key",
+      "interview__id",
+      "s08dq01__id",
+      "s08dq01_autre",
+      "s08dq01a",
+      "s08dq01b"
+    ],
+    "s08dq02.dta": [
+      "interview__key",
+      "interview__id",
+      "s08dq02__id",
+      "s08dq02a",
+      "s08dq02b",
+      "s08dq02c",
+      "s08dq02d",
+      "s08dq02e"
+    ],
+    "s08eq01.dta": [
+      "interview__key",
+      "interview__id",
+      "s08eq01__id",
+      "s08eq01_autre",
+      "s08eq01a",
+      "s08eq01b",
+      "s08eq01c",
+      "s08eq01d",
+      "s08eq01e",
+      "s08eq01f"
+    ],
+    "s08eq02.dta": [
+      "interview__key",
+      "interview__id",
+      "s08eq02__id",
+      "s08eq02_autre",
+      "s08eq02a",
+      "s08eq02b",
+      "s08eq02c",
+      "s08eq02d",
+      "s08eq02e",
+      "s08eq02f"
+    ],
+    "s08eq03.dta": [
+      "interview__key",
+      "interview__id",
+      "s08eq03__id",
+      "s08eq03a",
+      "s08eq03b",
+      "s08eq03c",
+      "s08eq03d"
+    ],
+    "typesProdDepots.dta": [
+      "interview__key",
+      "interview__id",
+      "typesProdDepots__id",
+      "s02aq01_2a",
+      "s02aq01_2b",
+      "s02aq01_3a",
+      "s02aq01_3b",
+      "s02aq01_3c",
+      "s02aq01_3d",
+      "s02aq01_3d_autre"
+    ]
+  },
+  "variable_vers_fichiers": {
+    "assignment__id": [
+      "assignment__actions.dta",
+      "OffreServiceFinSN2.dta"
+    ],
+    "date": [
+      "assignment__actions.dta",
+      "interview__actions.dta",
+      "interview__comments.dta"
+    ],
+    "time": [
+      "assignment__actions.dta",
+      "interview__actions.dta",
+      "interview__comments.dta"
+    ],
+    "action": [
+      "assignment__actions.dta",
+      "interview__actions.dta"
+    ],
+    "originator": [
+      "assignment__actions.dta",
+      "interview__actions.dta",
+      "interview__comments.dta"
+    ],
+    "role": [
+      "assignment__actions.dta",
+      "interview__actions.dta",
+      "interview__comments.dta"
+    ],
+    "responsible__name": [
+      "assignment__actions.dta",
+      "interview__actions.dta"
+    ],
+    "responsible__role": [
+      "assignment__actions.dta",
+      "interview__actions.dta"
+    ],
+    "old__value": [
+      "assignment__actions.dta"
+    ],
+    "new__value": [
+      "assignment__actions.dta"
+    ],
+    "comment": [
+      "assignment__actions.dta",
+      "interview__comments.dta"
+    ],
+    "interview__key": [
+      "categoriesClients.dta",
+      "categoriesComptes.dta",
+      "interview__actions.dta",
+      "interview__comments.dta",
+      "interview__diagnostics.dta",
+      "interview__errors.dta",
+      "localites.dta",
+      "OffreServiceFinSN2.dta",
+      "s01aq27a.dta",
+      "s01bq01.dta",
+      "s01bq04.dta",
+      "s02aq02_2.dta",
+      "s02aq03_01.dta",
+      "s02aq03_9_R.dta",
+      "s02bq01a.dta",
+      "s02bq01b.dta",
+      "s02bq01c.dta",
+      "s02bq02.dta",
+      "s02bq03.dta",
+      "s02bq04a.dta",
+      "s02bq04b.dta",
+      "s02bq04c.dta",
+      "s02bq04d.dta",
+      "s02cq01a.dta",
+      "s02cq01b.dta",
+      "s02cq01c.dta",
+      "s02cq02a.dta",
+      "s02cq03a.dta",
+      "s02cq03b.dta",
+      "s02cq03c.dta",
+      "s02cq03d.dta",
+      "s02dq05.dta",
+      "s02dq06a.dta",
+      "s03aq01_1.dta",
+      "s03aq02.dta",
+      "s03aq02a.dta",
+      "s03aq03.dta",
+      "s03aq04.dta",
+      "s03aq05a.dta",
+      "s03aq05b.dta",
+      "s03aq05c.dta",
+      "s03aq05d.dta",
+      "s03cq01a.dta",
+      "s03cq01b.dta",
+      "s03dq01a.dta",
+      "s03dq01b.dta",
+      "s03eq01a.dta",
+      "s03eq01b.dta",
+      "s04aq01.dta",
+      "s04aq02.dta",
+      "s04aq06b.dta",
+      "s04aq06c.dta",
+      "s04bq01a.dta",
+      "s04bq01b.dta",
+      "s04cq01.dta",
+      "s04cq02.dta",
+      "s05bq01_1a.dta",
+      "s05bq01_1b.dta",
+      "s05bq01_2a.dta",
+      "s05bq01_2b.dta",
+      "s05bq01_3a.dta",
+      "s05bq01_3b.dta",
+      "s05bq01_4a.dta",
+      "s05bq01_4b.dta",
+      "s05bq01_5a_R.dta",
+      "s05bq01_5b_R.dta",
+      "s05cq02_4.dta",
+      "s05cq02_5.dta",
+      "s07aq01a.dta",
+      "s07aq01b.dta",
+      "s07aq01c.dta",
+      "s07aq01d.dta",
+      "s07bq01a.dta",
+      "s07bq02a.dta",
+      "s07bq02b.dta",
+      "s07bq02c.dta",
+      "s08aq02.dta",
+      "s08aq03.dta",
+      "s08aq04.dta",
+      "s08aq05.dta",
+      "s08aq06a.dta",
+      "s08aq06b.dta",
+      "s08aq07.dta",
+      "s08bq05_R.dta",
+      "s08bq06.dta",
+      "s08bq07.dta",
+      "s08cq05_R.dta",
+      "s08cq06.dta",
+      "s08cq07.dta",
+      "s08dq01.dta",
+      "s08dq02.dta",
+      "s08eq01.dta",
+      "s08eq02.dta",
+      "s08eq03.dta",
+      "typesProdDepots.dta"
+    ],
+    "interview__id": [
+      "categoriesClients.dta",
+      "categoriesComptes.dta",
+      "interview__actions.dta",
+      "interview__comments.dta",
+      "interview__diagnostics.dta",
+      "interview__errors.dta",
+      "localites.dta",
+      "OffreServiceFinSN2.dta",
+      "s01aq27a.dta",
+      "s01bq01.dta",
+      "s01bq04.dta",
+      "s02aq02_2.dta",
+      "s02aq03_01.dta",
+      "s02aq03_9_R.dta",
+      "s02bq01a.dta",
+      "s02bq01b.dta",
+      "s02bq01c.dta",
+      "s02bq02.dta",
+      "s02bq03.dta",
+      "s02bq04a.dta",
+      "s02bq04b.dta",
+      "s02bq04c.dta",
+      "s02bq04d.dta",
+      "s02cq01a.dta",
+      "s02cq01b.dta",
+      "s02cq01c.dta",
+      "s02cq02a.dta",
+      "s02cq03a.dta",
+      "s02cq03b.dta",
+      "s02cq03c.dta",
+      "s02cq03d.dta",
+      "s02dq05.dta",
+      "s02dq06a.dta",
+      "s03aq01_1.dta",
+      "s03aq02.dta",
+      "s03aq02a.dta",
+      "s03aq03.dta",
+      "s03aq04.dta",
+      "s03aq05a.dta",
+      "s03aq05b.dta",
+      "s03aq05c.dta",
+      "s03aq05d.dta",
+      "s03cq01a.dta",
+      "s03cq01b.dta",
+      "s03dq01a.dta",
+      "s03dq01b.dta",
+      "s03eq01a.dta",
+      "s03eq01b.dta",
+      "s04aq01.dta",
+      "s04aq02.dta",
+      "s04aq06b.dta",
+      "s04aq06c.dta",
+      "s04bq01a.dta",
+      "s04bq01b.dta",
+      "s04cq01.dta",
+      "s04cq02.dta",
+      "s05bq01_1a.dta",
+      "s05bq01_1b.dta",
+      "s05bq01_2a.dta",
+      "s05bq01_2b.dta",
+      "s05bq01_3a.dta",
+      "s05bq01_3b.dta",
+      "s05bq01_4a.dta",
+      "s05bq01_4b.dta",
+      "s05bq01_5a_R.dta",
+      "s05bq01_5b_R.dta",
+      "s05cq02_4.dta",
+      "s05cq02_5.dta",
+      "s07aq01a.dta",
+      "s07aq01b.dta",
+      "s07aq01c.dta",
+      "s07aq01d.dta",
+      "s07bq01a.dta",
+      "s07bq02a.dta",
+      "s07bq02b.dta",
+      "s07bq02c.dta",
+      "s08aq02.dta",
+      "s08aq03.dta",
+      "s08aq04.dta",
+      "s08aq05.dta",
+      "s08aq06a.dta",
+      "s08aq06b.dta",
+      "s08aq07.dta",
+      "s08bq05_R.dta",
+      "s08bq06.dta",
+      "s08bq07.dta",
+      "s08cq05_R.dta",
+      "s08cq06.dta",
+      "s08cq07.dta",
+      "s08dq01.dta",
+      "s08dq02.dta",
+      "s08eq01.dta",
+      "s08eq02.dta",
+      "s08eq03.dta",
+      "typesProdDepots.dta"
+    ],
+    "categoriesClients__id": [
+      "categoriesClients.dta"
+    ],
+    "s01bq03aa": [
+      "categoriesClients.dta"
+    ],
+    "s01bq03ba": [
+      "categoriesClients.dta"
+    ],
+    "s01bq03ca": [
+      "categoriesClients.dta"
+    ],
+    "categoriesComptes__id": [
+      "categoriesComptes.dta"
+    ],
+    "s01bq03ab": [
+      "categoriesComptes.dta"
+    ],
+    "s01bq03bb": [
+      "categoriesComptes.dta"
+    ],
+    "s01bq03cb": [
+      "categoriesComptes.dta"
+    ],
+    "roster": [
+      "interview__comments.dta",
+      "interview__errors.dta"
+    ],
+    "id1": [
+      "interview__comments.dta",
+      "interview__errors.dta"
+    ],
+    "id2": [
+      "interview__comments.dta",
+      "interview__errors.dta"
+    ],
+    "variable": [
+      "interview__comments.dta",
+      "interview__errors.dta"
+    ],
+    "order": [
+      "interview__comments.dta"
+    ],
+    "interview__status": [
+      "interview__diagnostics.dta",
+      "OffreServiceFinSN2.dta"
+    ],
+    "responsible": [
+      "interview__diagnostics.dta"
+    ],
+    "interviewers": [
+      "interview__diagnostics.dta"
+    ],
+    "rejections__sup": [
+      "interview__diagnostics.dta"
+    ],
+    "rejections__hq": [
+      "interview__diagnostics.dta"
+    ],
+    "entities__errors": [
+      "interview__diagnostics.dta"
+    ],
+    "questions__comments": [
+      "interview__diagnostics.dta"
+    ],
+    "interview__duration": [
+      "interview__diagnostics.dta"
+    ],
+    "n_questions_unanswered": [
+      "interview__diagnostics.dta"
+    ],
+    "type": [
+      "interview__errors.dta"
+    ],
+    "message__number": [
+      "interview__errors.dta"
+    ],
+    "message": [
+      "interview__errors.dta"
+    ],
+    "s01bq01__id": [
+      "localites.dta",
+      "s01bq01.dta"
+    ],
+    "localites__id": [
+      "localites.dta"
+    ],
+    "s01bq01a": [
+      "localites.dta"
+    ],
+    "s01bq01b": [
+      "localites.dta"
+    ],
+    "s01bq01c": [
+      "localites.dta"
+    ],
+    "s01bq01d": [
+      "localites.dta"
+    ],
+    "s01bq01e": [
+      "localites.dta"
+    ],
+    "s01bq01f": [
+      "localites.dta"
+    ],
+    "s01bq01g": [
+      "localites.dta"
+    ],
+    "s01bq01h": [
+      "localites.dta"
+    ],
+    "s01bq01i": [
+      "localites.dta"
+    ],
+    "s01bq01j": [
+      "localites.dta"
+    ],
+    "s01bq01k": [
+      "localites.dta"
+    ],
+    "s01bq01l": [
+      "localites.dta"
+    ],
+    "s01bq01l_autre": [
+      "localites.dta"
+    ],
+    "nombreRegionsPays": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "nombreLocalitesPays": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq01": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq02": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq17": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq03": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq04": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq05": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq06": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq07": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq08": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq09__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq09__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq10": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq11": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq12": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq13": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq14__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq14__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq14__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq14__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq14__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq14__6": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq14__7": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq14__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq14_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq15": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq16": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq18": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq19": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq20": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq21": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq21_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq22": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq22_oui": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq23": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq23_oui": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq24": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq24_oui": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq25": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq26a": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq26b": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq26c": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq26d": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq26e": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq27ba": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq27bb": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01bq01_region__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01bq01_region__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01bq01_region__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01bq01_region__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01bq01_region__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01bq01_region__6": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01bq01_region__7": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01bq01_region__8": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01bq01_region__9": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01bq01_region__10": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01bq01_region__11": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01bq01_region__12": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01bq01_region__13": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01bq01_region__14": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01bq02_1__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01bq02_1__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01bq02_1__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01bq02_1__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01bq02_1__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01bq02_1__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01bq02_1_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01bq02_2__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01bq02_2__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01bq02_2__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01bq02_2__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01bq02_2__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01bq02_2_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01bq02_3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01bq02_4__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01bq02_4__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01bq02_4__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01bq02_4__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01bq02_4__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01bq02_4__6": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01bq02_4__7": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01bq02_4__8": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01bq02_4__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01bq02_4_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq01_1__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq01_1__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq01_1__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq01_1__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq01_1__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq01_1__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq01_1_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq01_4__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq01_4__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq01_4__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq01_4__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq01_4__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq01_4_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq01_5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq01_6__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq01_6__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq01_6__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq01_6__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq01_6__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq01_6__6": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq01_6__7": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq01_6__8": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq01_6_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq02_1a": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq02_1b": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq02_1c": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq02_1d": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq02_1e": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq02_1e_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq02_1f": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_0": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_0a": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_0b": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_0c": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_01c": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_01d": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_01e": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_01f": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_01g": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_01h": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_01h_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_1__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_1__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_1__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_1__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_1__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_1__6": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_1__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_1_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_3__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_3__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_3__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_3__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_3__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_3_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_4a": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_4b": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_5a": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_5b": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_5c": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_5d": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_5d_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_6": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_7__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_7__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_7__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_7__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_7_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_8": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_9__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_9__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_9__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_9__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_9__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_9__6": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_9__7": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_9__8": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_9__9": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_9__10": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_9__11": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_9__12": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_9__13": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_9__14": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_9__15": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_9__16": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_9__17": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_9__18": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_9__19": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_9__20": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_9__21": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_10": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "creditSpecifique__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "creditSpecifique__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "creditSpecifique__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "creditSpecifique__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_11__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_11__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_11__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_11__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_11__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_11__6": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_11__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_11_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_12a": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_12b": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_12c": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_12d": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_12e": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_12f": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_13a": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_13b": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_13c": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_13d": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_13e": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_13f": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_14__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_14__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_14__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_14__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_14__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_14_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_15a": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_15b": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_15c": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_15d": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_15e": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_15f": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_16__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_16__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_16__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_16__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_16__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_16_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_17a": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_17b": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_17c": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_17d": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_18a": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_18b": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_18c": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_18d": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_19__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_19__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_19__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_19__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_19__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_19_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_20a": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_20b": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_20c": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_20d": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_21__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_21__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_21__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_21__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_21__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_21_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_22a": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_22b": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_22c": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_22d": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_23a": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_23b": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_23c": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_23d": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_24__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_24__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_24__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_24__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_24__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_24_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_25a": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_25b": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_25c": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_25d": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_26__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_26__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_26__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_26__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_26__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_26_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_27": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_28": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_29__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_29__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_29__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_29__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_29__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_29_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_30": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_31a": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_31b": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_31c": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq03_31d": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05aa__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05aa__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05aa__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05aa__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05aa__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05aa__6": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05aa__7": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05aa__8": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05aa__9": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05aa__10": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05aa__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05aa_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05ab__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05ab__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05ab__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05ab__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05ab__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05ab__6": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05ab__7": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05ab__8": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05ab__9": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05ab__10": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05ab__11": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05ab__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05ab_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05ac__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05ac__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05ac__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05ac__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05ac__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05ac__6": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05ac__7": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05ac__8": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05ac__9": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05ac__10": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05ac__11": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05ac__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05ac_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05ba__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05ba__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05ba__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05ba__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05ba__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05ba__6": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05ba__7": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05ba__8": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05ba__9": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05ba__10": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05ba__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05ba_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05bb__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05bb__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05bb__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05bb__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05bb__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05bb__6": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05bb__7": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05bb__8": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05bb__9": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05bb__10": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05bb__11": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05bb__12": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05bb__13": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05bb__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05bb_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05bc__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05bc__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05bc__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05bc__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05bc__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05bc__6": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05bc__7": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05bc__8": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05bc__9": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05bc__10": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05bc__11": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05bc__12": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05bc__13": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05bc__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02aq05bc_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02dq01": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02dq02__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02dq02__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02dq02__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02dq02__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02dq02__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02dq02__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02dq02_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02dq03": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02dq04__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02dq04__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02dq04__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02dq04__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02dq04__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02dq04__6": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02dq04__7": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s02dq04_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06a_1__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06a_1__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06a_1__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06a_1__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06a_1__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06a_1__6": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06a_1__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06a_1_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06a_2__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06a_2__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06a_2__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06a_2__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06a_2__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06a_2__6": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06a_2__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06a_2_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06a_3__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06a_3__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06a_3__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06a_3__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06a_3__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06a_3__6": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06a_3__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06a_3_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06b_1__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06b_1__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06b_1__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06b_1__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06b_1__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06b_1_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06b_2__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06b_2__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06b_2__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06b_2__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06b_2__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06b_2_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06b_3__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06b_3__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06b_3__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06b_3__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06b_3__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06b_3_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06c_1__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06c_1__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06c_1__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06c_1__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06c_1__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06c_1__6": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06c_1__7": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06c_1__8": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06c_1__9": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06c_1__10": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06c_1__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06c_1_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06c_2__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06c_2__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06c_2__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06c_2__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06c_2__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06c_2__6": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06c_2__7": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06c_2__8": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06c_2__9": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06c_2__10": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06c_2__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06c_2_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06c_3__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06c_3__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06c_3__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06c_3__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06c_3__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06c_3__6": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06c_3__7": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06c_3__8": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06c_3__9": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06c_3__10": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06c_3__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03aq06c_3_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03bq01_1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03bq01_2__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03bq01_2__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03bq01_2__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03bq01_2__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03bq01_2__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03bq01_2__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03bq01_2_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03bq01_3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03bq02_1__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03bq02_1__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03bq02_1__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03bq02_1__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03bq02_1__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03bq02_1__6": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03bq02_1__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s03bq02_1_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s04dq01__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s04dq01__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s04dq01__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s04dq01__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s04dq01__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s04dq01__6": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s04dq01__7": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s04dq01__8": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s04dq01__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s04dq01_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05aq01a": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05aq01a_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05aq01ba": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05aq01bb": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05aq01bc": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05aq01bd": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05aq01be": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05aq01be_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05aq02a": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05aq02a_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05aq02ba": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05aq02bb": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05aq02bc": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05aq02bd": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05aq03": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05aq04": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05aq05__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05aq05__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05aq05__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05aq05__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05aq05_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05aq06": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05aq07": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05aq08": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05aq09a": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05aq09b": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05aq10__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05aq10__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05aq10__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05aq10__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05aq10__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05aq10__6": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05aq10__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05aq10_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05aq11": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05aq12": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5a__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5a__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5a__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5a__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5a__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5a__6": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5a__7": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5a__8": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5a__9": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5a__10": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5a__11": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5a__12": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5a__13": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5a__14": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5a__15": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5a__16": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5a__17": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5a__18": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5a__19": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5a__20": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5a__21": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5a__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5b__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5b__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5b__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5b__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5b__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5b__6": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5b__7": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5b__8": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5b__9": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5b__10": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5b__11": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5b__12": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5b__13": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5b__14": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5b__15": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5b__16": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5b__17": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5b__18": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5b__19": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5b__20": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5b__21": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05bq01_5b__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05cq01_1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05cq01_2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05cq02_1__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05cq02_1__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05cq02_1__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05cq02_1__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05cq02_1__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05cq02_1_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05cq02_2__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05cq02_2__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05cq02_2__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05cq02_2__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05cq02_2__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05cq02_2__6": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05cq02_2__7": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05cq02_2__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05cq02_2_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05cq02_3__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05cq02_3__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05cq02_3__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05cq02_3__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05cq02_3__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s05cq02_3_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s06q01__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s06q01__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s06q01__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s06q01__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s06q01__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s06q01_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s06q02": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s06q03": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s06q03_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s06q04": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s06q05": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s06q06": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s06q06_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s06q07": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s06q08": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08aq01": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08aq06ca": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08aq06cb": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08aq06cc": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08aq06cd": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08bq01": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08bq02__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08bq02__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08bq02__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08bq02__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08bq02__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08bq02__6": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08bq02_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08bq03": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08bq04__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08bq04__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08bq04__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08bq04__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08bq04__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08bq04__6": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08bq04__7": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08bq04__8": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08bq04__9": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08bq04__10": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08bq04__11": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08bq04_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08bq05__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08bq05__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08bq05__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08bq05__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08bq05__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08bq05__6": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08bq05__7": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08bq05__8": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08bq05__9": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08bq05__10": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08bq05__11": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08bq05__12": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08bq05__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08bq08a": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08bq08b": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08bq08c": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08bq08d": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq01": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq02__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq02__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq02__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq02__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq02__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq02__6": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq02_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq03": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq04__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq04__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq04__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq04__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq04__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq04__6": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq04__7": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq04__8": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq04__9": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq04__10": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq04__11": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq04_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq05__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq05__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq05__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq05__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq05__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq05__6": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq05__7": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq05__8": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq05__9": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq05__10": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq05__11": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq05__12": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq05__13": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq05__14": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq05__15": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq05__16": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq05__17": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq05__18": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq05__19": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq05__20": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq05__21": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq08a": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq08b": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq08c": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08cq08d": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08dq03a": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08dq03b": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08dq03c": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08dq03d": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08fq01": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08fq02": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08fq03a": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08fq03b": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08fq04a": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08fq04b": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08fq05a": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08fq5b": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08fq06a": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08fq06b": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08fq07__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08fq07__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08fq07__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08fq07__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08fq07_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08fq08": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08fq09a": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08fq09b": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08fq09c": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08fq10": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08fq11": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08fq12": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08fq13a": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08fq13b": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08fq14a": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08fq14b": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08fq14c": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08fq14d": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08fq14e": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08fq14f": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08fq14f_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08fq15": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08fq16": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08gq01a__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08gq01a__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08gq01a__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08gq01a__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08gq01a__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08gq01a__6": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08gq01a__7": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08gq01a__8": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08gq01a__9": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08gq01a__10": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08gq01a__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08gq01a_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08gq01b__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08gq01b__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08gq01b__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08gq01b__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08gq01b__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08gq01b__6": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08gq01b__7": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08gq01b__8": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08gq01b__9": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08gq01b__10": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08gq01b__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08gq01b_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08gq01c__1": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08gq01c__2": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08gq01c__3": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08gq01c__4": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08gq01c__5": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08gq01c__6": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08gq01c__7": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08gq01c__8": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08gq01c__9": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08gq01c__10": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08gq01c__99": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s08gq01c_autre": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s09q01": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s09q02a": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s09q02b": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s09q02c": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s09q02d": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "sssys_irnd": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "has__errors": [
+      "OffreServiceFinSN2.dta"
+    ],
+    "s01aq27a__id": [
+      "s01aq27a.dta"
+    ],
+    "s01aq27aa": [
+      "s01aq27a.dta"
+    ],
+    "s01aq27ab": [
+      "s01aq27a.dta"
+    ],
+    "s01aq27ac": [
+      "s01aq27a.dta"
+    ],
+    "s01bq01a__0": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__0c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__1": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__1c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__2": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__2c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__3": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__3c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__4": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__4c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__5": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__5c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__6": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__6c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__7": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__7c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__8": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__8c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__9": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__9c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__10": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__10c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__11": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__11c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__12": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__12c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__13": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__13c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__14": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__14c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__15": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__15c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__16": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__16c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__17": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__17c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__18": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__18c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__19": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__19c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__20": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__20c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__21": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__21c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__22": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__22c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__23": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__23c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__24": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__24c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__25": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__25c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__26": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__26c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__27": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__27c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__28": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__28c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__29": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__29c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__30": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__30c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__31": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__31c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__32": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__32c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__33": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__33c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__34": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__34c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__35": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__35c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__36": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__36c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__37": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__37c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__38": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__38c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__39": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__39c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__40": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__40c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__41": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__41c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__42": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__42c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__43": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__43c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__44": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__44c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__45": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__45c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__46": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__46c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__47": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__47c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__48": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__48c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__49": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__49c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__50": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__50c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__51": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__51c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__52": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__52c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__53": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__53c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__54": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__54c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__55": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__55c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__56": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__56c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__57": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__57c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__58": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__58c": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__59": [
+      "s01bq01.dta"
+    ],
+    "s01bq01a__59c": [
+      "s01bq01.dta"
+    ],
+    "s01bq04__id": [
+      "s01bq04.dta"
+    ],
+    "s01bq04aa": [
+      "s01bq04.dta"
+    ],
+    "s01bq04ab": [
+      "s01bq04.dta"
+    ],
+    "s01bq04ac": [
+      "s01bq04.dta"
+    ],
+    "s01bq04ad": [
+      "s01bq04.dta"
+    ],
+    "s01bq04ae": [
+      "s01bq04.dta"
+    ],
+    "s01bq04af": [
+      "s01bq04.dta"
+    ],
+    "s01bq04ba": [
+      "s01bq04.dta"
+    ],
+    "s01bq04bb": [
+      "s01bq04.dta"
+    ],
+    "s01bq04bc": [
+      "s01bq04.dta"
+    ],
+    "s01bq04bd": [
+      "s01bq04.dta"
+    ],
+    "s01bq04be": [
+      "s01bq04.dta"
+    ],
+    "s01bq04bf": [
+      "s01bq04.dta"
+    ],
+    "s01bq04ca": [
+      "s01bq04.dta"
+    ],
+    "s01bq04cb": [
+      "s01bq04.dta"
+    ],
+    "s01bq04cc": [
+      "s01bq04.dta"
+    ],
+    "s01bq04cd": [
+      "s01bq04.dta"
+    ],
+    "s01bq04ce": [
+      "s01bq04.dta"
+    ],
+    "s01bq04cf": [
+      "s01bq04.dta"
+    ],
+    "s01bq04cg": [
+      "s01bq04.dta"
+    ],
+    "s02aq02_2__id": [
+      "s02aq02_2.dta"
+    ],
+    "s02aq02_2a": [
+      "s02aq02_2.dta"
+    ],
+    "s02aq02_2b": [
+      "s02aq02_2.dta"
+    ],
+    "s02aq02_2c": [
+      "s02aq02_2.dta"
+    ],
+    "s02aq02_2d": [
+      "s02aq02_2.dta"
+    ],
+    "s02aq02_2e": [
+      "s02aq02_2.dta"
+    ],
+    "s02aq03_01__id": [
+      "s02aq03_01.dta"
+    ],
+    "s02aq03_01_autre": [
+      "s02aq03_01.dta"
+    ],
+    "s02aq03_01a": [
+      "s02aq03_01.dta"
+    ],
+    "s02aq03_01b": [
+      "s02aq03_01.dta"
+    ],
+    "s02aq03_9_R__id": [
+      "s02aq03_9_R.dta"
+    ],
+    "s02aq03_9a": [
+      "s02aq03_9_R.dta"
+    ],
+    "s02aq03_9b": [
+      "s02aq03_9_R.dta"
+    ],
+    "s02bq01a__id": [
+      "s02bq01a.dta"
+    ],
+    "s02bq01a_autre": [
+      "s02bq01a.dta"
+    ],
+    "s02bq01aa": [
+      "s02bq01a.dta"
+    ],
+    "s02bq01ab": [
+      "s02bq01a.dta"
+    ],
+    "s02bq01b__id": [
+      "s02bq01b.dta"
+    ],
+    "s02bq01ba": [
+      "s02bq01b.dta"
+    ],
+    "s02bq01bb": [
+      "s02bq01b.dta"
+    ],
+    "s02bq01c__id": [
+      "s02bq01c.dta"
+    ],
+    "s02bq01ca": [
+      "s02bq01c.dta"
+    ],
+    "s02bq01cb": [
+      "s02bq01c.dta"
+    ],
+    "s02bq02__id": [
+      "s02bq02.dta"
+    ],
+    "s02bq02a": [
+      "s02bq02.dta"
+    ],
+    "s02bq02b": [
+      "s02bq02.dta"
+    ],
+    "s02bq03__id": [
+      "s02bq03.dta"
+    ],
+    "s02bq03a": [
+      "s02bq03.dta"
+    ],
+    "s02bq03b": [
+      "s02bq03.dta"
+    ],
+    "s02bq04a__id": [
+      "s02bq04a.dta"
+    ],
+    "s02bq04a_autre": [
+      "s02bq04a.dta"
+    ],
+    "s02bq04aa": [
+      "s02bq04a.dta"
+    ],
+    "s02bq04ab": [
+      "s02bq04a.dta"
+    ],
+    "s02bq04ac": [
+      "s02bq04a.dta"
+    ],
+    "s02bq04ad": [
+      "s02bq04a.dta"
+    ],
+    "s02bq04b__id": [
+      "s02bq04b.dta"
+    ],
+    "s02bq04ba": [
+      "s02bq04b.dta"
+    ],
+    "s02bq04bb": [
+      "s02bq04b.dta"
+    ],
+    "s02bq04bc": [
+      "s02bq04b.dta"
+    ],
+    "s02bq04bd": [
+      "s02bq04b.dta"
+    ],
+    "s02bq04c__id": [
+      "s02bq04c.dta"
+    ],
+    "s02bq04ca": [
+      "s02bq04c.dta"
+    ],
+    "s02bq04cb": [
+      "s02bq04c.dta"
+    ],
+    "s02bq04cc": [
+      "s02bq04c.dta"
+    ],
+    "s02bq04cd": [
+      "s02bq04c.dta"
+    ],
+    "s02bq04d__id": [
+      "s02bq04d.dta"
+    ],
+    "s02bq04da": [
+      "s02bq04d.dta"
+    ],
+    "s02bq04db": [
+      "s02bq04d.dta"
+    ],
+    "s02bq04dc": [
+      "s02bq04d.dta"
+    ],
+    "s02bq04dd": [
+      "s02bq04d.dta"
+    ],
+    "s02cq01a__id": [
+      "s02cq01a.dta"
+    ],
+    "s02cq01a_autre": [
+      "s02cq01a.dta"
+    ],
+    "s02cq01aa": [
+      "s02cq01a.dta"
+    ],
+    "s02cq01ab": [
+      "s02cq01a.dta"
+    ],
+    "s02cq01b__id": [
+      "s02cq01b.dta"
+    ],
+    "s02cq01ba": [
+      "s02cq01b.dta"
+    ],
+    "s02cq01bb": [
+      "s02cq01b.dta"
+    ],
+    "s02cq01c__id": [
+      "s02cq01c.dta"
+    ],
+    "s02cq01ca": [
+      "s02cq01c.dta"
+    ],
+    "s02cq01cb": [
+      "s02cq01c.dta"
+    ],
+    "s02cq02a__id": [
+      "s02cq02a.dta"
+    ],
+    "s02cq02aa": [
+      "s02cq02a.dta"
+    ],
+    "s02cq02ab": [
+      "s02cq02a.dta"
+    ],
+    "s02cq03a__id": [
+      "s02cq03a.dta"
+    ],
+    "s02cq03a_autre": [
+      "s02cq03a.dta"
+    ],
+    "s02cq03aa": [
+      "s02cq03a.dta"
+    ],
+    "s02cq03ab": [
+      "s02cq03a.dta"
+    ],
+    "s02cq03ac": [
+      "s02cq03a.dta"
+    ],
+    "s02cq03ad": [
+      "s02cq03a.dta"
+    ],
+    "s02cq03b__id": [
+      "s02cq03b.dta"
+    ],
+    "s02cq03ba": [
+      "s02cq03b.dta"
+    ],
+    "s02cq03bb": [
+      "s02cq03b.dta"
+    ],
+    "s02cq03bc": [
+      "s02cq03b.dta"
+    ],
+    "s02cq03bd": [
+      "s02cq03b.dta"
+    ],
+    "s02cq03c__id": [
+      "s02cq03c.dta"
+    ],
+    "s02cq03ca": [
+      "s02cq03c.dta"
+    ],
+    "s02cq03cb": [
+      "s02cq03c.dta"
+    ],
+    "s02cq03cc": [
+      "s02cq03c.dta"
+    ],
+    "s02cq03cd": [
+      "s02cq03c.dta"
+    ],
+    "s02cq03d__id": [
+      "s02cq03d.dta"
+    ],
+    "s02cq03da": [
+      "s02cq03d.dta"
+    ],
+    "s02cq03db": [
+      "s02cq03d.dta"
+    ],
+    "s02cq03dc": [
+      "s02cq03d.dta"
+    ],
+    "s02cq03dd": [
+      "s02cq03d.dta"
+    ],
+    "s02dq05__id": [
+      "s02dq05.dta"
+    ],
+    "s02dq05_autre": [
+      "s02dq05.dta"
+    ],
+    "s02dq05a": [
+      "s02dq05.dta"
+    ],
+    "s02dq05b": [
+      "s02dq05.dta"
+    ],
+    "s02dq05c": [
+      "s02dq05.dta"
+    ],
+    "s02dq05d": [
+      "s02dq05.dta"
+    ],
+    "s02dq05e": [
+      "s02dq05.dta"
+    ],
+    "s02dq05f": [
+      "s02dq05.dta"
+    ],
+    "s02dq05g": [
+      "s02dq05.dta"
+    ],
+    "s02dq05h": [
+      "s02dq05.dta"
+    ],
+    "s02dq06a__id": [
+      "s02dq06a.dta"
+    ],
+    "s02dq06a_autre": [
+      "s02dq06a.dta"
+    ],
+    "s02dq06aa": [
+      "s02dq06a.dta"
+    ],
+    "s02dq06ab": [
+      "s02dq06a.dta"
+    ],
+    "s02dq06ac": [
+      "s02dq06a.dta"
+    ],
+    "s02dq06ad": [
+      "s02dq06a.dta"
+    ],
+    "s03aq01_1__id": [
+      "s03aq01_1.dta"
+    ],
+    "s03aq01_1_autre": [
+      "s03aq01_1.dta"
+    ],
+    "s03aq01_1a": [
+      "s03aq01_1.dta"
+    ],
+    "s03aq01_1b": [
+      "s03aq01_1.dta"
+    ],
+    "s03aq01_1c": [
+      "s03aq01_1.dta"
+    ],
+    "s03aq01_1d": [
+      "s03aq01_1.dta"
+    ],
+    "s03aq01_1e": [
+      "s03aq01_1.dta"
+    ],
+    "s03aq01_1f": [
+      "s03aq01_1.dta"
+    ],
+    "s03aq01_1g": [
+      "s03aq01_1.dta"
+    ],
+    "s03aq01_1h": [
+      "s03aq01_1.dta"
+    ],
+    "s03aq02__id": [
+      "s03aq02.dta",
+      "s03aq02a.dta"
+    ],
+    "s03aq02a__id": [
+      "s03aq02a.dta"
+    ],
+    "s03aq02a_autre": [
+      "s03aq02a.dta"
+    ],
+    "s03aq02b": [
+      "s03aq02a.dta"
+    ],
+    "s03aq03__id": [
+      "s03aq03.dta"
+    ],
+    "s03aq03_autre": [
+      "s03aq03.dta"
+    ],
+    "s03aq03a": [
+      "s03aq03.dta"
+    ],
+    "s03aq03b": [
+      "s03aq03.dta"
+    ],
+    "s03aq04__id": [
+      "s03aq04.dta"
+    ],
+    "s03aq04_autre": [
+      "s03aq04.dta"
+    ],
+    "s03aq04a": [
+      "s03aq04.dta"
+    ],
+    "s03aq04b": [
+      "s03aq04.dta"
+    ],
+    "s03aq04c": [
+      "s03aq04.dta"
+    ],
+    "s03aq04d": [
+      "s03aq04.dta"
+    ],
+    "s03aq04e": [
+      "s03aq04.dta"
+    ],
+    "s03aq04f": [
+      "s03aq04.dta"
+    ],
+    "s03aq04g": [
+      "s03aq04.dta"
+    ],
+    "s03aq04h": [
+      "s03aq04.dta"
+    ],
+    "s03aq05a__id": [
+      "s03aq05a.dta"
+    ],
+    "s03aq05a_autre": [
+      "s03aq05a.dta"
+    ],
+    "s03aq05aa": [
+      "s03aq05a.dta"
+    ],
+    "s03aq05ab": [
+      "s03aq05a.dta"
+    ],
+    "s03aq05ac": [
+      "s03aq05a.dta"
+    ],
+    "s03aq05ad": [
+      "s03aq05a.dta"
+    ],
+    "s03aq05b__id": [
+      "s03aq05b.dta"
+    ],
+    "s03aq05ba": [
+      "s03aq05b.dta"
+    ],
+    "s03aq05bb": [
+      "s03aq05b.dta"
+    ],
+    "s03aq05bc": [
+      "s03aq05b.dta"
+    ],
+    "s03aq05bd": [
+      "s03aq05b.dta"
+    ],
+    "s03aq05c__id": [
+      "s03aq05c.dta"
+    ],
+    "s03aq05ca": [
+      "s03aq05c.dta"
+    ],
+    "s03aq05cb": [
+      "s03aq05c.dta"
+    ],
+    "s03aq05cc": [
+      "s03aq05c.dta"
+    ],
+    "s03aq05cd": [
+      "s03aq05c.dta"
+    ],
+    "s03aq05d__id": [
+      "s03aq05d.dta"
+    ],
+    "s03aq05da": [
+      "s03aq05d.dta"
+    ],
+    "s03aq05db": [
+      "s03aq05d.dta"
+    ],
+    "s03aq05dc": [
+      "s03aq05d.dta"
+    ],
+    "s03aq05dd": [
+      "s03aq05d.dta"
+    ],
+    "s03cq01a__id": [
+      "s03cq01a.dta"
+    ],
+    "s03cq01a_autre": [
+      "s03cq01a.dta"
+    ],
+    "s03cq01aa": [
+      "s03cq01a.dta"
+    ],
+    "s03cq01b__id": [
+      "s03cq01b.dta"
+    ],
+    "s03cq01b_autre": [
+      "s03cq01b.dta"
+    ],
+    "s03cq01ba": [
+      "s03cq01b.dta"
+    ],
+    "s03dq01a__id": [
+      "s03dq01a.dta"
+    ],
+    "s03dq01a_autre": [
+      "s03dq01a.dta"
+    ],
+    "s03dq01aa": [
+      "s03dq01a.dta"
+    ],
+    "s03dq01ab": [
+      "s03dq01a.dta"
+    ],
+    "s03dq01ac": [
+      "s03dq01a.dta"
+    ],
+    "s03dq01b__id": [
+      "s03dq01b.dta"
+    ],
+    "s03dq01b_autre": [
+      "s03dq01b.dta"
+    ],
+    "s03dq01ba": [
+      "s03dq01b.dta"
+    ],
+    "s03dq01bb": [
+      "s03dq01b.dta"
+    ],
+    "s03dq01bc": [
+      "s03dq01b.dta"
+    ],
+    "s03eq01a__id": [
+      "s03eq01a.dta"
+    ],
+    "s03eq01a_autre": [
+      "s03eq01a.dta"
+    ],
+    "s03dq01ea": [
+      "s03eq01a.dta"
+    ],
+    "s03dq01eb": [
+      "s03eq01a.dta"
+    ],
+    "s03dq01ec": [
+      "s03eq01a.dta"
+    ],
+    "s03eq01b__id": [
+      "s03eq01b.dta"
+    ],
+    "s03eq01b_autre": [
+      "s03eq01b.dta"
+    ],
+    "s03eq01ba": [
+      "s03eq01b.dta"
+    ],
+    "s03eq01bb": [
+      "s03eq01b.dta"
+    ],
+    "s03eq01bc": [
+      "s03eq01b.dta"
+    ],
+    "s04aq01__id": [
+      "s04aq01.dta"
+    ],
+    "s04aq01_autre": [
+      "s04aq01.dta"
+    ],
+    "s04aq01a": [
+      "s04aq01.dta"
+    ],
+    "s04aq01b": [
+      "s04aq01.dta"
+    ],
+    "s04aq01c": [
+      "s04aq01.dta"
+    ],
+    "s04aq01d": [
+      "s04aq01.dta"
+    ],
+    "s04aq02__id": [
+      "s04aq02.dta"
+    ],
+    "s04aq02_autre": [
+      "s04aq02.dta"
+    ],
+    "s04aq02a": [
+      "s04aq02.dta"
+    ],
+    "s04aq02b": [
+      "s04aq02.dta"
+    ],
+    "s04aq02c": [
+      "s04aq02.dta"
+    ],
+    "s04aq02d": [
+      "s04aq02.dta"
+    ],
+    "s04aq06b__id": [
+      "s04aq06b.dta"
+    ],
+    "s04aq06b_autre": [
+      "s04aq06b.dta"
+    ],
+    "s04aq06ba": [
+      "s04aq06b.dta"
+    ],
+    "s04aq06bb": [
+      "s04aq06b.dta"
+    ],
+    "s04aq06bc": [
+      "s04aq06b.dta"
+    ],
+    "s04aq06bd": [
+      "s04aq06b.dta"
+    ],
+    "s04aq06c__id": [
+      "s04aq06c.dta"
+    ],
+    "s04aq06c_autre": [
+      "s04aq06c.dta"
+    ],
+    "s04aq06ca": [
+      "s04aq06c.dta"
+    ],
+    "s04aq06cb": [
+      "s04aq06c.dta"
+    ],
+    "s04aq06cc": [
+      "s04aq06c.dta"
+    ],
+    "s04aq06cd": [
+      "s04aq06c.dta"
+    ],
+    "s04bq01a__id": [
+      "s04bq01a.dta"
+    ],
+    "s04bq01a_autre": [
+      "s04bq01a.dta"
+    ],
+    "s04bq01aa": [
+      "s04bq01a.dta"
+    ],
+    "s04bq01ab": [
+      "s04bq01a.dta"
+    ],
+    "s04bq01ac": [
+      "s04bq01a.dta"
+    ],
+    "s04bq01ad": [
+      "s04bq01a.dta"
+    ],
+    "s04bq01b__id": [
+      "s04bq01b.dta"
+    ],
+    "s04bq01b_autre": [
+      "s04bq01b.dta"
+    ],
+    "s04bq01ba": [
+      "s04bq01b.dta"
+    ],
+    "s04bq01bb": [
+      "s04bq01b.dta"
+    ],
+    "s04bq01bc": [
+      "s04bq01b.dta"
+    ],
+    "s04bq01bd": [
+      "s04bq01b.dta"
+    ],
+    "s04cq01__id": [
+      "s04cq01.dta"
+    ],
+    "s04cq01a": [
+      "s04cq01.dta"
+    ],
+    "s04cq01b": [
+      "s04cq01.dta"
+    ],
+    "s04cq01c": [
+      "s04cq01.dta"
+    ],
+    "s04cq01d": [
+      "s04cq01.dta"
+    ],
+    "s04cq01e": [
+      "s04cq01.dta"
+    ],
+    "s04cq01f": [
+      "s04cq01.dta"
+    ],
+    "s04cq01f_autre": [
+      "s04cq01.dta"
+    ],
+    "s04cq02__id": [
+      "s04cq02.dta"
+    ],
+    "s04cq02a": [
+      "s04cq02.dta"
+    ],
+    "s04cq02b": [
+      "s04cq02.dta"
+    ],
+    "s04cq02c": [
+      "s04cq02.dta"
+    ],
+    "s05bq01_1a__id": [
+      "s05bq01_1a.dta"
+    ],
+    "s05bq01_1a_autre": [
+      "s05bq01_1a.dta"
+    ],
+    "s05bq01_1aa": [
+      "s05bq01_1a.dta"
+    ],
+    "s05bq01_1ab": [
+      "s05bq01_1a.dta"
+    ],
+    "s05bq01_1ac": [
+      "s05bq01_1a.dta"
+    ],
+    "s05bq01_1b__id": [
+      "s05bq01_1b.dta"
+    ],
+    "s05bq01_1b_autre": [
+      "s05bq01_1b.dta"
+    ],
+    "s05bq01_1ba": [
+      "s05bq01_1b.dta"
+    ],
+    "s05bq01_1bb": [
+      "s05bq01_1b.dta"
+    ],
+    "s05bq01_1bc": [
+      "s05bq01_1b.dta"
+    ],
+    "s05bq01_2a__id": [
+      "s05bq01_2a.dta"
+    ],
+    "s05bq01_2aa": [
+      "s05bq01_2a.dta"
+    ],
+    "s05bq01_2ab": [
+      "s05bq01_2a.dta"
+    ],
+    "s05bq01_2ac": [
+      "s05bq01_2a.dta"
+    ],
+    "s05bq01_2b__id": [
+      "s05bq01_2b.dta"
+    ],
+    "s05bq01_2ba": [
+      "s05bq01_2b.dta"
+    ],
+    "s05bq01_2bb": [
+      "s05bq01_2b.dta"
+    ],
+    "s05bq01_2bc": [
+      "s05bq01_2b.dta"
+    ],
+    "s05bq01_3a__id": [
+      "s05bq01_3a.dta"
+    ],
+    "s05bq01_3aa": [
+      "s05bq01_3a.dta"
+    ],
+    "s05bq01_3ab": [
+      "s05bq01_3a.dta"
+    ],
+    "s05bq01_3ac": [
+      "s05bq01_3a.dta"
+    ],
+    "s05bq01_3b__id": [
+      "s05bq01_3b.dta"
+    ],
+    "s05bq01_3ba": [
+      "s05bq01_3b.dta"
+    ],
+    "s05bq01_3bb": [
+      "s05bq01_3b.dta"
+    ],
+    "s05bq01_3bc": [
+      "s05bq01_3b.dta"
+    ],
+    "s05bq01_4a__id": [
+      "s05bq01_4a.dta"
+    ],
+    "s05bq01_4aa": [
+      "s05bq01_4a.dta"
+    ],
+    "s05bq01_4ab": [
+      "s05bq01_4a.dta"
+    ],
+    "s05bq01_4ac": [
+      "s05bq01_4a.dta"
+    ],
+    "s05bq01_4b__id": [
+      "s05bq01_4b.dta"
+    ],
+    "s05bq01_4ba": [
+      "s05bq01_4b.dta"
+    ],
+    "s05bq01_4bb": [
+      "s05bq01_4b.dta"
+    ],
+    "s05bq01_4bc": [
+      "s05bq01_4b.dta"
+    ],
+    "s05bq01_5a_R__id": [
+      "s05bq01_5a_R.dta"
+    ],
+    "s05bq01_5aa": [
+      "s05bq01_5a_R.dta"
+    ],
+    "s05bq01_5ab": [
+      "s05bq01_5a_R.dta"
+    ],
+    "s05bq01_5ac": [
+      "s05bq01_5a_R.dta"
+    ],
+    "s05bq01_5b_R__id": [
+      "s05bq01_5b_R.dta"
+    ],
+    "s05bq01_5ba": [
+      "s05bq01_5b_R.dta"
+    ],
+    "s05bq01_5bb": [
+      "s05bq01_5b_R.dta"
+    ],
+    "s05bq01_5bc": [
+      "s05bq01_5b_R.dta"
+    ],
+    "s05cq02_4__id": [
+      "s05cq02_4.dta"
+    ],
+    "s05cq02_4_autre": [
+      "s05cq02_4.dta"
+    ],
+    "s05cq02_4a": [
+      "s05cq02_4.dta"
+    ],
+    "s05cq02_4b": [
+      "s05cq02_4.dta"
+    ],
+    "s05cq02_4c": [
+      "s05cq02_4.dta"
+    ],
+    "s05cq02_5__id": [
+      "s05cq02_5.dta"
+    ],
+    "s05cq02_5_autre": [
+      "s05cq02_5.dta"
+    ],
+    "s05cq02_5a": [
+      "s05cq02_5.dta"
+    ],
+    "s05cq02_5b": [
+      "s05cq02_5.dta"
+    ],
+    "s05cq02_5c": [
+      "s05cq02_5.dta"
+    ],
+    "s07aq01a__id": [
+      "s07aq01a.dta"
+    ],
+    "s07aq01aa": [
+      "s07aq01a.dta"
+    ],
+    "s07aq01ab": [
+      "s07aq01a.dta"
+    ],
+    "s07aq01ac": [
+      "s07aq01a.dta"
+    ],
+    "s07aq01ad": [
+      "s07aq01a.dta"
+    ],
+    "s07aq01b__id": [
+      "s07aq01b.dta"
+    ],
+    "s07aq01b_autre": [
+      "s07aq01b.dta"
+    ],
+    "s07aq01ba": [
+      "s07aq01b.dta"
+    ],
+    "s07aq01bb": [
+      "s07aq01b.dta"
+    ],
+    "s07aq01bc": [
+      "s07aq01b.dta"
+    ],
+    "s07aq01bd": [
+      "s07aq01b.dta"
+    ],
+    "s07aq01c__id": [
+      "s07aq01c.dta"
+    ],
+    "s07aq01c_autre": [
+      "s07aq01c.dta"
+    ],
+    "s07aq01ca": [
+      "s07aq01c.dta"
+    ],
+    "s07aq01cb": [
+      "s07aq01c.dta"
+    ],
+    "s07aq01cc": [
+      "s07aq01c.dta"
+    ],
+    "s07aq01cd": [
+      "s07aq01c.dta"
+    ],
+    "s07aq01d__id": [
+      "s07aq01d.dta"
+    ],
+    "s07aq01d_autre": [
+      "s07aq01d.dta"
+    ],
+    "s07aq01da": [
+      "s07aq01d.dta"
+    ],
+    "s07aq01db": [
+      "s07aq01d.dta"
+    ],
+    "s07aq01dc": [
+      "s07aq01d.dta"
+    ],
+    "s07aq01dd": [
+      "s07aq01d.dta"
+    ],
+    "s07bq01a__id": [
+      "s07bq01a.dta"
+    ],
+    "s07bq01a_autre": [
+      "s07bq01a.dta"
+    ],
+    "s07bq01aa": [
+      "s07bq01a.dta"
+    ],
+    "s07bq01ab": [
+      "s07bq01a.dta"
+    ],
+    "s07bq01ac": [
+      "s07bq01a.dta"
+    ],
+    "s07bq01ad": [
+      "s07bq01a.dta"
+    ],
+    "s07bq01ae": [
+      "s07bq01a.dta"
+    ],
+    "s07bq01af": [
+      "s07bq01a.dta"
+    ],
+    "s07bq01ag": [
+      "s07bq01a.dta"
+    ],
+    "s07bq01ah": [
+      "s07bq01a.dta"
+    ],
+    "s07bq01ai": [
+      "s07bq01a.dta"
+    ],
+    "s07bq01aj": [
+      "s07bq01a.dta"
+    ],
+    "s07bq02a__id": [
+      "s07bq02a.dta"
+    ],
+    "s07bq02a_autre": [
+      "s07bq02a.dta"
+    ],
+    "s07bq02aa": [
+      "s07bq02a.dta"
+    ],
+    "s07bq02ab": [
+      "s07bq02a.dta"
+    ],
+    "s07bq02ac": [
+      "s07bq02a.dta"
+    ],
+    "s07bq02ad": [
+      "s07bq02a.dta"
+    ],
+    "s07bq02ae": [
+      "s07bq02a.dta"
+    ],
+    "s07bq02af": [
+      "s07bq02a.dta"
+    ],
+    "s07bq02ag": [
+      "s07bq02a.dta"
+    ],
+    "s07bq02ah": [
+      "s07bq02a.dta"
+    ],
+    "s07bq02ai": [
+      "s07bq02a.dta"
+    ],
+    "s07bq02aj": [
+      "s07bq02a.dta"
+    ],
+    "s07bq02b__id": [
+      "s07bq02b.dta"
+    ],
+    "s07bq02ba": [
+      "s07bq02b.dta"
+    ],
+    "s07bq02bb": [
+      "s07bq02b.dta"
+    ],
+    "s07bq02bc": [
+      "s07bq02b.dta"
+    ],
+    "s07bq02bd": [
+      "s07bq02b.dta"
+    ],
+    "s07bq02c__id": [
+      "s07bq02c.dta"
+    ],
+    "s07bq02ca": [
+      "s07bq02c.dta"
+    ],
+    "s07bq02cb": [
+      "s07bq02c.dta"
+    ],
+    "s07bq02cc": [
+      "s07bq02c.dta"
+    ],
+    "s08aq02__id": [
+      "s08aq02.dta"
+    ],
+    "s08aq02a": [
+      "s08aq02.dta"
+    ],
+    "s08aq02b": [
+      "s08aq02.dta"
+    ],
+    "s08aq02c": [
+      "s08aq02.dta"
+    ],
+    "s08aq02d": [
+      "s08aq02.dta"
+    ],
+    "s08aq02e": [
+      "s08aq02.dta"
+    ],
+    "s08aq03__id": [
+      "s08aq03.dta"
+    ],
+    "s08aq03a": [
+      "s08aq03.dta"
+    ],
+    "s08aq03b": [
+      "s08aq03.dta"
+    ],
+    "s08aq03c": [
+      "s08aq03.dta"
+    ],
+    "s08aq03d": [
+      "s08aq03.dta"
+    ],
+    "s08aq03e": [
+      "s08aq03.dta"
+    ],
+    "s08aq04__id": [
+      "s08aq04.dta"
+    ],
+    "s08aq04a": [
+      "s08aq04.dta"
+    ],
+    "s08aq04b": [
+      "s08aq04.dta"
+    ],
+    "s08aq05__id": [
+      "s08aq05.dta"
+    ],
+    "s08aq05_autre": [
+      "s08aq05.dta"
+    ],
+    "s08aq05a": [
+      "s08aq05.dta"
+    ],
+    "s08aq05b": [
+      "s08aq05.dta"
+    ],
+    "s08aq06a__id": [
+      "s08aq06a.dta"
+    ],
+    "s08aq06aa": [
+      "s08aq06a.dta"
+    ],
+    "s08aq06ab": [
+      "s08aq06a.dta"
+    ],
+    "s08aq06b__id": [
+      "s08aq06b.dta"
+    ],
+    "s08aq06b_autre": [
+      "s08aq06b.dta"
+    ],
+    "s08aq06ba": [
+      "s08aq06b.dta"
+    ],
+    "s08aq06bb": [
+      "s08aq06b.dta"
+    ],
+    "s08aq06bc": [
+      "s08aq06b.dta"
+    ],
+    "s08aq06bd": [
+      "s08aq06b.dta"
+    ],
+    "s08aq06be": [
+      "s08aq06b.dta"
+    ],
+    "s08aq07__id": [
+      "s08aq07.dta"
+    ],
+    "s08aq07a": [
+      "s08aq07.dta"
+    ],
+    "s08aq07b": [
+      "s08aq07.dta"
+    ],
+    "s08bq05_R__id": [
+      "s08bq05_R.dta"
+    ],
+    "s08bq05_autre": [
+      "s08bq05_R.dta"
+    ],
+    "s08bq05a": [
+      "s08bq05_R.dta"
+    ],
+    "s08bq05b": [
+      "s08bq05_R.dta"
+    ],
+    "s08bq06__id": [
+      "s08bq06.dta"
+    ],
+    "s08bq06_autre": [
+      "s08bq06.dta"
+    ],
+    "s08bq06a": [
+      "s08bq06.dta"
+    ],
+    "s08bq06b": [
+      "s08bq06.dta"
+    ],
+    "s08bq06c": [
+      "s08bq06.dta"
+    ],
+    "s08bq06d": [
+      "s08bq06.dta"
+    ],
+    "s08bq07__id": [
+      "s08bq07.dta"
+    ],
+    "s08bq07a": [
+      "s08bq07.dta"
+    ],
+    "s08bq07b": [
+      "s08bq07.dta"
+    ],
+    "s08bq07d": [
+      "s08bq07.dta"
+    ],
+    "s08cq05_R__id": [
+      "s08cq05_R.dta"
+    ],
+    "s08cq05a": [
+      "s08cq05_R.dta"
+    ],
+    "s08cq05b": [
+      "s08cq05_R.dta"
+    ],
+    "s08cq06__id": [
+      "s08cq06.dta"
+    ],
+    "s08cq06_autre": [
+      "s08cq06.dta"
+    ],
+    "s08cq06a": [
+      "s08cq06.dta"
+    ],
+    "s08cq06b": [
+      "s08cq06.dta"
+    ],
+    "s08cq06c": [
+      "s08cq06.dta"
+    ],
+    "s08cq06d": [
+      "s08cq06.dta"
+    ],
+    "s08cq07__id": [
+      "s08cq07.dta"
+    ],
+    "s08cq07a": [
+      "s08cq07.dta"
+    ],
+    "s08cq07b": [
+      "s08cq07.dta"
+    ],
+    "s08cq07c": [
+      "s08cq07.dta"
+    ],
+    "s08cq07d": [
+      "s08cq07.dta"
+    ],
+    "s08dq01__id": [
+      "s08dq01.dta"
+    ],
+    "s08dq01_autre": [
+      "s08dq01.dta"
+    ],
+    "s08dq01a": [
+      "s08dq01.dta"
+    ],
+    "s08dq01b": [
+      "s08dq01.dta"
+    ],
+    "s08dq02__id": [
+      "s08dq02.dta"
+    ],
+    "s08dq02a": [
+      "s08dq02.dta"
+    ],
+    "s08dq02b": [
+      "s08dq02.dta"
+    ],
+    "s08dq02c": [
+      "s08dq02.dta"
+    ],
+    "s08dq02d": [
+      "s08dq02.dta"
+    ],
+    "s08dq02e": [
+      "s08dq02.dta"
+    ],
+    "s08eq01__id": [
+      "s08eq01.dta"
+    ],
+    "s08eq01_autre": [
+      "s08eq01.dta"
+    ],
+    "s08eq01a": [
+      "s08eq01.dta"
+    ],
+    "s08eq01b": [
+      "s08eq01.dta"
+    ],
+    "s08eq01c": [
+      "s08eq01.dta"
+    ],
+    "s08eq01d": [
+      "s08eq01.dta"
+    ],
+    "s08eq01e": [
+      "s08eq01.dta"
+    ],
+    "s08eq01f": [
+      "s08eq01.dta"
+    ],
+    "s08eq02__id": [
+      "s08eq02.dta"
+    ],
+    "s08eq02_autre": [
+      "s08eq02.dta"
+    ],
+    "s08eq02a": [
+      "s08eq02.dta"
+    ],
+    "s08eq02b": [
+      "s08eq02.dta"
+    ],
+    "s08eq02c": [
+      "s08eq02.dta"
+    ],
+    "s08eq02d": [
+      "s08eq02.dta"
+    ],
+    "s08eq02e": [
+      "s08eq02.dta"
+    ],
+    "s08eq02f": [
+      "s08eq02.dta"
+    ],
+    "s08eq03__id": [
+      "s08eq03.dta"
+    ],
+    "s08eq03a": [
+      "s08eq03.dta"
+    ],
+    "s08eq03b": [
+      "s08eq03.dta"
+    ],
+    "s08eq03c": [
+      "s08eq03.dta"
+    ],
+    "s08eq03d": [
+      "s08eq03.dta"
+    ],
+    "typesProdDepots__id": [
+      "typesProdDepots.dta"
+    ],
+    "s02aq01_2a": [
+      "typesProdDepots.dta"
+    ],
+    "s02aq01_2b": [
+      "typesProdDepots.dta"
+    ],
+    "s02aq01_3a": [
+      "typesProdDepots.dta"
+    ],
+    "s02aq01_3b": [
+      "typesProdDepots.dta"
+    ],
+    "s02aq01_3c": [
+      "typesProdDepots.dta"
+    ],
+    "s02aq01_3d": [
+      "typesProdDepots.dta"
+    ],
+    "s02aq01_3d_autre": [
+      "typesProdDepots.dta"
+    ]
+  }
+}
