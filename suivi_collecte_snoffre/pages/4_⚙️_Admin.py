@@ -175,21 +175,25 @@ with tab_reset:
 
     c1, c2 = st.columns(2)
     with c1:
+        confirm_s = st.checkbox(
+            "Je confirme la suppression irréversible **des saisies**",
+            key="confirm_saisies",
+        )
         if st.button("🗑️ Vider TOUTES les saisies",
-                     type="secondary", use_container_width=True):
-            confirm = st.checkbox("Je confirme la suppression irréversible "
-                                  "des saisies", key="confirm_saisies")
-            if confirm:
-                n = execute("DELETE FROM saisies")
-                st.success(f"{n} saisies supprimées.")
+                     type="secondary", use_container_width=True,
+                     disabled=not confirm_s):
+            n = execute("DELETE FROM saisies")
+            st.success(f"{n} saisie(s) supprimée(s).")
     with c2:
+        confirm_a = st.checkbox(
+            "Je confirme la suppression irréversible **des assignations**",
+            key="confirm_assigns",
+        )
         if st.button("🗑️ Vider TOUTES les assignations",
-                     type="secondary", use_container_width=True):
-            confirm = st.checkbox("Je confirme la suppression irréversible "
-                                  "des assignations", key="confirm_assigns")
-            if confirm:
-                n = execute("DELETE FROM assignations")
-                st.success(f"{n} assignations supprimées.")
+                     type="secondary", use_container_width=True,
+                     disabled=not confirm_a):
+            n = execute("DELETE FROM assignations")
+            st.success(f"{n} assignation(s) supprimée(s).")
 
     st.markdown("---")
     st.subheader("📜 Journal d'événements (50 derniers)")

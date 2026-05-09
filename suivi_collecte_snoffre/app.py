@@ -29,16 +29,8 @@ st.caption(
 
 st.markdown("---")
 
-# Vue d'ensemble
-try:
-    df_sec = stats_section()
-except Exception as exc:
-    st.error(f"Connexion BD impossible : {exc}")
-    st.info(
-        "Vérifie `DATABASE_URL` dans Streamlit Cloud → Settings → Secrets, "
-        "puis exécute `schema.sql` dans Supabase."
-    )
-    st.stop()
+# Vue d'ensemble (les fonctions db.py affichent des erreurs claires si KO)
+df_sec = stats_section()
 
 if df_sec.empty:
     st.warning(

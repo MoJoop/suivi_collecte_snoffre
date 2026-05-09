@@ -81,11 +81,35 @@ def load_excel(file_obj_or_path, section_code: str | None = None) -> dict:
                            read_only=True, data_only=True)
 
     if "Relance_Wide" not in wb.sheetnames:
-        raise ValueError(f"Onglet 'Relance_Wide' absent du fichier {file_obj_or_path}")
+        raise ValueError(
+            f"Onglet 'Relance_Wide' absent. Onglets disponibles : "
+            f"{wb.sheetnames}"
+        )
     ws = wb["Relance_Wide"]
     headers = [c.value for c in ws[1]]
-    # Indices des colonnes utiles
-    idx = {h: i for i, h in enumerate(headers) if h}
+    # Indices des colonnes utiles (tolere les variantes "s01aq02" / "s01aq02 (Nom institution)")
+    def find_col(*candidates: str) -> int | None:
+        for i, h in enumerate(headers):
+            if not h:
+                continue
+            h_low = str(h).lower().strip()
+            for cand in candidates:
+                if cand.lower() in h_low:
+                    return i
+        return None
+
+    idx = {
+        "interview__key": find_col("interview__key"),
+        "s01aq01_label":  find_col("s01aq01_label", "s01aq01"),
+        "nom":            find_col("nom institution", "s01aq02"),
+        "sigle":          find_col("sigle", "s01aq03"),
+        "n_manquants":    find_col("n_manquants", "manquants"),
+    }
+    if idx["interview__key"] is None:
+        raise ValueError(
+            "Colonne 'interview__key' introuvable. Header reçu : "
+            f"{headers[:8]}…"
+        )
     manq_cols = [i for i, h in enumerate(headers)
                  if h and re.match(r"^manq_\d+$", str(h))]
 
@@ -94,16 +118,23 @@ def load_excel(file_obj_or_path, section_code: str | None = None) -> dict:
     seen_keys: set[str] = set()
 
     for row in ws.iter_rows(min_row=2, values_only=True):
-        if row[idx.get("interview__key", 0)] is None:
+        if row[idx["interview__key"]] is None:
             continue
         key = str(row[idx["interview__key"]]).strip()
         if not key or key in seen_keys:
             continue
         seen_keys.add(key)
-        type_inst = _parse_inst_label(row[idx.get("s01aq01_label", 2)])
-        nom = row[idx.get("s01aq02 (Nom institution)", 3)] or ""
-        sigle = row[idx.get("s01aq03 (Sigle)", 4)] or ""
-        n_manq = int(row[idx.get("n_manquants", 5)] or 0)
+        type_inst = _parse_inst_label(
+            row[idx["s01aq01_label"]] if idx["s01aq01_label"] is not None else None
+        )
+        nom = (row[idx["nom"]] if idx["nom"] is not None else "") or ""
+        sigle = (row[idx["sigle"]] if idx["sigle"] is not None else "") or ""
+        n_manq = 0
+        if idx["n_manquants"] is not None:
+            try:
+                n_manq = int(row[idx["n_manquants"]] or 0)
+            except (TypeError, ValueError):
+                n_manq = 0
         relances_rows.append((section_code, key, type_inst,
                               str(nom).strip(), str(sigle).strip(), n_manq))
 

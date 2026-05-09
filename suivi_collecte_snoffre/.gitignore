@@ -8,6 +8,7 @@ __pycache__/
 venv/
 env/
 .streamlit/secrets.toml
+gen_hashes.py
 data/relances/*.xlsx
 *.db
 *.duckdb

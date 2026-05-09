@@ -120,10 +120,17 @@ with st.form("saisie_form", clear_on_submit=False):
             st.markdown(f"**`{var_name}`** — {var_label}")
             cA, cB = st.columns([1, 1])
             with cA:
+                # index defensif : si statut precedent invalide -> "en_cours"
+                default_idx = 3  # en_cours
+                if prev is not None:
+                    try:
+                        default_idx = list(STATUTS.keys()).index(prev["statut"])
+                    except (ValueError, KeyError, TypeError):
+                        default_idx = 3
                 statut = st.selectbox(
                     "Statut",
                     list(STATUTS.keys()),
-                    index=list(STATUTS.keys()).index(prev["statut"]) if prev is not None else 3,
+                    index=default_idx,
                     format_func=lambda s: STATUTS[s],
                     key=f"st_{var_name}",
                 )

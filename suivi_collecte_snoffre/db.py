@@ -1,4 +1,4 @@
-"""Couche d'accès Postgres (Supabase) via psycopg 3."""
+"""Couche d'accès Postgres (Neon) via psycopg 3."""
 from __future__ import annotations
 
 import json
@@ -12,16 +12,42 @@ from psycopg.rows import dict_row
 
 
 def get_dsn() -> str:
-    if "DATABASE_URL" not in st.secrets:
-        st.error("`DATABASE_URL` manquant dans `.streamlit/secrets.toml`.")
+    """Retourne l'URL de connexion. Affiche un message clair si absente."""
+    dsn = ""
+    try:
+        if "DATABASE_URL" in st.secrets:
+            dsn = str(st.secrets["DATABASE_URL"]).strip()
+    except Exception:
+        pass
+    if not dsn:
+        st.error("⛔ `DATABASE_URL` absent des secrets.")
+        st.markdown(
+            "**Sur Streamlit Cloud** : `⋮ → Settings → Secrets` puis ajouter "
+            "la 1ère ligne :\n\n"
+            "```toml\n"
+            "DATABASE_URL = \"postgresql://neondb_owner:MDP@ep-xxx.eu-central-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require\"\n"
+            "```\n\n"
+            "**En local** : éditer `.streamlit/secrets.toml`."
+        )
         st.stop()
-    return st.secrets["DATABASE_URL"]
+    return dsn
 
 
 @contextmanager
 def conn():
-    with psycopg.connect(get_dsn(), autocommit=False, row_factory=dict_row) as cn:
-        yield cn
+    try:
+        with psycopg.connect(get_dsn(), autocommit=False,
+                              row_factory=dict_row, connect_timeout=10) as cn:
+            yield cn
+    except psycopg.OperationalError as exc:
+        st.error(f"⛔ Connexion à la base de données impossible : {exc}")
+        st.info(
+            "Causes possibles :\n"
+            "- Neon en pause depuis longtemps : recharge la page (≤2s).\n"
+            "- `DATABASE_URL` invalide : vérifie le mot de passe et l'host.\n"
+            "- Réseau bloqué côté serveur Streamlit Cloud."
+        )
+        st.stop()
 
 
 def query(sql: str, params: tuple | None = None) -> list[dict]:
@@ -34,22 +60,41 @@ def query(sql: str, params: tuple | None = None) -> list[dict]:
 
 
 def query_df(sql: str, params: tuple | None = None) -> pd.DataFrame:
-    rows = query(sql, params)
+    try:
+        rows = query(sql, params)
+    except psycopg.errors.UndefinedTable as exc:
+        st.error(f"⛔ Schéma de base incomplet : {exc}")
+        st.markdown(
+            "Va sur le **SQL Editor** de [console.neon.tech](https://console.neon.tech) "
+            "et exécute le contenu de `schema.sql` (5 tables + 1 trigger)."
+        )
+        st.stop()
     return pd.DataFrame(rows)
 
 
 def execute(sql: str, params: tuple | None = None) -> int:
-    with conn() as cn, cn.cursor() as cur:
-        cur.execute(sql, params or ())
-        cn.commit()
-        return cur.rowcount
+    try:
+        with conn() as cn, cn.cursor() as cur:
+            cur.execute(sql, params or ())
+            cn.commit()
+            return cur.rowcount
+    except psycopg.errors.UndefinedTable as exc:
+        st.error(f"⛔ Schéma de base incomplet : {exc}")
+        st.stop()
 
 
 def executemany(sql: str, rows: Iterable[tuple]) -> int:
-    with conn() as cn, cn.cursor() as cur:
-        cur.executemany(sql, rows)
-        cn.commit()
-        return cur.rowcount
+    rows = list(rows)
+    if not rows:
+        return 0
+    try:
+        with conn() as cn, cn.cursor() as cur:
+            cur.executemany(sql, rows)
+            cn.commit()
+            return cur.rowcount
+    except psycopg.errors.UndefinedTable as exc:
+        st.error(f"⛔ Schéma de base incomplet : {exc}")
+        st.stop()
 
 
 def upsert_saisie(agent: str, section: str, interview_key: str,
@@ -70,17 +115,22 @@ def upsert_saisie(agent: str, section: str, interview_key: str,
                   statut, valeur_obtenue, commentaire))
 
 
-def log_event(user_login: str, action: str, payload: dict[str, Any] | None = None) -> None:
-    execute(
-        "INSERT INTO event_log (user_login, action, payload) VALUES (%s, %s, %s::jsonb)",
-        (user_login, action, json.dumps(payload or {}, ensure_ascii=False)),
-    )
+def log_event(user_login: str, action: str,
+              payload: dict[str, Any] | None = None) -> None:
+    try:
+        execute(
+            "INSERT INTO event_log (user_login, action, payload) "
+            "VALUES (%s, %s, %s::jsonb)",
+            (user_login, action, json.dumps(payload or {}, ensure_ascii=False)),
+        )
+    except Exception:
+        # Ne JAMAIS faire planter l'app pour un échec de log
+        pass
 
 
 # ---------- Helpers domaine ----------
 
 def get_assigned_institutions(agent: str) -> pd.DataFrame:
-    """Liste des institutions assignées à un agent."""
     sql = """
         SELECT a.section, a.interview_key, r.type_institution,
                r.nom_institution, r.sigle, r.n_manquants
@@ -93,7 +143,6 @@ def get_assigned_institutions(agent: str) -> pd.DataFrame:
 
 
 def get_manquants(section: str, interview_key: str) -> pd.DataFrame:
-    """Variables manquantes d'une institution dans une section."""
     sql = """
         SELECT var_name, var_label
         FROM manquants
@@ -104,7 +153,6 @@ def get_manquants(section: str, interview_key: str) -> pd.DataFrame:
 
 
 def get_saisies(agent: str, section: str, interview_key: str) -> pd.DataFrame:
-    """Saisies déjà faites par un agent pour une institution."""
     sql = """
         SELECT var_name, statut, valeur_obtenue, commentaire, updated_at
         FROM saisies
@@ -114,7 +162,6 @@ def get_saisies(agent: str, section: str, interview_key: str) -> pd.DataFrame:
 
 
 def stats_agent(agent: str | None = None) -> pd.DataFrame:
-    """Statistiques par agent : nb de saisies par statut."""
     where = "WHERE agent = %s" if agent else ""
     params = (agent,) if agent else None
     sql = f"""
@@ -128,7 +175,6 @@ def stats_agent(agent: str | None = None) -> pd.DataFrame:
 
 
 def stats_section() -> pd.DataFrame:
-    """Progression globale par section : manquants vs collectés."""
     sql = """
         WITH attendu AS (
             SELECT section, COUNT(*) AS n_attendu
@@ -165,11 +211,6 @@ def saisies_journalieres(jours: int = 14) -> pd.DataFrame:
 
 
 def export_corrections() -> pd.DataFrame:
-    """Export au format compatible tools/corrections.csv (pipeline d'apurement).
-
-    Renvoie : interview__id-equiv (interview_key), roster, var, action, new_value
-    Filtre : statut = 'obtenu' avec valeur_obtenue non vide.
-    """
     sql = """
         SELECT s.section,
                s.interview_key  AS interview__key,
